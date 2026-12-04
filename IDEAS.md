@@ -4,6 +4,10 @@ Side ideas Andrew mentions while we work on something else. Claude adds new ones
 
 ## Open
 
+### Images and sharing (2026-12-04)
+- **Remove every OpenStax image eventually** so no attribution/credit line is needed: replace with public-domain, CC0 or own images (Wikimedia Commons is a source; check each licence). Touches the pre-answer crops, the post-answer figures and the 4.1.0 specimens page. *(2026-12-04)*
+- **Sharing is just the Pages link for now**: friends install it to the home screen and keep their own progress on their own phone; accounts and cloud sync stay parked. Possible later step: copy-my-save / paste-to-restore button with no server. *(2026-12-04)*
+
 ### Next four releases (roadmap v1.1.0, brainstorm 2026-11-25)
 - **Today session** (3.10.0): one button mixing due reviews, weak cards and a little new material; "all caught up" empty state with Study ahead. *(2026-11-25)*
 - **Streak with freeze days** (3.10.0, Claude's proposal, not yet confirmed): forgiving streak, local dates, freezes banked automatically. *(2026-11-25)*

@@ -4,7 +4,13 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 3.9.0
+Current version: 3.9.1
+
+## How it works button (3.9.1)
+
+A round **i** button in the lobby header opens a short pop-up with the app's rules: scoring, stars,
+multiple choice, the mastery check, Weak cards and where progress is saved. It is text only and
+changes no saved data.
 
 ## Card memory and Weak cards (3.9.0)
 
