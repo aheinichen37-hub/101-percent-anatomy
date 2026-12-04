@@ -4,7 +4,10 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 3.9.2
+Current version: 3.9.3
+
+## Shared-site cache fix (3.9.3)
+The offline helper (`sw.js`) now only clears its own old caches (names starting `anat101-`). Before, it cleared every cache on aheinichen37-hub.github.io, so it wiped the offline copy of any other app on the same site. Saved progress was never affected.
 
 ## Info icon restyle (3.9.2)
 

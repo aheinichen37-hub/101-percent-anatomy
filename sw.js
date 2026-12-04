@@ -2,14 +2,16 @@
    Keeps the app shell so the home-screen icon opens without a connection.
    The page itself is network-first, so a new version is never shadowed by an old cache.
    Figures are deliberately NOT cached: 500+ images would crowd the device's storage,
-   and crowded storage is what gets a save evicted. */
+   and crowded storage is what gets a save evicted.
+   v3.9.3: old-cache cleanup only touches this app's own ("anat101-") caches, because every
+   app on aheinichen37-hub.github.io shares one origin and its cache storage. */
 const CACHE = "anat101-shell-v2.6";
 
 self.addEventListener("install", () => self.skipWaiting());
 
 self.addEventListener("activate", e => e.waitUntil((async () => {
   const keys = await caches.keys();
-  await Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)));
+  await Promise.all(keys.filter(k => k.startsWith("anat101-") && k !== CACHE).map(k => caches.delete(k)));
   await self.clients.claim();
 })()));
 
