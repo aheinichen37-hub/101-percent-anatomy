@@ -4,7 +4,12 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 3.9.1
+Current version: 3.9.2
+
+## Info icon restyle (3.9.2)
+
+The lobby's info button is now a small grey speech-bubble **i**, about 85% of the height of the
+capital letters in the title, with the same 44 px tap area as before.
 
 ## How it works button (3.9.1)
 

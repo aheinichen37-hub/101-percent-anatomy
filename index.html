@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
-/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 3.9.1 */
+/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 3.9.2 */
 :root{
   --bg:#111113; --panel:#1a1a1d; --panel2:#222226; --line:#2f2f34; --line2:#45454c;
   --fg:#ececee; --muted:#8e8e95; --dim:#5d5d64;
@@ -155,7 +155,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--fg);outline-off
 .modal h3{margin:0;font-family:var(--display);font-size:26px}
 .modal p{margin:0;color:var(--muted)}
 .modal .btnrow .btn{flex:1}
-.infobtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:var(--panel);color:var(--fg);display:grid;place-items:center;font:700 18px/1 var(--display);font-style:italic;flex:none}
+.infobtn{width:44px;height:44px;margin-left:-14px;border:0;background:none;color:var(--muted);display:grid;place-items:center;flex:none;font-size:26px}
+.infobtn svg{height:.65em;width:auto;display:block}.infobtn .ibg{fill:currentColor}.infobtn .ifg{fill:var(--bg)}
 .rules{display:grid;gap:12px;margin:0;padding:0;list-style:none}.rules li{color:var(--muted)}.rules li b{display:block;color:var(--fg);margin-bottom:2px}
 
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
@@ -214,7 +215,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--fg);outline-off
 .zoom img{display:block;width:max(100%,1000px);height:auto}
 .zoomx{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:61;width:44px;height:44px;border-radius:10px;border:0;background:var(--bg);color:var(--fg);font-size:22px;font-weight:600}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media (max-width:430px){.prompt{font-size:24px}.stat .v{font-size:26px}.brand{font-size:22px}}
+@media (max-width:430px){.prompt{font-size:24px}.stat .v{font-size:26px}.brand,.infobtn{font-size:22px}}
 </style>
 
 <div id="savebar" hidden></div>
@@ -231,7 +232,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--fg);outline-off
 </div>
 <div id="answerSlot"></div>
 <div id="modalSlot"></div>
-<div id="ver" aria-hidden="true">v3.9.1</div>
+<div id="ver" aria-hidden="true">v3.9.2</div>
 
 <script id="fsrs-vendor">
 /* FSRS-6 scheduler built from ts-fsrs 828447d (tools/fsrs/build.mjs).
@@ -3379,7 +3380,7 @@ function showRules(){
   $("#rules-x").onclick=close; $("#rules-x").focus({preventScroll:true}); $("#modalSlot").querySelector(".modal").scrollTop=0;
 }
 function lobby(){
-  app.innerHTML=`<div class="top"><div class="brand">101<b>%</b> Anatomy</div><button type="button" class="infobtn" id="info-btn" aria-label="How the app works" aria-haspopup="dialog">i</button></div>${statLine(statsFor(()=>true))}
+  app.innerHTML=`<div class="top"><div class="brand">101<b>%</b> Anatomy</div><button type="button" class="infobtn" id="info-btn" aria-label="How the app works" aria-haspopup="dialog"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="ibg" d="M50 2a44 44 0 1 1 0 88 44 44 0 0 1-8-1l-27 9c-4 1-7-2-5-6l11-14A44 44 0 0 1 50 2z"/><circle class="ifg" cx="50" cy="31" r="7"/><path class="ifg" d="M38 45h18v25h8v6H38v-6h6V51h-6z"/></svg></button></div>${statLine(statsFor(()=>true))}
   ${weakBlock(null)}
   <h2 class="sect">Units</h2><div class="grid">${UNITS.map(u=>{if(u.soon)return soonTile(u.name,folderIco);const st=statsFor(r=>r.unit===u.id),k=u.decks.filter(x=>typeof x==="string").length,s=u.decks.length-k;return `<button class="tile" data-unit="${u.id}">${folderIco}<h3>${esc(u.name)}</h3>${tierBadge(u.id)}<div class="meta"><span><b>${k}</b> deck${k>1?"s":""}</span>${s?`<span><b>${s}</b> coming soon</span>`:""}<span>Avg <b class="${pctClass(st.pct)}">${st.pct==null?"—":st.pct+"%"}</b></span></div></button>`}).join("")}</div><p class="credit">Images adapted from OpenStax <i>Anatomy &amp; Physiology 2e</i> (CC BY 4.0), labels removed. Muscle and bone pictures are rendered from BodyParts3D, &copy; The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/" target="_blank" rel="noopener">CC BY-SA 2.1 Japan</a> (Mitsuhashi et al., 2009, <i>Nucleic Acids Research</i> 37:D782), recolored and re-rendered for this app; those pictures are shared under the same license. Figures appear after you answer each card; tap one to enlarge it. Some cards have no figure on purpose. Version 3.4</p>`;
   app.querySelectorAll("[data-unit]").forEach(b=>b.onclick=()=>{view={page:"unit",unit:b.dataset.unit};render();scrollTo(0,0);});
