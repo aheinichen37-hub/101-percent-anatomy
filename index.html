@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
-/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 3.9.3 */
+/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 3.9.4 */
 :root{
   --bg:#111113; --panel:#1a1a1d; --panel2:#222226; --line:#2f2f34; --line2:#45454c;
   --fg:#ececee; --muted:#8e8e95; --dim:#5d5d64;
@@ -232,7 +232,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--fg);outline-off
 </div>
 <div id="answerSlot"></div>
 <div id="modalSlot"></div>
-<div id="ver" aria-hidden="true">v3.9.3</div>
+<div id="ver" aria-hidden="true">v3.9.4</div>
 
 <script id="fsrs-vendor">
 /* FSRS-6 scheduler built from ts-fsrs 828447d (tools/fsrs/build.mjs).
@@ -3152,6 +3152,7 @@ async function keepStorage(){
     await navigator.storage.persist();
   }catch(e){}
 }
+const HAD_SAVE=!!(STORE.get(LS)||STORE.get(LS_BAK));  // checked before loading: a first-time player has neither
 loadLocal();
 let remote=null; // {ref}
 async function initRemote(){
@@ -3375,9 +3376,41 @@ function showRules(){
   <li><b>Weak cards</b>Plays up to 20 cards you missed or got on the second try. The app also tracks when each card should come back for review.</li>
   <li><b>Your progress</b>Saves on this phone only, so don't clear your browser data.</li>
   </ul>
-  <div class="btnrow"><button class="btn primary" id="rules-x">Close</button></div></div></div>`;
+  <div class="btnrow"><button class="btn" id="rules-news">What's new</button><button class="btn primary" id="rules-x">Close</button></div></div></div>`;
   const close=()=>{$("#modalSlot").innerHTML="";};
-  $("#rules-x").onclick=close; $("#rules-x").focus({preventScroll:true}); $("#modalSlot").querySelector(".modal").scrollTop=0;
+  $("#rules-x").onclick=close; $("#rules-news").onclick=()=>showWhatsNew(WHATS_NEW.slice(0,1)); $("#rules-x").focus({preventScroll:true}); $("#modalSlot").querySelector(".modal").scrollTop=0;
+}
+/* What's new (3.9.4): a pop-up shown once, the first time the app opens after an update.
+   TO ANNOUNCE A RELEASE: add an entry at the TOP of WHATS_NEW whose v matches the footer version,
+   with 1 to 4 [title, one plain sentence] items. A release with no entry shows nothing.
+   Someone opening the app for the very first time (no save yet) never sees it; the app only
+   remembers the version, and "How it works" is there for them. A player who skipped several
+   updates sees every entry they missed (newest first, at most 4). The last version seen is kept
+   in its own key, outside the save, so export, import and sync never carry it. */
+const WHATS_NEW=[
+  {v:"3.9.4",date:"2026-12-05",items:[
+    ["What's new pop-up","After an update, a note like this one lists what's new or fixed. It shows once. You can read it again under How it works."],
+    ["Weak cards","Plays up to 20 cards you missed or got on the second try, and the app now tracks when each card should come back for review."],
+    ["How it works","Tap the grey i next to the title for the rules: scoring, stars, multiple choice and the mastery check."],
+    ["Fixed","Opening another 101% game on this phone no longer wipes this one's offline copy."]]}
+];
+const LS_SEEN=LS.split(".")[0]+".seenVersion";   // "<slug>.seenVersion", from the save key
+const verNum=s=>String(s||"").split(".").map(n=>parseInt(n,10)||0);
+function verNewer(a,b){const x=verNum(a),y=verNum(b);for(let i=0;i<Math.max(x.length,y.length);i++){const p=x[i]||0,q=y[i]||0;if(p!==q)return p>q;}return false;}
+function whatsNewOnBoot(hadSave){
+  const cur=WHATS_NEW.length?WHATS_NEW[0].v:""; if(!cur) return;
+  const seen=STORE.get(LS_SEEN);
+  if(seen&&!verNewer(cur,seen)) return;             // already seen this version (or a newer one)
+  try{STORE.set(LS_SEEN,cur);}catch(e){}            // remember first, so it never shows twice
+  if(!seen&&!hadSave) return;                       // brand-new player: nothing is "new" to them
+  const missed=WHATS_NEW.filter(e=>!seen||verNewer(e.v,seen)).slice(0,4);
+  if(missed.length&&!$("#modalSlot").innerHTML) showWhatsNew(missed);
+}
+function showWhatsNew(list){
+  $("#modalSlot").innerHTML=`<div class="scrim"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mh"><h3 id="mh">What's new</h3>${list.map(e=>`${list.length>1?`<p class="sub">Version ${esc(e.v)}</p>`:""}<ul class="rules">${e.items.map(([t,d])=>`<li><b>${esc(t)}</b>${esc(d)}</li>`).join("")}</ul>`).join("")}
+  <div class="btnrow"><button class="btn primary" id="news-x">Got it</button></div></div></div>`;
+  $("#news-x").onclick=()=>{$("#modalSlot").innerHTML="";};
+  $("#news-x").focus({preventScroll:true}); $("#modalSlot").querySelector(".modal").scrollTop=0;
 }
 function lobby(){
   app.innerHTML=`<div class="top"><div class="brand">101<b>%</b> Anatomy</div><button type="button" class="infobtn" id="info-btn" aria-label="How the app works" aria-haspopup="dialog"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="ibg" d="M50 2a44 44 0 1 1 0 88 44 44 0 0 1-8-1l-27 9c-4 1-7-2-5-6l11-14A44 44 0 0 1 50 2z"/><circle class="ifg" cx="50" cy="31" r="7"/><path class="ifg" d="M38 45h18v25h8v6H38v-6h6V51h-6z"/></svg></button></div>${statLine(statsFor(()=>true))}
@@ -3955,7 +3988,7 @@ function confirmLeave(yes){
 }
 window.addEventListener("beforeunload",e=>{if(view.page==="play"){e.preventDefault();e.returnValue="";}});
 
-render(); saveBanner(); bindSwipe(); setTimeout(initRemote,0);
+render(); saveBanner(); bindSwipe(); setTimeout(initRemote,0); whatsNewOnBoot(HAD_SAVE);
 keepStorage();
 /* Ask again after a real tap: some browsers only grant persistence on a user gesture. */
 window.addEventListener("pointerdown",function once(){window.removeEventListener("pointerdown",once);keepStorage();},{once:true});

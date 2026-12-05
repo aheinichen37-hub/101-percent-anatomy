@@ -4,7 +4,17 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 3.9.3
+Current version: 3.9.4
+
+## What's new pop-up (3.9.4)
+The first time the app opens after an update, a short pop-up lists what's new or fixed, once.
+Someone opening the app for the very first time doesn't see it (they have no save yet). A player
+who skipped updates sees every entry they missed, newest first, up to 4. **How it works** has a
+**What's new** button to read the latest notes again.
+
+**To announce a release:** add an entry at the top of `WHATS_NEW` in `index.html` (search for
+`const WHATS_NEW`) with the new version, matching the footer, and 1 to 4 `[title, sentence]` items.
+No entry means no pop-up. The last version seen is kept in `anat101.seenVersion`, outside the save.
 
 ## Shared-site cache fix (3.9.3)
 The offline helper (`sw.js`) now only clears its own old caches (names starting `anat101-`). Before, it cleared every cache on aheinichen37-hub.github.io, so it wiped the offline copy of any other app on the same site. Saved progress was never affected.
