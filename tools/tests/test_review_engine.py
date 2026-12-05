@@ -16,7 +16,8 @@ def _fixture(name):
 
 
 def _load_save(page, text):
-    page.evaluate("t => { localStorage.clear(); localStorage.setItem(LS, t); }", text)
+    # 3.9.4: mark this version's What's new as seen, or its pop-up covers the page after the reload
+    page.evaluate("t => { localStorage.clear(); localStorage.setItem(LS, t); localStorage.setItem(LS_SEEN, WHATS_NEW[0].v); }", text)
     page.reload()
     page.wait_for_timeout(200)
 
