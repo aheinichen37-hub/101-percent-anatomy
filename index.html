@@ -3394,7 +3394,7 @@ const WHATS_NEW=[
     ["How it works","Tap the grey i next to the title for the rules: scoring, stars, multiple choice and the mastery check."],
     ["Fixed","Opening another 101% game on this phone no longer wipes this one's offline copy."]]}
 ];
-const LS_SEEN="anat101.seenVersion";
+const LS_SEEN=LS.split(".")[0]+".seenVersion";   // "<slug>.seenVersion", from the save key
 const verNum=s=>String(s||"").split(".").map(n=>parseInt(n,10)||0);
 function verNewer(a,b){const x=verNum(a),y=verNum(b);for(let i=0;i<Math.max(x.length,y.length);i++){const p=x[i]||0,q=y[i]||0;if(p!==q)return p>q;}return false;}
 function whatsNewOnBoot(hadSave){
