@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
-/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 3.9.4 */
+/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 3.9.5 */
 :root{
   --bg:#111113; --panel:#1a1a1d; --panel2:#222226; --line:#2f2f34; --line2:#45454c;
   --fg:#ececee; --muted:#8e8e95; --dim:#5d5d64;
@@ -122,6 +122,19 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--fg);outline-off
 .choice.wrong{border-color:var(--red);background:rgba(239,79,85,.16)}
 .choice.wrong .mark{color:var(--red)}
 .choice.dim{opacity:.5}
+/* v3.9.5: round review */
+.rv-sum{color:var(--muted);font-size:14px;margin:0 0 14px}
+.rv-item{border:1px solid var(--line2);border-radius:14px;padding:14px;margin:0 0 12px;background:var(--panel)}
+.rv-item.bad{border-color:rgba(239,79,85,.55)}
+.rv-item.half{border-color:rgba(240,190,60,.55)}
+.rv-deck{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 4px}
+.rv-q{font-size:16px;line-height:1.4;margin:0}
+.rv-item .choices{margin:10px 0 0;gap:8px}
+.rv-item .choice{min-height:44px;font-size:15px;padding:9px 12px}
+.rv-a{margin:8px 0 0;font-size:15px;line-height:1.4}
+.rv-a b{font-weight:600}
+.rv-a .no{color:var(--red)}.rv-a .yes{color:var(--green)}
+details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 .choice[aria-disabled="true"]{pointer-events:none}
 .rbar{height:8px;border-radius:99px;background:#26262b;overflow:hidden}
 .rbar i{display:block;height:100%;background:#c4c4cb;border-radius:99px}
@@ -232,7 +245,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--fg);outline-off
 </div>
 <div id="answerSlot"></div>
 <div id="modalSlot"></div>
-<div id="ver" aria-hidden="true">v3.9.4</div>
+<div id="ver" aria-hidden="true">v3.9.5</div>
 
 <script id="fsrs-vendor">
 /* FSRS-6 scheduler built from ts-fsrs 828447d (tools/fsrs/build.mjs).
@@ -3308,6 +3321,7 @@ function startWeak(uid=null){
   view={page:"play"};render();scrollTo(0,0);
 }
 function finishWeak(){
+  keepReview();
   round.result={total:round.qs.length,weakAfter:weakAll(Date.now(),round.unit).length};
   view={page:"results"};
   try{render();}catch(e){console.error(e);}
@@ -3321,11 +3335,13 @@ function weakResultsPage(){
   <div class="breakdown">${round.first} first try · ${round.second} on second try · ${round.missed} missed</div>
   <div class="breakdown">${fixed?`${fixed===1?"1 card is":fixed+" cards are"} no longer weak.`:"Cards you get right first try stop being weak."}</div>
   <p class="note">Weak rounds don't change your high scores, stars or mastery checks. They help each card come back at the right time.</p>
-  <div class="btnrow"><button class="btn primary" id="again"${R.weakAfter?"":" disabled"}>Weak cards again</button><button class="btn" id="tolobby">${round.unit?"Back to the unit":"Back to the lobby"}</button></div></div>`;
+  <div class="btnrow"><button class="btn primary" id="again"${R.weakAfter?"":" disabled"}>Weak cards again</button><button class="btn" id="review">Review</button><button class="btn" id="tolobby">${round.unit?"Back to the unit":"Back to the lobby"}</button></div></div>`;
+  reviewBtn();
   $("#again").onclick=()=>startWeak(round.unit);
   $("#tolobby").onclick=()=>{view=round.unit?{page:"unit",unit:round.unit}:{page:"lobby"};render();scrollTo(0,0);};
 }
 function finishCheck(){
+  keepReview();
   const total=round.qs.length,pct=Math.round(round.credit/total*100),prev=checkBest(round.unit);
   try{DATA=Object.assign({},DATA,{rounds:DATA.rounds.concat([{kind:"check",deck:"check:"+round.unit,unit:round.unit,credit:round.credit,total,pct,ts:Date.now()}])});}catch(e){console.error("record failed",e);}
   const b=checkBest(round.unit);
@@ -3343,7 +3359,8 @@ function checkResultsPage(){
   <div class="breakdown">${esc(verdict)}</div>
   <div class="breakdown">${round.first} first try · ${round.second} on retry (half credit) · ${round.missed} missed</div>
   <div class="stats"><div class="stat"><div class="v ${pctClass(p)}">${p}%</div><div class="k">This check</div></div><div class="stat"><div class="v c-yellow">${R.best}%</div><div class="k">Best</div></div></div>
-  <div class="btnrow"><button class="btn primary" id="again">Retake the check</button><button class="btn" id="tolobby">Back to the unit</button></div></div>`;
+  <div class="btnrow"><button class="btn primary" id="again">Retake the check</button><button class="btn" id="review">Review</button><button class="btn" id="tolobby">Back to the unit</button></div></div>`;
+  reviewBtn();
   $("#again").onclick=()=>startCheck(round.unit);
   $("#tolobby").onclick=()=>{view={page:"unit",unit:round.unit};render();};
   requestAnimationFrame(()=>requestAnimationFrame(()=>{const f=$("#gfill");if(f)f.style.strokeDashoffset=f.getAttribute("stroke-dasharray")*(1-p/100);const nd=$("#needle");if(nd)nd.setAttribute("transform",`rotate(${-135+270*p/100} 120 120)`);}));
@@ -3363,6 +3380,7 @@ function render(){
   if(view.page==="unit") return unitPage(view.unit);
   if(view.page==="play") return playPage();
   if(view.page==="results") return resultsPage();
+  if(view.page==="review") return reviewPage();
 }
 const soonTile=(name,ico)=>`<div class="tile soon" aria-disabled="true">${ico}<h3>${esc(name)}</h3><div class="meta"><span class="badge">Coming soon</span></div></div>`;
 /* How the app works (3.9.1): the lobby's "i" button opens the rules in the same modal the deck picker uses. */
@@ -3388,6 +3406,9 @@ function showRules(){
    updates sees every entry they missed (newest first, at most 4). The last version seen is kept
    in its own key, outside the save, so export, import and sync never carry it. */
 const WHATS_NEW=[
+  {v:"3.9.5",date:"2026-12-08",items:[
+    ["Round review","After a round, tap Review to see every question: what you picked or typed, and the right answer. Misses come first."],
+    ["Last round kept","The last round of each deck stays reviewable until you finish that deck again. Open it from the deck's play menu."]]},
   {v:"3.9.4",date:"2026-12-05",items:[
     ["What's new pop-up","After an update, a note like this one lists what's new or fixed. It shows once. You can read it again under How it works."],
     ["Weak cards","Plays up to 20 cards you missed or got on the second try, and the app now tracks when each card should come back for review."],
@@ -3626,8 +3647,9 @@ function pickChoices(deckId,st){
 }
 function chooseHow(deckId){
   const d=DECKS[deckId],r=readiness(deckId),withPics=!!(d.fn||d.ident);
-  $("#modalSlot").innerHTML=`<div class="scrim"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mh"><h3 id="mh">${esc(d.name)}</h3><p>How do you want to play this deck?</p><div class="modes"><button class="btn primary" id="how-type">Type it<small>The real test. Counts toward your high score</small></button><button class="btn" id="how-mc">Multiple choice<small>Study mode · ${r.ready} of ${r.total} cards ready</small></button><button class="btn" id="how-x" style="text-align:center">Cancel</button></div></div></div>`;
+  $("#modalSlot").innerHTML=`<div class="scrim"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mh"><h3 id="mh">${esc(d.name)}</h3><p>How do you want to play this deck?</p><div class="modes"><button class="btn primary" id="how-type">Type it<small>The real test. Counts toward your high score</small></button><button class="btn" id="how-mc">Multiple choice<small>Study mode · ${r.ready} of ${r.total} cards ready</small></button>${lastReview(deckId)?`<button class="btn" id="how-rv">Review last round<small>What you got right and wrong last time</small></button>`:""}<button class="btn" id="how-x" style="text-align:center">Cancel</button></div></div></div>`;
   const close=()=>{$("#modalSlot").innerHTML="";};
+  const rv=$("#how-rv"); if(rv) rv.onclick=()=>{close();openReview(deckId,"unit");};
   $("#how-type").onclick=()=>{close();withPics?chooseMode(deckId,"type"):startRound(deckId);};
   $("#how-mc").onclick=()=>{close();withPics?chooseMode(deckId,"mc"):startMC(deckId,true);};
   $("#how-x").onclick=close; $("#how-type").focus();
@@ -3668,6 +3690,7 @@ function pickChoice(k){
   saveLocal();
 }
 function finishMC(){
+  keepReview();
   const total=round.qs.length,r=readiness(round.deck);
   round.result={right:round.right,total,ready:r.ready,readyBefore:round.readyBefore,pct:r.pct,cards:r.total};
   view={page:"results"};
@@ -3682,7 +3705,8 @@ function mcResultsPage(){
   ${rbar(R.pct,`${R.ready} of ${R.cards} cards ready`)}
   <div class="breakdown">${R.ready} of ${R.cards} cards ready${gain?` (${gain>0?"+":""}${gain} this round)`:""}</div>
   <p class="note">A card is ready after ${READY_AT} right in a row. Study rounds don't change your high score. Typed rounds do.</p>
-  <div class="btnrow"><button class="btn primary" id="again">Study again</button><button class="btn" id="totype">Type it</button><button class="btn" id="tolobby">Back to the unit</button></div></div>`;
+  <div class="btnrow"><button class="btn primary" id="again">Study again</button><button class="btn" id="totype">Type it</button><button class="btn" id="review">Review</button><button class="btn" id="tolobby">Back to the unit</button></div></div>`;
+  reviewBtn();
   $("#again").onclick=()=>startMC(round.deck,round.images);
   $("#totype").onclick=()=>startRound(round.deck,round.images);
   $("#tolobby").onclick=()=>{view={page:"unit",unit:DECKS[round.deck].unit};render();scrollTo(0,0);};  // v3.8.2
@@ -3753,6 +3777,7 @@ function playPage(){
 }
 function setFb(html,state){round.fb=html;round.state=state;playPage();}
 function submit(raw){
+  round.raw=raw;
   const c=classify(raw,round.qs[round.i].deck||round.deck);
   if(c.kind==="empty") return;
   if(c.kind==="nudge"){round.keep=raw;return setFb(`<div class="fb warn">${esc(c.msg)}<small>Free retry. This doesn't count as a try.</small></div>`,"ask");}
@@ -3763,20 +3788,22 @@ function submit(raw){
 }
 function grade(v){
   const q=round.qs[round.i];
+  (q.typed=q.typed||[]).push(round.raw||"");   /* 3.9.5: kept for the round review */
   if(v&&(v.id===q.st.id||(q.st.also||[]).includes(v.id)||q.st.accept.some(a=>norm(a)===v.n))){
     if(round.tries===0){round.credit+=1;round.first++;}else{round.credit+=0.5;round.second++;}
+    q.res=round.tries===0?"first":"second";
     memAnswer(q,round.tries===0?"good":"hard");
     round.lastMissed=false;
     return setFb(`<div class="fb ok"><svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="var(--green)"/><path d="m7 13.5 4 4 8-9" stroke="#111" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div>Correct${round.tries?" <small>On the retry: half credit.</small>":""}</div></div>`,"done");
   }
   round.tries++;
   if(round.tries<2) return setFb(`<div class="fb bad">✕ Not quite<small>One more try.</small></div>`,"ask");
-  round.missed++;round.lastMissed=true;
+  round.missed++;round.lastMissed=true;q.res="missed";
   memAnswer(q,"again");
   setFb(`<div class="fb bad">✕ The answer is ${esc(q.st.name)}</div>`,"done");
 }
 function giveUp(){
-  const q=round.qs[round.i];round.missed++;round.keep="";round.lastMissed=true;
+  const q=round.qs[round.i];round.missed++;round.keep="";round.lastMissed=true;q.res="idk";
   memAnswer(q,"again");
   setFb(`<div class="fb bad">The answer is ${esc(q.st.name)}<small>Counted as missed.</small></div>`,"done");
 }
@@ -3789,6 +3816,7 @@ function finish(){
   if(round.method==="mc") return finishMC();
   if(round.method==="check") return finishCheck();
   if(round.method==="weak") return finishWeak();
+  keepReview();
   const total=round.qs.length,pct=Math.round(round.credit/total*100);
   let prev=null,isHigh=true;
   const starsBefore=starsFor(round.deck);
@@ -3832,10 +3860,77 @@ function resultsPage(){
   <div class="breakdown">${round.first} first try · ${round.second} on retry (half credit) · ${round.missed} missed</div>
   <div class="stats"><div class="stat"><div class="v c-green">${p}%</div><div class="k">Right</div></div><div class="stat"><div class="v c-red">${100-p}%</div><div class="k">Wrong</div></div>
   <div class="stat"><div class="v ${pctClass(p)}">${p}%</div><div class="k">Current score</div></div><div class="stat"><div class="v c-yellow">${R.best}%</div><div class="k">High score</div></div></div>
-  <div class="btnrow"><button class="btn primary" id="again">Play again</button><button class="btn" id="tolobby">Back to the unit</button></div></div>`;
+  <div class="btnrow"><button class="btn primary" id="again">Play again</button><button class="btn" id="review">Review</button><button class="btn" id="tolobby">Back to the unit</button></div></div>`;
+  reviewBtn();
   $("#again").onclick=()=>startRound(round.deck,round.images);
   $("#tolobby").onclick=()=>{view={page:"unit",unit:DECKS[round.deck].unit};render();scrollTo(0,0);};  // v3.8.2
   requestAnimationFrame(()=>requestAnimationFrame(()=>{const f=$("#gfill");if(f)f.style.strokeDashoffset=f.getAttribute("stroke-dasharray")*(1-p/100);const nd=$("#needle");if(nd)nd.setAttribute("transform",`rotate(${-135+270*p/100} 120 120)`);}));
+}
+
+/* ===================== ROUND REVIEW (3.9.5) =====================
+   The last finished round of each deck (and each mastery check / Weak round) is kept in
+   "<slug>.lastRounds", outside the save: every question, what was picked or typed, and the
+   answer. Finishing the next round of that deck overwrites it. Nothing here touches scores,
+   stars, streaks or card memory. */
+const LS_REVIEW=LS.split(".")[0]+".lastRounds", REVIEW_MAX=80;
+function reviewKey(r){return r.method==="check"?"check:"+r.unit:r.method==="weak"?"weak:"+(r.unit||"all"):r.deck;}
+function readReviews(){try{return JSON.parse(localStorage.getItem(LS_REVIEW)||"{}")||{};}catch(e){return {};}}
+function lastReview(key){return readReviews()[key]||null;}
+function keepReview(){
+  try{
+    const r=round,items=r.qs.map(q=>{
+      const dk=DECKS[q.deck||r.deck]||{},st=q.st;
+      const it={name:st.name,clue:st.clue||st.fn||"",deck:r.deck?"":(dk.name||"")};
+      if(!it.clue){const v=q.view||{};it.clue=v.prompt||st.prompt||(st.hint?"Picture question. "+st.hint:"Picture question");}
+      if(r.method==="mc"){it.choices=q.choices.map(c=>c.name);it.right=q.choices.findIndex(c=>c.right);it.picked=q.picked;it.res=q.picked===it.right?"first":"missed";}
+      else{it.typed=q.typed||[];it.res=q.res||"missed";}
+      return it;
+    });
+    const all=readReviews(),key=reviewKey(r);
+    all[key]={key,method:r.method||"type",title:roundName(),unit:r.unit||(r.deck&&DECKS[r.deck]?DECKS[r.deck].unit:null),ts:Date.now(),items};
+    const keys=Object.keys(all).sort((a,b)=>all[b].ts-all[a].ts);
+    keys.slice(REVIEW_MAX).forEach(k=>delete all[k]);
+    localStorage.setItem(LS_REVIEW,JSON.stringify(all));
+  }catch(e){console.error("review keep failed",e);}
+}
+function reviewBtn(){const b=$("#review");if(b)b.onclick=()=>openReview(reviewKey(round),"results");}
+function openReview(key,from){view={page:"review",key,from};render();scrollTo(0,0);}
+function reviewBack(){
+  if(view.from==="results"&&round&&round.result) return {page:"results"};
+  const R=lastReview(view.key);return R&&R.unit?{page:"unit",unit:R.unit}:{page:"lobby"};
+}
+function reviewPage(){
+  const R=lastReview(view.key);
+  if(!R){app.innerHTML=`<div class="top"><div><div class="brand">Round review</div></div></div><p class="note">There's no finished round to review yet.</p><div class="btnrow"><button class="btn" id="rv-back">Back</button></div>`;$("#rv-back").onclick=()=>{view=reviewBack();render();scrollTo(0,0);};return;}
+  const mc=R.method==="mc";
+  const card=it=>{
+    const cls=it.res==="first"?"":it.res==="second"?" half":" bad";
+    let body;
+    if(it.choices){
+      body=`<div class="choices">`+it.choices.map((c,k)=>{
+        const right=k===it.right,picked=k===it.picked;
+        const c2=right?" right":picked?" wrong":" dim";
+        const mark=right?`<span class="mark" aria-label="Correct">✓</span>`:picked?`<span class="mark" aria-label="Your pick">✕</span>`:"";
+        return `<div class="choice${c2}" aria-disabled="true"><span class="ck">${k+1}</span><span class="ct">${esc(c)}${picked&&!right?" <small>(your pick)</small>":""}</span>${mark}</div>`;
+      }).join("")+`</div>`;
+    }else{
+      const typed=(it.typed||[]).filter(t=>t!=null);
+      const last=it.res==="first"||it.res==="second"?typed.length-1:-1;
+      const ys=typed.length?typed.map((t,k)=>`<span class="${k===last?"yes":"no"}">${t.trim()?esc(t):"(blank)"}</span>`).join(", "):"";
+      body=`<p class="rv-a">${it.res==="idk"?`You tapped <b>I don't know</b>${ys?` after typing ${ys}`:""}.`:ys?`You typed ${ys}${it.res==="second"?" (right on the second try)":""}.`:""}</p>
+      ${it.res==="first"?"":`<p class="rv-a">Answer: <b class="yes">${esc(it.name)}</b></p>`}`;
+    }
+    return `<div class="rv-item${cls}">${it.deck?`<p class="rv-deck">${esc(it.deck)}</p>`:""}<p class="rv-q">${esc(it.clue)}</p>${body}</div>`;
+  };
+  const miss=R.items.filter(i=>i.res==="missed"||i.res==="idk"),half=R.items.filter(i=>i.res==="second"),ok=R.items.filter(i=>i.res==="first");
+  const when=new Date(R.ts).toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
+  app.innerHTML=`<div class="top"><div><div class="crumb">${esc(R.title||"")}</div><div class="brand">Round review</div></div></div>
+  <p class="rv-sum">${mc?"Multiple choice":R.method==="check"?"Mastery check":R.method==="weak"?"Weak cards":"Typed round"} · ${esc(when)} · ${ok.length} right${half.length?` · ${half.length} on the second try`:""} · ${miss.length} missed</p>
+  ${miss.length?`<h2 class="sect">Missed · ${miss.length}</h2>${miss.map(card).join("")}`:`<p class="note">Nothing missed this round.</p>`}
+  ${half.length?`<h2 class="sect">Second try · ${half.length}</h2>${half.map(card).join("")}`:""}
+  ${ok.length?`<details class="rv-ok"${miss.length||half.length?"":" open"}><summary class="sect">Right · ${ok.length}</summary>${ok.map(card).join("")}</details>`:""}
+  <div class="btnrow"><button class="btn primary" id="rv-back">${view.from==="results"&&round&&round.result?"Back to results":"Back to the unit"}</button></div>`;
+  $("#rv-back").onclick=()=>{view=reviewBack();render();scrollTo(0,0);};
 }
 
 /* ===================== SAVE HEALTH, BACKUP, INSTALL ===================== */
@@ -3973,6 +4068,7 @@ function go(dest){
   closeMenu();
   const doIt=()=>{if(dest==="home")view={page:"lobby"};else{
       if(view.page==="unit")view={page:"lobby"};
+      else if(view.page==="review"){view=reviewBack();}
       else if(view.page==="play"||view.page==="results"){const u=roundUnit();view=u?{page:"unit",unit:u}:{page:"lobby"};}}
     render();scrollTo(0,0);};
   if(view.page==="play") return confirmLeave(doIt);
