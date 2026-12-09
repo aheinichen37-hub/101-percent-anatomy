@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
-/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 3.9.5 */
+/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 3.10.0 */
 :root{
   --bg:#111113; --panel:#1a1a1d; --panel2:#222226; --line:#2f2f34; --line2:#45454c;
   --fg:#ececee; --muted:#8e8e95; --dim:#5d5d64;
@@ -245,7 +245,7 @@ details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 </div>
 <div id="answerSlot"></div>
 <div id="modalSlot"></div>
-<div id="ver" aria-hidden="true">v3.9.5</div>
+<div id="ver" aria-hidden="true">v3.10.0</div>
 
 <script id="fsrs-vendor">
 /* FSRS-6 scheduler built from ts-fsrs 828447d (tools/fsrs/build.mjs).
@@ -3295,9 +3295,9 @@ function startCheck(uid){
   round={method:"check",unit:uid,deck:null,images:true,qs,i:0,tries:0,credit:0,first:0,second:0,missed:0,state:"ask",fb:"",lastMissed:false};
   view={page:"play"};render();scrollTo(0,0);
 }
-const roundUnit=()=>round.method==="check"||round.method==="weak"?round.unit:DECKS[round.deck].unit;
+const roundUnit=()=>round.method==="check"||round.method==="weak"||round.method==="today"?round.unit:DECKS[round.deck].unit;
 const roundName=()=>round.method==="check"?UNITS.find(u=>u.id===round.unit).name
-  :round.method==="weak"?DECKS[round.qs[Math.min(round.i,round.qs.length-1)].deck].name:DECKS[round.deck].name;
+  :round.method==="weak"||round.method==="today"?DECKS[round.qs[Math.min(round.i,round.qs.length-1)].deck].name:DECKS[round.deck].name;
 
 /* ===================== WEAK CARDS (3.9.0) =====================
    A typed round of the cards you last missed or got on a second try, from any deck (or
@@ -3339,6 +3339,93 @@ function weakResultsPage(){
   reviewBtn();
   $("#again").onclick=()=>startWeak(round.unit);
   $("#tolobby").onclick=()=>{view=round.unit?{page:"unit",unit:round.unit}:{page:"lobby"};render();scrollTo(0,0);};
+}
+/* ===================== TODAY (3.10.0) =====================
+   One button for "what should I study now": cards whose review is due, weak cards, and a
+   few cards never seen before, shuffled into one typed round of up to TODAY_CAP. It plays
+   like a Weak round: mixes decks, is never written to DATA.rounds (so stars, best scores,
+   stats and checks can't see it), and every answer updates card memory. When nothing is due
+   or weak the lobby says "All caught up" and offers Study ahead: the cards coming due soonest
+   plus the new ones. New cards come from decks you have already played, in course order,
+   then from the rest of the course in order. */
+const TODAY_CAP=20, TODAY_NEW=5, TODAY_WEAK=8;
+const isWeak=m=>m&&(m.g==="a"||m.g==="h");
+function seenAll(keep,now){
+  const out=[], mem=DATA.cardMem||{};
+  for(const k of Object.keys(mem)){
+    const m=mem[k]; if(!m||isWeak(m)||!keep(m,now)) continue;
+    const i=k.indexOf("|"), deck=k.slice(0,i), id=k.slice(i+1);
+    if(!DECKS[deck]) continue;
+    const st=itemsFor(deck).find(x=>x.id===id); if(!st) continue;
+    out.push({deck,st,due:m.due,r:retrievability(m,now)});
+  }
+  return out;
+}
+const dueAll=(now=Date.now())=>seenAll((m,t)=>m.due<=t,now).sort((a,b)=>a.r-b.r);
+const aheadAll=(now=Date.now())=>seenAll((m,t)=>m.due>t,now).sort((a,b)=>a.due-b.due);
+function newCards(n){
+  const order=UNITS.filter(u=>!u.soon).flatMap(u=>unitDecks(u.id));
+  const played=new Set(Object.keys(DATA.cardMem||{}).map(k=>k.slice(0,k.indexOf("|"))));
+  DATA.rounds.forEach(r=>{if(r&&r.deck)played.add(r.deck);});
+  const decks=order.filter(d=>played.has(d)).concat(order.filter(d=>!played.has(d)));
+  const out=[];
+  for(const d of decks){
+    for(const st of itemsFor(d)){ if(out.length>=n) return out; if(!memOf(d,st.id)) out.push({deck:d,st}); }
+  }
+  return out;
+}
+function todayCounts(now=Date.now()){return {due:dueAll(now).length,weak:weakAll(now).length,fresh:newCards(TODAY_NEW).length};}
+function todayPlan(ahead=false,now=Date.now()){
+  const fresh=newCards(TODAY_NEW), room=TODAY_CAP-fresh.length, pick=[];
+  if(ahead) pick.push(...aheadAll(now).slice(0,room));
+  else{
+    const weak=weakAll(now), due=dueAll(now);
+    pick.push(...weak.slice(0,TODAY_WEAK));
+    pick.push(...due.slice(0,room-pick.length));
+    pick.push(...weak.slice(TODAY_WEAK,TODAY_WEAK+room-pick.length));
+  }
+  return shuffle(pick.concat(fresh));
+}
+function todayBlock(){
+  const c=todayCounts(), head=`<h2 class="sect">Today</h2>`;
+  if(c.due+c.weak){
+    const n=Math.min(TODAY_CAP,Math.min(c.due+c.weak,TODAY_CAP-c.fresh)+c.fresh);
+    const parts=[c.due&&`${c.due} due for review`,c.weak&&`${c.weak} weak`,c.fresh&&`${c.fresh} new`].filter(Boolean).join(" · ");
+    return `${head}<div class="check open" id="today"><p>${parts}. One typed round of ${n}, mixed from every deck.</p>
+      <button type="button" class="btn primary" id="today-go">Start today · ${n}</button></div>`;
+  }
+  const n=Math.min(TODAY_CAP,aheadAll().length+c.fresh);
+  if(!n) return `${head}<div class="check locked" id="today"><p>All caught up. Nothing is due.</p></div>`;
+  const first=!Object.keys(DATA.cardMem||{}).length;
+  return `${head}<div class="check open" id="today"><p>${first?"Nothing to review yet. Start with a few new cards, or play a deck below.":"All caught up. Nothing is due or weak right now."}</p>
+    <button type="button" class="btn" id="today-ahead">${first?"New cards":"Study ahead"} · ${n}</button></div>`;
+}
+function startToday(ahead=false){
+  const ps=todayPlan(ahead); if(!ps.length) return;
+  const qs=ps.map(p=>({st:p.st,deck:p.deck,view:p.st.views?p.st.views[Math.floor(Math.random()*p.st.views.length)]:null}));
+  round={method:"today",ahead,unit:null,deck:null,images:true,qs,i:0,tries:0,credit:0,first:0,second:0,missed:0,state:"ask",fb:"",lastMissed:false};
+  view={page:"play"};render();scrollTo(0,0);
+}
+function finishToday(){
+  keepReview();
+  const c=todayCounts();
+  round.result={total:round.qs.length,left:c.due+c.weak};
+  view={page:"results"};
+  try{render();}catch(e){console.error(e);}
+  scrollTo(0,0);
+  setTimeout(()=>{try{save();}catch(e){}},0);
+}
+function todayResultsPage(){
+  const R=round.result;
+  app.innerHTML=`<div class="top"><div><div class="crumb">101% Anatomy</div><div class="brand">Today done</div></div></div>
+  <div class="res"><div class="stats"><div class="stat"><div class="v c-green">${round.first}/${R.total}</div><div class="k">Right first try</div></div><div class="stat"><div class="v">${R.left}</div><div class="k">Still due or weak</div></div></div>
+  <div class="breakdown">${round.first} first try · ${round.second} on second try · ${round.missed} missed</div>
+  <div class="breakdown">${R.left?"Cards you missed come back in your next Today round.":"All caught up. Each card comes back when it's due."}</div>
+  <p class="note">Today rounds don't change your high scores, stars or mastery checks. They help each card come back at the right time.</p>
+  <div class="btnrow"><button class="btn primary" id="again">${R.left?"Keep going":"Study ahead"}</button><button class="btn" id="review">Review</button><button class="btn" id="tolobby">Back to the lobby</button></div></div>`;
+  reviewBtn();
+  $("#again").onclick=()=>startToday(!R.left);
+  $("#tolobby").onclick=()=>{view={page:"lobby"};render();scrollTo(0,0);};
 }
 function finishCheck(){
   keepReview();
@@ -3391,6 +3478,7 @@ function showRules(){
   <li><b>Stars</b>50% is 1 star, 80% is 2, and 3 stars needs a perfect run with every card right on the first try.</li>
   <li><b>Multiple choice is for studying</b>It never earns stars or scores. A card counts as ready after 2 right answers in a row.</li>
   <li><b>Mastery check</b>Unlocks when every deck in a unit has 2 stars. It asks 50 random cards. 95% or more is Gold, 100% is Diamond, and a perfect check plus 3 stars on every deck is Ruby. Your best score counts.</li>
+  <li><b>Today</b>One round of up to 20 cards: the ones due for review, your weak cards and 5 new ones, mixed from every deck. When nothing is due, Study ahead plays the cards coming up next.</li>
   <li><b>Weak cards</b>Plays up to 20 cards you missed or got on the second try. The app also tracks when each card should come back for review.</li>
   <li><b>Your progress</b>Saves on this phone only, so don't clear your browser data.</li>
   </ul>
@@ -3406,6 +3494,9 @@ function showRules(){
    updates sees every entry they missed (newest first, at most 4). The last version seen is kept
    in its own key, outside the save, so export, import and sync never carry it. */
 const WHATS_NEW=[
+  {v:"3.10.0",date:"2026-12-09",items:[
+    ["Today","One button at the top of the lobby builds your round: cards due for review, weak cards and 5 new ones, mixed from every deck."],
+    ["All caught up","When nothing is due, Study ahead plays the cards coming up next so you can keep going."]]},
   {v:"3.9.5",date:"2026-12-08",items:[
     ["Round review","After a round, tap Review to see every question: what you picked or typed, and the right answer. Misses come first."],
     ["Last round kept","The last round of each deck stays reviewable until you finish that deck again. Open it from the deck's play menu."]]},
@@ -3435,10 +3526,12 @@ function showWhatsNew(list){
 }
 function lobby(){
   app.innerHTML=`<div class="top"><div class="brand">101<b>%</b> Anatomy</div><button type="button" class="infobtn" id="info-btn" aria-label="How the app works" aria-haspopup="dialog"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="ibg" d="M50 2a44 44 0 1 1 0 88 44 44 0 0 1-8-1l-27 9c-4 1-7-2-5-6l11-14A44 44 0 0 1 50 2z"/><circle class="ifg" cx="50" cy="31" r="7"/><path class="ifg" d="M38 45h18v25h8v6H38v-6h6V51h-6z"/></svg></button></div>${statLine(statsFor(()=>true))}
-  ${weakBlock(null)}
+  ${todayBlock()}${weakBlock(null)}
   <h2 class="sect">Units</h2><div class="grid">${UNITS.map(u=>{if(u.soon)return soonTile(u.name,folderIco);const st=statsFor(r=>r.unit===u.id),k=u.decks.filter(x=>typeof x==="string").length,s=u.decks.length-k;return `<button class="tile" data-unit="${u.id}">${folderIco}<h3>${esc(u.name)}</h3>${tierBadge(u.id)}<div class="meta"><span><b>${k}</b> deck${k>1?"s":""}</span>${s?`<span><b>${s}</b> coming soon</span>`:""}<span>Avg <b class="${pctClass(st.pct)}">${st.pct==null?"—":st.pct+"%"}</b></span></div></button>`}).join("")}</div><p class="credit">Images adapted from OpenStax <i>Anatomy &amp; Physiology 2e</i> (CC BY 4.0), labels removed. Muscle and bone pictures are rendered from BodyParts3D, &copy; The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/" target="_blank" rel="noopener">CC BY-SA 2.1 Japan</a> (Mitsuhashi et al., 2009, <i>Nucleic Acids Research</i> 37:D782), recolored and re-rendered for this app; those pictures are shared under the same license. Figures appear after you answer each card; tap one to enlarge it. Some cards have no figure on purpose. Version 3.4</p>`;
   app.querySelectorAll("[data-unit]").forEach(b=>b.onclick=()=>{view={page:"unit",unit:b.dataset.unit};render();scrollTo(0,0);});
   const wg=$("#weak-go"); if(wg) wg.onclick=()=>startWeak(null);
+  const tg=$("#today-go"); if(tg) tg.onclick=()=>startToday(false);
+  const ta=$("#today-ahead"); if(ta) ta.onclick=()=>startToday(true);
   $("#info-btn").onclick=showRules;
 }
 /* Two dots in a deck tile's corner: what kind of deck it is, and whether it has
@@ -3752,7 +3845,7 @@ function playPage(){
   tag=!showImg?"Images off":v.tag?v.tag:v.close?"Close-up":"Whole cell";
   desc=fnDeck?`<p class="desc">${esc(q.st.fn)}</p>`:"";
   }
-  app.innerHTML=`<div class="top"><div><div class="crumb">${esc(roundName())}</div><div class="brand">${round.method==="mc"?"Study round":round.method==="check"?"Mastery check":round.method==="weak"?"Weak cards":"Round in play"}</div></div></div>
+  app.innerHTML=`<div class="top"><div><div class="crumb">${esc(roundName())}</div><div class="brand">${round.method==="mc"?"Study round":round.method==="check"?"Mastery check":round.method==="weak"?"Weak cards":round.method==="today"?"Today":"Round in play"}</div></div></div>
   <div class="qhead"><span class="qnum">Question ${round.i+1} / ${n}</span><span class="qnum">${tag}</span></div>
   <div class="bar"><i style="width:${(round.i+(round.state==="done"?1:0))/n*100}%"></i></div>
   <h1 class="prompt">${prompt}</h1>
@@ -3816,6 +3909,7 @@ function finish(){
   if(round.method==="mc") return finishMC();
   if(round.method==="check") return finishCheck();
   if(round.method==="weak") return finishWeak();
+  if(round.method==="today") return finishToday();
   keepReview();
   const total=round.qs.length,pct=Math.round(round.credit/total*100);
   let prev=null,isHigh=true;
@@ -3853,6 +3947,7 @@ function resultsPage(){
   if(round.method==="mc") return mcResultsPage();
   if(round.method==="check") return checkResultsPage();
   if(round.method==="weak") return weakResultsPage();
+  if(round.method==="today") return todayResultsPage();
   const R=round.result,p=R.pct;
   app.innerHTML=`<div class="top"><div><div class="crumb">${esc(DECKS[round.deck].name)}</div><div class="brand">Round complete</div></div></div>
   <div class="res">${gaugeSVG(p)}${R.isHigh&&R.prev!=null?`<div class="newhs">New high score</div>`:""}
@@ -3873,7 +3968,7 @@ function resultsPage(){
    answer. Finishing the next round of that deck overwrites it. Nothing here touches scores,
    stars, streaks or card memory. */
 const LS_REVIEW=LS.split(".")[0]+".lastRounds", REVIEW_MAX=80;
-function reviewKey(r){return r.method==="check"?"check:"+r.unit:r.method==="weak"?"weak:"+(r.unit||"all"):r.deck;}
+function reviewKey(r){return r.method==="check"?"check:"+r.unit:r.method==="weak"?"weak:"+(r.unit||"all"):r.method==="today"?"today":r.deck;}
 function readReviews(){try{return JSON.parse(localStorage.getItem(LS_REVIEW)||"{}")||{};}catch(e){return {};}}
 function lastReview(key){return readReviews()[key]||null;}
 function keepReview(){
@@ -3925,7 +4020,7 @@ function reviewPage(){
   const miss=R.items.filter(i=>i.res==="missed"||i.res==="idk"),half=R.items.filter(i=>i.res==="second"),ok=R.items.filter(i=>i.res==="first");
   const when=new Date(R.ts).toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
   app.innerHTML=`<div class="top"><div><div class="crumb">${esc(R.title||"")}</div><div class="brand">Round review</div></div></div>
-  <p class="rv-sum">${mc?"Multiple choice":R.method==="check"?"Mastery check":R.method==="weak"?"Weak cards":"Typed round"} · ${esc(when)} · ${ok.length} right${half.length?` · ${half.length} on the second try`:""} · ${miss.length} missed</p>
+  <p class="rv-sum">${mc?"Multiple choice":R.method==="check"?"Mastery check":R.method==="weak"?"Weak cards":R.method==="today"?"Today":"Typed round"} · ${esc(when)} · ${ok.length} right${half.length?` · ${half.length} on the second try`:""} · ${miss.length} missed</p>
   ${miss.length?`<h2 class="sect">Missed · ${miss.length}</h2>${miss.map(card).join("")}`:`<p class="note">Nothing missed this round.</p>`}
   ${half.length?`<h2 class="sect">Second try · ${half.length}</h2>${half.map(card).join("")}`:""}
   ${ok.length?`<details class="rv-ok"${miss.length||half.length?"":" open"}><summary class="sect">Right · ${ok.length}</summary>${ok.map(card).join("")}</details>`:""}
