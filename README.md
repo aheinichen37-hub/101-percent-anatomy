@@ -16,6 +16,15 @@ opens its play menu, the banner opens the unit page. Questions show one progress
 card (green right, amber retry, red missed) in rounds of 30 or fewer. Code block
 "NIGHT ATLAS (3.11.0)" in index.html. Regression test 2.3.0 checks the segments.
 
+Freeze days: every 7 days studied in a row bank a freeze (2 at most); a missed day uses one
+automatically. Worked out from the days studied (rounds, card memory and the day log in
+"anat101.days", outside the save), so there is no counter in the save.
+
+Unit warm-up: 25 multiple-choice cards from every deck of a unit (at least 2 per deck, the
+rest weighted toward cards not yet ready), offered once the unit's check is unlocked: on the
+home strip, the unit page and the Path node before the check. Feeds ready streaks like any
+study round; no stars or high score; ends with a per-deck breakdown and "Drill <weakest deck>".
+
 ## Today (3.10.0)
 A **Today** block at the top of the lobby builds one typed round of up to 20 cards: weak cards
 (up to 8 first), cards whose review is due (lowest recall first), and 5 cards never seen before,

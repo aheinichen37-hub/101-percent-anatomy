@@ -263,6 +263,20 @@ details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 .dsegs i.s2{background:color-mix(in srgb,var(--c) 70%,var(--panel2))}
 .dsegs i.s3{background:var(--c)}
 .tier-ready{background:rgba(241,194,78,.14);color:var(--yellow)}
+.frzn{color:var(--vessel);font-weight:500;font-size:12.5px;margin-left:4px}
+.wday i.frz{background:rgba(88,166,232,.2);color:var(--vessel)}
+.strip .sbtn{flex:none;border:0;border-radius:10px;padding:9px 12px;font-weight:700;background:var(--yellow);color:#0d1117}
+.strip .sbtn.ghost{background:none;color:var(--yellow);border:1px solid rgba(241,194,78,.45)}
+.strip>span{flex:1}
+.wsub{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.pwarm{width:64px;height:64px;border-radius:50%;border:0;display:grid;place-items:center;background:var(--panel2);color:var(--dim);box-shadow:0 6px 0 #0f141b}
+.pwarm.open{background:#2a2416;color:var(--yellow);box-shadow:inset 0 0 0 3px var(--yellow)}
+.pwarm.cur{box-shadow:inset 0 0 0 3px var(--yellow),0 0 0 9px rgba(241,194,78,.15)}
+.pwarm.done{background:var(--c);color:#0d1117;box-shadow:0 6px 0 color-mix(in srgb,var(--c) 60%,#000)}
+.wrows{width:100%;display:grid;gap:10px;margin:6px 0 8px;text-align:left}
+.wrow{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:14px}
+.wrow i{grid-column:1/-1;height:6px;border-radius:3px;background:var(--panel2);overflow:hidden}
+.wrow em{display:block;height:100%}
 /* Path */
 .psec{position:relative;border-radius:24px;overflow:hidden;margin:14px 0;padding:12px 12px 22px;background-color:color-mix(in srgb,var(--c) 9%,var(--bg))}
 .psec::before{content:"";position:absolute;inset:0;background-image:var(--pat);opacity:.13;pointer-events:none}
@@ -3288,7 +3302,7 @@ function retrievability(m,now=Date.now()){
   try{return sched().model.forgettingCurve({stability:m.s,difficulty:m.d},Math.max(0,(now-m.last)/DAY_MS));}catch(e){return 0;}
 }
 /* An answer in play: record it against the card's own deck and keep it even if the round is abandoned. */
-function memAnswer(q,g){recordGrade(q.deck||round.deck,q.st.id,g);saveLocal();}
+function memAnswer(q,g){logToday();recordGrade(q.deck||round.deck,q.st.id,g);saveLocal();}
 
 /* Weak cards: last answer a miss (Again) or a second try (Hard), least likely to be
    recalled first, then hardest. Capped at WEAK_CAP per round. */
@@ -3358,7 +3372,7 @@ function checkBlock(uid){
   const best=b?`<div class="chkbest">Best <b>${Math.round(b.credit/b.total*100)}%</b> ${tierBadge(uid)}</div>`:"";
   return `<h2 class="sect">Mastery check</h2><div class="check ${k.open?"open":"locked"}" id="checkblock">
     <p>${k.open?`${n} random questions from every deck in this unit, typed. Gold at 95% or more, Diamond at a perfect 100%.`:`Locked. Earn 2 or more stars on every deck first: <b>${k.have} of ${k.total}</b> decks there so far.`}</p>${best}
-    <button type="button" class="btn ${k.open?"primary":""}" id="startcheck" ${k.open?"":'disabled aria-disabled="true"'}>${k.open?(b?"Retake the check":"Start the check"):"Locked"}</button></div>`;
+    ${k.open?`<button type="button" class="btn" id="startwarm">Warm up first<small class="wsub">${WARM_SIZE} multiple-choice cards from every deck</small></button>`:""}<button type="button" class="btn ${k.open?"primary":""}" id="startcheck" ${k.open?"":'disabled aria-disabled="true"'}>${k.open?(b?"Retake the check":"Start the check"):"Locked"}</button></div>`;
 }
 function startCheck(uid){
   if(!checkUnlock(uid).open) return;
@@ -3368,8 +3382,8 @@ function startCheck(uid){
   round={method:"check",unit:uid,deck:null,images:true,qs,i:0,tries:0,credit:0,first:0,second:0,missed:0,state:"ask",fb:"",lastMissed:false};
   view={page:"play"};render();scrollTo(0,0);
 }
-const roundUnit=()=>round.method==="check"||round.method==="weak"||round.method==="today"?round.unit:DECKS[round.deck].unit;
-const roundName=()=>round.method==="check"?UNITS.find(u=>u.id===round.unit).name
+const roundUnit=()=>round.warm||round.method==="check"||round.method==="weak"||round.method==="today"?round.unit:DECKS[round.deck].unit;
+const roundName=()=>round.warm?UNITS.find(u=>u.id===round.unit).name+" warm-up":round.method==="check"?UNITS.find(u=>u.id===round.unit).name
   :round.method==="weak"||round.method==="today"?DECKS[round.qs[Math.min(round.i,round.qs.length-1)].deck].name:DECKS[round.deck].name;
 
 /* ===================== WEAK CARDS (3.9.0) =====================
@@ -3571,6 +3585,8 @@ const WHATS_NEW=[
   {v:"3.11.0",date:"2026-12-09",items:[
     ["New look","A darker, bluer theme. The home screen opens with your week, a 20-card Today round and your streak."],
     ["Path","Every deck of the course on one long trail, a coloured section for each unit, ending in its mastery check. Tap a deck to play it."],
+    ["Freeze days","Every 7 days in a row banks a freeze (2 at most). Miss a day and a freeze covers it, so your streak keeps going."],
+    ["Unit warm-up","Before a mastery check, warm up with 25 multiple-choice cards from every deck in the unit, then drill your weakest deck."],
     ["Progress at a glance","Each unit shows one bar per deck that fills as you earn stars, and questions show a segment per card: green right, red missed."]]},
   {v:"3.10.0",date:"2026-12-09",items:[
     ["Today","One button at the top of the lobby builds your round: cards due for review, weak cards and 5 new ones, mixed from every deck."],
@@ -3632,25 +3648,46 @@ const deckSegs=uid=>`<span class="dsegs" aria-hidden="true">${unitDecks(uid).map
 
 /* Days with any studying, from saved rounds and card memory, as local yyyy-mm-dd. */
 const dayKey=t=>{const d=new Date(t);return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();};
+/* Freeze days: every 7 days studied in a row bank one freeze (2 at most). A day with no
+   studying uses a banked freeze automatically and the streak carries on; with none left the
+   streak starts over. Everything is worked out again from the days studied, so there is no
+   counter to drift: the days come from rounds, card memory and a small day log kept outside
+   the save ("<slug>.days", like the round review), because card memory only keeps each
+   card's last review and Today, Weak and study rounds are never saved as rounds. */
+const LS_DAYS=LS.split(".")[0]+".days", FREEZE_EVERY=7, FREEZE_MAX=2;
+function readDayLog(){try{const a=JSON.parse(localStorage.getItem(LS_DAYS)||"[]");return Array.isArray(a)?a:[];}catch(e){return [];}}
+function logToday(now=Date.now()){try{const k=dayKey(now),a=readDayLog();if(!a.includes(k)){a.push(k);localStorage.setItem(LS_DAYS,JSON.stringify(a.slice(-400)));}}catch(e){}}
 function activeDays(){
-  const s=new Set();
+  const s=new Set(readDayLog());
   (DATA.rounds||[]).forEach(r=>{if(r&&r.ts)s.add(dayKey(r.ts));});
   Object.values(DATA.cardMem||{}).forEach(m=>{if(m&&m.last)s.add(dayKey(m.last));});
   return s;
 }
-function streakDays(days=activeDays(),now=Date.now()){
-  const d=new Date(now);d.setHours(12,0,0,0);
-  if(!days.has(dayKey(d)))d.setDate(d.getDate()-1);
-  let n=0;while(days.has(dayKey(d))){n++;d.setDate(d.getDate()-1);}
-  return n;
+function streakState(days=activeDays(),now=Date.now()){
+  const frozen=new Set(),today=new Date(now);today.setHours(12,0,0,0);
+  const first=[...days].map(k=>{const [y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d,12).getTime();}).filter(t=>t<=today.getTime()).sort((a,b)=>a-b)[0];
+  let streak=0,run=0,freezes=0;
+  const studied=()=>{streak++;run++;if(run%FREEZE_EVERY===0)freezes=Math.min(FREEZE_MAX,freezes+1);};
+  if(first!=null){
+    const d=new Date(first);
+    for(let guard=0;d<today&&guard<4000;guard++){
+      const k=dayKey(d);
+      if(days.has(k)) studied();
+      else if(streak>0&&freezes>0){freezes--;frozen.add(k);}
+      else{streak=0;run=0;}
+      d.setDate(d.getDate()+1);
+    }
+    if(days.has(dayKey(today))) studied();   /* today only adds; an empty today never breaks it yet */
+  }
+  return {streak,freezes,frozen};
 }
 const FLAME=`<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#f1934e" d="M12 2s5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5 1-8.5z"/></svg>`;
-function weekStrip(days=activeDays(),now=Date.now()){
+function weekStrip(days=activeDays(),now=Date.now(),frozen=new Set()){
   const out=[];
   for(let k=6;k>=0;k--){
     const d=new Date(now);d.setHours(12,0,0,0);d.setDate(d.getDate()-k);
-    const on=days.has(dayKey(d)),label="SMTWTFS"[d.getDay()];
-    out.push(`<div class="wday"><i class="${on?"on":k===0?"today":""}">${on?"✓":""}</i>${label}</div>`);
+    const on=days.has(dayKey(d)),fz=frozen.has(dayKey(d)),label="SMTWTFS"[d.getDay()];
+    out.push(`<div class="wday"><i class="${on?"on":fz?"frz":k===0?"today":""}">${on?"✓":fz?"❄":""}</i>${label}</div>`);
   }
   return `<div class="week" aria-label="Days studied this week">${out.join("")}</div>`;
 }
@@ -3673,10 +3710,11 @@ function todayHero(){
 const PATH_ICO=`<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a4 4 0 0 0 0-8h-4a4 4 0 0 1 0-8h6"/></svg>`;
 const WEAK_ICO=`<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg>`;
 const pathNext=()=>{for(const u of UNITS){if(u.soon)continue;for(const d of unitDecks(u.id))if(starsFor(d)<2)return {unit:u.id,deck:d};const k=checkUnlock(u.id);if(k.open&&!unitTier(u.id))return {unit:u.id,check:true};}return null;};
+const WARM_ICO=`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>`;
 function checkStrip(){
   const u=UNITS.find(x=>!x.soon&&checkUnlock(x.id).open&&!checkBest(x.id)); if(!u) return "";
   const p=unitParts(u);
-  return `<button type="button" class="strip" id="check-ready" data-cunit="${u.id}"><span>Unit ${esc(p.n)} check is unlocked<small>${CHECK_SIZE} typed questions from every deck</small></span><b>Take it</b></button>`;
+  return `<div class="strip"><span>Unit ${esc(p.n)} check is unlocked<small>Warm up first: ${WARM_SIZE} multiple-choice cards</small></span><button type="button" class="sbtn" id="warm-go" data-cunit="${u.id}">Warm up</button><button type="button" class="sbtn ghost" id="check-ready" data-cunit="${u.id}">Check</button></div>`;
 }
 function unitRow(u){
   if(u.soon) return soonTile(u.name,folderIco);
@@ -3702,7 +3740,10 @@ function pathPage(){
       if(i) s+=gap(offs[i-1],offs[i]);
       s+=nodeAt(offs[i],`${cur?`<span class="pbub">Start</span>`:""}<button type="button" class="pdot ${st?"done":""} ${cur?"cur":""}" data-pdeck="${d}" aria-label="${esc(DECKS[d].name)}, ${st} of 3 stars">${st?"✓":i+1}</button><span class="plab">${esc(DECKS[d].name)}</span>${st?starRow(st):""}`);
     });
-    s+=gap(offs[offs.length-1]||0,bossOff);
+    const warmOff=offs.length?(offs[offs.length-1]+bossOff)/2:0, wcur=nx&&nx.check&&nx.unit===u.id;
+    s+=gap(offs[offs.length-1]||0,warmOff);
+    s+=nodeAt(warmOff,`${wcur?`<span class="pbub">Warm up</span>`:""}<button type="button" class="pwarm ${tier?"done":k.open?"open":""} ${wcur?"cur":""}" data-pwarm="${u.id}" aria-label="Unit ${esc(p.n)} warm-up">${WARM_ICO}</button><span class="plab">Warm-up</span><span class="psub">${WARM_SIZE} multiple choice${k.open?"":" · opens with the check"}</span>`);
+    s+=gap(warmOff,bossOff);
     const bcls=tier?"done":k.open?"open":"locked";
     s+=nodeAt(bossOff,`<button type="button" class="pboss ${bcls}" data-pcheck="${u.id}" aria-label="Unit ${esc(p.n)} mastery check"><span>★</span></button><span class="plab">Unit ${esc(p.n)} check</span><span class="psub">${tier?TIER_NAME[tier]:k.open?CHECK_SIZE+" typed questions":`${k.have} of ${k.total} decks at 2 stars`}</span>`);
     html+=s+`</div></section>`;
@@ -3710,12 +3751,57 @@ function pathPage(){
   app.innerHTML=html;
   app.querySelectorAll("[data-pdeck]").forEach(b=>b.onclick=()=>chooseHow(b.dataset.pdeck));
   app.querySelectorAll("[data-punit]").forEach(b=>b.onclick=()=>{view={page:"unit",unit:b.dataset.punit};render();scrollTo(0,0);});
+  app.querySelectorAll("[data-pwarm]").forEach(b=>b.onclick=()=>{const uid=b.dataset.pwarm;if(checkUnlock(uid).open)startWarm(uid);else{view={page:"unit",unit:uid};render();scrollTo(0,0);}});
   app.querySelectorAll("[data-pcheck]").forEach(b=>b.onclick=()=>{const uid=b.dataset.pcheck;if(checkUnlock(uid).open)startCheck(uid);else{view={page:"unit",unit:uid};render();scrollTo(0,0);}});
 }
 function openPath(){
   view={page:"path"};render();
-  const cur=app.querySelector(".pdot.cur")||app.querySelector(".pboss.open");
+  const cur=app.querySelector(".pdot.cur")||app.querySelector(".pwarm.cur")||app.querySelector(".pboss.open");
   if(cur) cur.scrollIntoView({block:"center"}); else scrollTo(0,0);
+}
+/* Unit warm-up (3.11.0): one multiple-choice round that pools every deck in a unit, the
+   warm-up before its typed mastery check. WARM_SIZE cards, at least WARM_MIN from every deck
+   so none is skipped, the rest weighted toward cards that aren't ready yet; wrong choices come
+   from each card's own deck like any study round, and identification cards keep their picture.
+   Answers feed each card's ready streak (and a miss marks it weak, like any study round). No
+   stars or high score, never a gate: the check still opens at 2 stars on every deck. Ends with
+   a per-deck breakdown and a button to drill the weakest deck. */
+const WARM_SIZE=25, WARM_MIN=2;
+function warmPlan(uid){
+  const ds=unitDecks(uid),pick=[],used=new Set(),notReady=(d,st)=>streakOf(d,st.id)<READY_AT?1:0;
+  ds.forEach(d=>{shuffle(itemsFor(d).slice()).sort((a,b)=>notReady(d,b)-notReady(d,a)).slice(0,WARM_MIN).forEach(st=>{pick.push({deck:d,st});used.add(d+"|"+st.id);});});
+  const rest=shuffle(ds.flatMap(d=>itemsFor(d).filter(st=>!used.has(d+"|"+st.id)).map(st=>({deck:d,st,w:notReady(d,st)})))).sort((a,b)=>b.w-a.w);
+  pick.push(...rest.slice(0,Math.max(0,WARM_SIZE-pick.length)));
+  return shuffle(pick);
+}
+function startWarm(uid){
+  const qs=warmPlan(uid).map(p=>({st:p.st,deck:p.deck,view:p.st.views?p.st.views[Math.floor(Math.random()*p.st.views.length)]:null,choices:pickChoices(p.deck,p.st),picked:null}));
+  if(!qs.length) return;
+  round={method:"mc",warm:true,unit:uid,deck:null,images:true,qs,i:0,right:0,missed:0,readyBefore:0,state:"ask",fb:"",lastMissed:false};
+  view={page:"play"};render();scrollTo(0,0);
+}
+function finishWarm(){
+  keepReview();
+  const by={};
+  round.qs.forEach(q=>{const b=by[q.deck]||(by[q.deck]={deck:q.deck,right:0,total:0});b.total++;if(q.picked!=null&&q.choices[q.picked]&&q.choices[q.picked].right)b.right++;});
+  const rows=Object.values(by).sort((a,b)=>a.right/a.total-b.right/b.total||b.total-a.total);
+  round.result={right:round.right,total:round.qs.length,rows};
+  view={page:"results"};
+  try{render();}catch(e){console.error(e);}
+  scrollTo(0,0);
+  setTimeout(()=>{try{save();}catch(e){}},0);
+}
+function warmResultsPage(){
+  const R=round.result,u=UNITS.find(x=>x.id===round.unit),p=unitParts(u),c=unitColor(u.id),weak=R.rows[0],pct=Math.round(R.right/R.total*100),open=checkUnlock(u.id).open;
+  app.innerHTML=`<div class="top"><div><div class="crumb">Unit ${esc(p.n)} · ${esc(p.t)}</div><div class="brand">Warm-up done</div></div></div>
+  <div class="res"><div class="stats"><div class="stat"><div class="v ${pctClass(pct)}">${R.right}/${R.total}</div><div class="k">Right</div></div><div class="stat"><div class="v">${pct}%</div><div class="k">Score</div></div></div>
+  <div class="wrows" style="--c:${c}">${R.rows.map(r=>{const q=Math.round(r.right/r.total*100);return `<div class="wrow"><span>${esc(DECKS[r.deck].name)}</span><b>${r.right}/${r.total}</b><i><em style="width:${q}%;background:${q<50?"var(--red)":q<80?"var(--yellow)":"var(--green)"}"></em></i></div>`;}).join("")}</div>
+  <p class="note">Picking the answer is easier than typing it, so this is a warm-up, not a score. The check is the real test.</p>
+  <div class="btnrow">${weak&&weak.right<weak.total?`<button class="btn primary" id="drill">Drill ${esc(DECKS[weak.deck].name)}</button>`:""}${open?`<button class="btn ${weak&&weak.right<weak.total?"":"primary"}" id="tocheck">Take the check</button>`:""}<button class="btn" id="review">Review</button><button class="btn" id="tolobby">Back to the unit</button></div></div>`;
+  reviewBtn();
+  const dr=$("#drill"); if(dr) dr.onclick=()=>startMC(weak.deck,true);
+  const tc=$("#tocheck"); if(tc) tc.onclick=()=>startCheck(round.unit);
+  $("#tolobby").onclick=()=>{view={page:"unit",unit:round.unit};render();scrollTo(0,0);};
 }
 /* The question screen's progress: one segment per card (green right, amber on the retry,
    red missed, the current card in its unit's colour). Long rounds (the 50-card check) get a
@@ -3731,10 +3817,10 @@ function progBar(){
   return `<div class="bar qlong" style="--c:${c}"><i style="width:${done/n*100}%"></i>${round.qs.map((q,j)=>qResult(q)==="bad"?`<b style="left:${(j+.5)/n*100}%"></b>`:"").join("")}</div>`;
 }
 function lobby(){
-  const days=activeDays(),sk=streakDays(days),wn=weakAll(Date.now(),null).length,nx=pathNext();
+  const days=activeDays(),ss=streakState(days),sk=ss.streak,wn=weakAll(Date.now(),null).length,nx=pathNext();
   const nxt=nx?(()=>{const u=UNITS.find(x=>x.id===nx.unit),pp=unitParts(u);return nx.check?`Unit ${pp.n} check next`:`Unit ${pp.n} · ${DECKS[nx.deck].name}`;})():"Every deck done";
-  app.innerHTML=`<div class="top"><div class="brand">101<b>%</b> Anatomy</div><button type="button" class="infobtn" id="info-btn" aria-label="How the app works" aria-haspopup="dialog"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="ibg" d="M50 2a44 44 0 1 1 0 88 44 44 0 0 1-8-1l-27 9c-4 1-7-2-5-6l11-14A44 44 0 0 1 50 2z"/><circle class="ifg" cx="50" cy="31" r="7"/><path class="ifg" d="M38 45h18v25h8v6H38v-6h6V51h-6z"/></svg></button><span class="streak" title="Days in a row you studied">${FLAME}${sk} day${sk===1?"":"s"}</span></div>
-  ${weekStrip(days)}${todayHero()}
+  app.innerHTML=`<div class="top"><div class="brand">101<b>%</b> Anatomy</div><button type="button" class="infobtn" id="info-btn" aria-label="How the app works" aria-haspopup="dialog"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="ibg" d="M50 2a44 44 0 1 1 0 88 44 44 0 0 1-8-1l-27 9c-4 1-7-2-5-6l11-14A44 44 0 0 1 50 2z"/><circle class="ifg" cx="50" cy="31" r="7"/><path class="ifg" d="M38 45h18v25h8v6H38v-6h6V51h-6z"/></svg></button><span class="streak" title="Days in a row you studied">${FLAME}${sk} day${sk===1?"":"s"}<span class="frzn" title="Freeze days banked: each covers one missed day">❄ ${ss.freezes}</span></span></div>
+  ${weekStrip(days,Date.now(),ss.frozen)}${todayHero()}
   <div class="duo"><button type="button" class="bigtile t-path" id="path-go">${PATH_ICO}<b>Path</b><small>${esc(nxt)}</small></button>${wn?`<button type="button" class="bigtile t-weak" id="weak-go">${WEAK_ICO}<b>Weak</b><small>${wn===1?"1 card":wn+" cards"} to fix</small></button>`:`<div class="bigtile t-weak" id="weak" aria-disabled="true">${WEAK_ICO}<b>Weak</b><small>No weak cards yet</small></div>`}</div>
   ${checkStrip()}
   <h2 class="sect">Units</h2><div class="urows">${UNITS.map(unitRow).join("")}</div><p class="credit">Images adapted from OpenStax <i>Anatomy &amp; Physiology 2e</i> (CC BY 4.0), labels removed. Muscle and bone pictures are rendered from BodyParts3D, &copy; The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/" target="_blank" rel="noopener">CC BY-SA 2.1 Japan</a> (Mitsuhashi et al., 2009, <i>Nucleic Acids Research</i> 37:D782), recolored and re-rendered for this app; those pictures are shared under the same license. Figures appear after you answer each card; tap one to enlarge it. Some cards have no figure on purpose. Version 3.4</p>`;
@@ -3744,6 +3830,7 @@ function lobby(){
   const ta=$("#today-ahead"); if(ta) ta.onclick=()=>startToday(true);
   $("#path-go").onclick=openPath;
   const cr=$("#check-ready"); if(cr) cr.onclick=()=>{view={page:"unit",unit:cr.dataset.cunit};render();scrollTo(0,0);};
+  const wu=$("#warm-go"); if(wu) wu.onclick=()=>startWarm(wu.dataset.cunit);
   $("#info-btn").onclick=showRules;
 }
 /* Two dots in a deck tile's corner: what kind of deck it is, and whether it has
@@ -3775,6 +3862,7 @@ function unitPage(uid){
   <div class="grid">${u.decks.map(id=>{if(typeof id!=="string")return soonTile(id.soon,deckIco);const d=DECKS[id];const hs=DATA.best[id];return `<button class="tile" data-deck="${id}">${deckDots(d)}${deckIco}<h3>${esc(d.name)}</h3><div class="meta"><span><b>${itemsFor(id).length}</b> questions</span><span>High score <b class="${pctClass(hs??null)}">${hs==null?"—":hs+"%"}</b></span></div>${starRow(starsFor(id))}${readyBlock(id)}<span class="play">Play</span></button>`}).join("")}</div>`;
   app.querySelectorAll("[data-deck]").forEach(b=>b.onclick=()=>chooseHow(b.dataset.deck));
   const sc=$("#startcheck"); if(sc&&!sc.disabled) sc.onclick=()=>startCheck(uid);
+  const sw=$("#startwarm"); if(sw) sw.onclick=()=>startWarm(uid);
   const wg=$("#weak-go"); if(wg) wg.onclick=()=>startWeak(uid);
 }
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
@@ -3979,22 +4067,24 @@ function mcChoices(q){
 function pickChoice(k){
   if(!round||round.method!=="mc"||round.state!=="ask") return;
   const q=round.qs[round.i],c=q.choices[k]; if(!c) return;
-  q.picked=k;
+  q.picked=k;logToday();
+  const qd=q.deck||round.deck;   /* 3.11.0: a warm-up mixes decks */
   if(c.right){
-    const n=streakOf(round.deck,q.st.id)+1;
-    setStreak(round.deck,q.st.id,n);
+    const n=streakOf(qd,q.st.id)+1;
+    setStreak(qd,q.st.id,n);
     round.right++;round.lastMissed=false;
     const note=n>=READY_AT?"Ready. This card is locked in.":`${READY_AT-n} more in a row and it's ready.`;
     setFb(`<div class="fb ok"><svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="var(--green)"/><path d="m7 13.5 4 4 8-9" stroke="#111" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div>Correct <small>${note}</small></div></div>`,"done");
   }else{
-    setStreak(round.deck,q.st.id,0);
-    recordGrade(round.deck,q.st.id,"again");   /* 3.9.0: a multiple-choice miss marks the card weak; a right pick changes no memory */
+    setStreak(qd,q.st.id,0);
+    recordGrade(qd,q.st.id,"again");   /* 3.9.0: a multiple-choice miss marks the card weak; a right pick changes no memory */
     round.missed++;round.lastMissed=true;
     setFb(`<div class="fb bad">✕ The answer is ${esc(q.st.name)}<small>Its streak starts over.</small></div>`,"done");
   }
   saveLocal();
 }
 function finishMC(){
+  if(round.warm) return finishWarm();
   keepReview();
   const total=round.qs.length,r=readiness(round.deck);
   round.result={right:round.right,total,ready:r.ready,readyBefore:round.readyBefore,pct:r.pct,cards:r.total};
@@ -4004,6 +4094,7 @@ function finishMC(){
   setTimeout(()=>{try{save();}catch(e){}},0);
 }
 function mcResultsPage(){
+  if(round.warm) return warmResultsPage();
   const R=round.result,gain=R.ready-R.readyBefore;
   app.innerHTML=`<div class="top"><div><div class="crumb">${esc(DECKS[round.deck].name)}</div><div class="brand">Study round complete</div></div></div>
   <div class="res"><div class="stats"><div class="stat"><div class="v c-green">${R.right}/${R.total}</div><div class="k">Right this round</div></div><div class="stat"><div class="v">${R.pct}%</div><div class="k">Deck ready</div></div></div>
@@ -4057,7 +4148,7 @@ function playPage(){
   tag=!showImg?"Images off":v.tag?v.tag:v.close?"Close-up":"Whole cell";
   desc=fnDeck?`<p class="desc">${esc(q.st.fn)}</p>`:"";
   }
-  app.innerHTML=`<div class="top"><div><div class="crumb">${esc(roundName())}</div><div class="brand">${round.method==="mc"?"Study round":round.method==="check"?"Mastery check":round.method==="weak"?"Weak cards":round.method==="today"?"Today":"Round in play"}</div></div></div>
+  app.innerHTML=`<div class="top"><div><div class="crumb">${esc(roundName())}</div><div class="brand">${round.warm?"Warm-up":round.method==="mc"?"Study round":round.method==="check"?"Mastery check":round.method==="weak"?"Weak cards":round.method==="today"?"Today":"Round in play"}</div></div></div>
   <div class="qhead"><span class="qnum">Question ${round.i+1} / ${n}</span><span class="qnum">${tag}</span></div>
   ${progBar()}
   <h1 class="prompt">${prompt}</h1>
@@ -4180,7 +4271,7 @@ function resultsPage(){
    answer. Finishing the next round of that deck overwrites it. Nothing here touches scores,
    stars, streaks or card memory. */
 const LS_REVIEW=LS.split(".")[0]+".lastRounds", REVIEW_MAX=80;
-function reviewKey(r){return r.method==="check"?"check:"+r.unit:r.method==="weak"?"weak:"+(r.unit||"all"):r.method==="today"?"today":r.deck;}
+function reviewKey(r){return r.warm?"warm:"+r.unit:r.method==="check"?"check:"+r.unit:r.method==="weak"?"weak:"+(r.unit||"all"):r.method==="today"?"today":r.deck;}
 function readReviews(){try{return JSON.parse(localStorage.getItem(LS_REVIEW)||"{}")||{};}catch(e){return {};}}
 function lastReview(key){return readReviews()[key]||null;}
 function keepReview(){
