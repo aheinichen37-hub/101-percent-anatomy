@@ -4,7 +4,28 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 3.10.0
+Current version: 4.0.0
+
+## Night Atlas look and the Path (4.0.0)
+A unit with Gold, Diamond or Ruby turns that colour (brushed gold, cut-gem Diamond and Ruby) on its home row and Path section.
+
+A darker blue-black theme. The home screen opens with a week strip and streak (days studied,
+read from rounds and card memory; no save fields), the Today card, two big tiles (Path and
+Weak), a strip when a unit's check is unlocked, and the units as coloured rows with one bar
+per deck (shade = stars). The Path page shows every deck of the course in order on one trail,
+one coloured, patterned section per unit, each ending in its mastery check; tapping a deck
+opens its play menu, the banner opens the unit page. Questions show one progress segment per
+card (green right, amber retry, red missed) in rounds of 30 or fewer. Code block
+"NIGHT ATLAS (4.0.0)" in index.html. Regression test 2.3.0 checks the segments.
+
+Freeze days: every 7 days studied in a row bank a freeze (2 at most); a missed day uses one
+automatically. Worked out from the days studied (rounds, card memory and the day log in
+"anat101.days", outside the save), so there is no counter in the save.
+
+Unit warm-up: 25 multiple-choice cards from every deck of a unit (at least 2 per deck, the
+rest weighted toward cards not yet ready), offered once the unit's check is unlocked: on the
+home strip, the unit page and the Path node before the check. Feeds ready streaks like any
+study round; no stars or high score; ends with a per-deck breakdown and "Drill <weakest deck>".
 
 ## Today (3.10.0)
 A **Today** block at the top of the lobby builds one typed round of up to 20 cards: weak cards
