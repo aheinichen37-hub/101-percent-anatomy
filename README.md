@@ -4,7 +4,17 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 3.10.0
+Current version: 3.11.0
+
+## Night Atlas look and the Path (3.11.0)
+A darker blue-black theme. The home screen opens with a week strip and streak (days studied,
+read from rounds and card memory; no save fields), the Today card, two big tiles (Path and
+Weak), a strip when a unit's check is unlocked, and the units as coloured rows with one bar
+per deck (shade = stars). The Path page shows every deck of the course in order on one trail,
+one coloured, patterned section per unit, each ending in its mastery check; tapping a deck
+opens its play menu, the banner opens the unit page. Questions show one progress segment per
+card (green right, amber retry, red missed) in rounds of 30 or fewer. Code block
+"NIGHT ATLAS (3.11.0)" in index.html. Regression test 2.3.0 checks the segments.
 
 ## Today (3.10.0)
 A **Today** block at the top of the lobby builds one typed round of up to 20 cards: weak cards

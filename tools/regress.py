@@ -1,4 +1,4 @@
-"""101% Anatomy regression playtest, v2.2.0. Run before EVERY release.
+"""101% Anatomy regression playtest, v2.3.0. Run before EVERY release.
 
 Usage: python3 tools/regress.py index.html [mode] [--tabs N|auto] [--seed N]
 
@@ -24,6 +24,8 @@ How it stays fast (v2.0; v2.1.0 clicks through the new "Type it" step):
     (Playwright taps) still runs on the first, middle and last card of every round
   - it waits for the page to be ready instead of sleeping a fixed time
   - the frozen-save check replays three decks instead of the whole app
+  - v2.3.0 (3.11.0): rounds of 30 cards or fewer show one progress segment per card; at the last
+    question every segment must be filled (right, retry or missed). Longer rounds keep the bar.
   - v2.2.0 (3.9.0): every mode ends with a Weak Cards pass on the saved stats from the first pass:
     card memory must have been saved, the lobby's Weak cards button tapped for real, the round
     played to its results, and no round added to the saved rounds (weak rounds never count)
@@ -32,7 +34,7 @@ Every deck's random answers come from --seed (printed in the result line), so a 
 import argparse, asyncio, functools, hashlib, http.server, json, os, random, sys, threading, time
 from playwright.async_api import async_playwright
 
-ap = argparse.ArgumentParser(description="101% Anatomy regression playtest v2.2.0")
+ap = argparse.ArgumentParser(description="101% Anatomy regression playtest v2.3.0")
 ap.add_argument("page", nargs="?", default="index.html")
 mg = ap.add_mutually_exclusive_group()
 mg.add_argument("--quick", action="store_true")
@@ -88,7 +90,7 @@ const answer=async(kind,acc,P)=>{
   else{put(acc,P);press("#go",P);}
   await tick();};
 const checks=(o,P)=>{
-  if(o.last){const w=q(".bar i").style.width;if(w!=="100%")P.push("progress bar at last question is "+w);}
+  if(o.last){const sg=document.querySelectorAll(".qsegs i");if(sg.length){const left=[...sg].filter(i=>!/\b(ok|half|bad)\b/.test(i.className)).length;if(left)P.push("progress segments at last question: "+left+" not filled");}else{const w=q(".bar i").style.width;if(w!=="100%")P.push("progress bar at last question is "+w);}}
   if(o.ident){const st=round.qs[round.i].st,hasTip=!!st.tip,hasImg=!!idFiles(st);
     const tip=document.querySelectorAll("#tip").length,aimg=document.querySelectorAll("#aimg").length;
     if(tip!==(o.missed&&hasTip?1:0))P.push(st.id+": tip shown="+tip+", missed="+o.missed+", has tip="+hasTip);
