@@ -4,7 +4,17 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 3.9.5
+Current version: 3.10.0
+
+## Today (3.10.0)
+A **Today** block at the top of the lobby builds one typed round of up to 20 cards: weak cards
+(up to 8 first), cards whose review is due (lowest recall first), and 5 cards never seen before,
+shuffled together. New cards come from decks already played, in course order, then from the rest
+of the course. When nothing is due or weak it says **All caught up** and offers **Study ahead**:
+the cards coming due soonest plus the new ones. A first-time player sees **New cards** instead.
+Like Weak rounds, Today rounds are never written to `DATA.rounds`, so stars, high scores, stats
+and checks can't see them; every answer updates card memory. Code block "TODAY (3.10.0)" in
+`index.html`. No save fields were added.
 
 ## Round review (3.9.5)
 Every results screen (typed, multiple choice, mastery check, Weak cards) has a **Review** button.

@@ -9,7 +9,6 @@ Side ideas Andrew mentions while we work on something else. Claude adds new ones
 - **Sharing is just the Pages link for now**: friends install it to the home screen and keep their own progress on their own phone; accounts and cloud sync stay parked. Possible later step: copy-my-save / paste-to-restore button with no server. *(2026-12-04)*
 
 ### Next four releases (roadmap v1.1.0, brainstorm 2026-11-25)
-- **Today session** (3.10.0): one button mixing due reviews, weak cards and a little new material; "all caught up" empty state with Study ahead. *(2026-11-25)*
 - **Streak with freeze days** (3.10.0, Claude's proposal, not yet confirmed): forgiving streak, local dates, freezes banked automatically. *(2026-11-25)*
 - **Unit Readiness warm-up inside Today** (3.10.0): offered when a unit's check is unlocked but not taken. *(2026-11-25)*
 - **Path with body silhouette and unit trails** (4.0.0): Path / Library / Weak tabs; the body fills in as units are mastered; each unit opens a trail of its decks with the mastery check as the boss node; mockups approved before code. *(2026-11-25)*
@@ -70,6 +69,7 @@ Side ideas Andrew mentions while we work on something else. Claude adds new ones
 - **Mirror the test into the claude.ai project as `claude/101-anatomy-regression-test-v2.0.py`** once there's room (the project is over its size limit; the old v1 copy there is out of date). *(2026-11-07)*
 
 ## Done
+- **Today session** shipped in 3.10.0 (2026-12-09): one button mixing due, weak and 5 new cards; "All caught up" with Study ahead. The Unit Readiness warm-up and the streak are still open.
 - Card memory and Weak cards (3.9.0, 2026-11-26): FSRS-6 (Andrew's pick over the library's new FSRS-7 default), whole days, 90% retention, 120-day cap; typed answers grade Good/Hard/Again, multiple-choice misses count as Again and right picks change nothing; memory keyed by deck + card; save schema 4 with a frozen pre-upgrade copy; Weak cards round (up to 20, weakest first) on the lobby and each unit page, never saved as a round. Covers the parked "Weak cards only round" (2026-11-20) with card memory instead of multiple-choice readiness.
 - Picture fix pass (3.8.3, 2026-11-25): all 291 textbook pictures checked by eye; 162 fixed (leftover labels covered, spots moved onto the structure), via `tools/id-fixes.json` and `tools/idimg/patch_pics.py`; `tools/idimg/scan_pics.py` added as a check. Left for a look on the phone: Lower esophageal sphincter (the figure doesn't show it), Lesser trochanter (outside the crop), Hair medulla/cortex/cuticle (the drawing only marks the hair), Acetabulum, Lateral epicondyle, Glenoid cavity, Subscapular fossa, Labia majora/minora (spots left as built).
 - Small fixes (3.8.2, 2026-11-25): deck results screens get "Back to the unit" in place of Lobby; "Did you mean" never offers an answer with a different number (13 for 12 rib pairs is now just a wrong try). Andrew also reported capitals being corrected; not reproducible (case is already ignored), dropped at his call.
