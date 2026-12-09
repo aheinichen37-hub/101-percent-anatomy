@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
-/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 3.11.0 */
+/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 4.0.0 */
 :root{
   --bg:#0d1117; --panel:#161c24; --panel2:#1e2630; --line:#29323d; --line2:#3a4553;
   --fg:#e9edf2; --muted:#8b96a3; --dim:#5d6773;
@@ -229,7 +229,7 @@ details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 .zoomx{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:61;width:44px;height:44px;border-radius:10px;border:0;background:var(--bg);color:var(--fg);font-size:22px;font-weight:600}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-width:430px){.prompt{font-size:24px}.stat .v{font-size:26px}.brand,.infobtn{font-size:22px}}
-/* 3.11.0 Night Atlas: home, Path and question screen */
+/* 4.0.0 Night Atlas: home, Path and question screen */
 :root{--vessel:#58a6e8}
 .top .streak{margin-left:auto;display:flex;gap:6px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-weight:600;font-size:14px;white-space:nowrap}
 .week{display:flex;justify-content:space-between;margin:14px 0 14px}
@@ -263,6 +263,17 @@ details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 .dsegs i.s2{background:color-mix(in srgb,var(--c) 70%,var(--panel2))}
 .dsegs i.s3{background:var(--c)}
 .tier-ready{background:rgba(241,194,78,.14);color:var(--yellow)}
+/* 4.0.0: a unit that earns Gold, Diamond or Ruby turns that colour, with a texture: brushed metal for Gold, cut facets for Diamond and Ruby */
+.urow.tg-gold,.psec.tg-gold .pban{--tink:#3a2a00;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%278%27%20height%3D%278%27%3E%3Cpath%20d%3D%27M0%208L8%200%27%20stroke%3D%27%233a2a00%27%20stroke-opacity%3D%270.18%27%20stroke-width%3D%271%27%2F%3E%3C%2Fsvg%3E"),linear-gradient(120deg,#f6d365,#c9971c);color:#3a2a00;border:0;box-shadow:0 4px 0 color-mix(in srgb,#c9971c 60%,#000)}
+.psec.tg-gold{background-color:color-mix(in srgb,#c9971c 16%,var(--bg))}
+.urow.tg-diamond,.psec.tg-diamond .pban{--tink:#06324a;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2760%27%20height%3D%2752%27%3E%3Cpath%20d%3D%27M0%2026L15%200h30l15%2026-15%2026H15z%20M15%200l15%2026L45%200%20M15%2052l15-26%2015%2026%20M0%2026h60%27%20fill%3D%27none%27%20stroke%3D%27%2306324a%27%20stroke-opacity%3D%270.25%27%20stroke-width%3D%271.2%27%2F%3E%3C%2Fsvg%3E"),linear-gradient(120deg,#d8f3ff,#7ccfff);color:#06324a;border:0;box-shadow:0 4px 0 color-mix(in srgb,#7ccfff 60%,#000)}
+.psec.tg-diamond{background-color:color-mix(in srgb,#7ccfff 16%,var(--bg))}
+.urow.tg-ruby,.psec.tg-ruby .pban{--tink:#ffffff;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2760%27%20height%3D%2752%27%3E%3Cpath%20d%3D%27M0%2026L15%200h30l15%2026-15%2026H15z%20M15%200l15%2026L45%200%20M15%2052l15-26%2015%2026%20M0%2026h60%27%20fill%3D%27none%27%20stroke%3D%27%23ffffff%27%20stroke-opacity%3D%270.22%27%20stroke-width%3D%271.2%27%2F%3E%3C%2Fsvg%3E"),linear-gradient(120deg,#ff8a8f,#b3122a);color:#ffffff;border:0;box-shadow:0 4px 0 color-mix(in srgb,#b3122a 60%,#000)}
+.psec.tg-ruby{background-color:color-mix(in srgb,#b3122a 16%,var(--bg))}
+.urow[class*='tg-'] .unum{color:inherit}
+.urow[class*='tg-'] .tier{background:rgba(255,255,255,.28);color:inherit}
+.urow[class*='tg-'] .dsegs i{background:color-mix(in srgb,var(--tink) 12%,transparent)}.urow[class*='tg-'] .dsegs i.s1{background:color-mix(in srgb,var(--tink) 28%,transparent)}.urow[class*='tg-'] .dsegs i.s2{background:color-mix(in srgb,var(--tink) 42%,transparent)}.urow[class*='tg-'] .dsegs i.s3{background:color-mix(in srgb,var(--tink) 58%,transparent)}
+.psec[class*='tg-'] .pt{background:rgba(255,255,255,.28)}
 .frzn{color:var(--vessel);font-weight:500;font-size:12.5px;margin-left:4px}
 .wday i.frz{background:rgba(88,166,232,.2);color:var(--vessel)}
 .strip .sbtn{flex:none;border:0;border-radius:10px;padding:9px 12px;font-weight:700;background:var(--yellow);color:#0d1117}
@@ -332,7 +343,7 @@ details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 </div>
 <div id="answerSlot"></div>
 <div id="modalSlot"></div>
-<div id="ver" aria-hidden="true">v3.11.0</div>
+<div id="ver" aria-hidden="true">v4.0.0</div>
 
 <script id="fsrs-vendor">
 /* FSRS-6 scheduler built from ts-fsrs 828447d (tools/fsrs/build.mjs).
@@ -3582,7 +3593,8 @@ function showRules(){
    updates sees every entry they missed (newest first, at most 4). The last version seen is kept
    in its own key, outside the save, so export, import and sync never carry it. */
 const WHATS_NEW=[
-  {v:"3.11.0",date:"2026-12-09",items:[
+  {v:"4.0.0",date:"2026-12-09",items:[
+    ["Gold, Diamond and Ruby units","A unit that earns a tier turns that colour on the home screen and the Path: brushed gold, or cut-gem Diamond and Ruby."],
     ["New look","A darker, bluer theme. The home screen opens with your week, a 20-card Today round and your streak."],
     ["Path","Every deck of the course on one long trail, a coloured section for each unit, ending in its mastery check. Tap a deck to play it."],
     ["Freeze days","Every 7 days in a row banks a freeze (2 at most). Miss a day and a freeze covers it, so your streak keeps going."],
@@ -3618,7 +3630,7 @@ function showWhatsNew(list){
   $("#news-x").onclick=()=>{$("#modalSlot").innerHTML="";};
   $("#news-x").focus({preventScroll:true}); $("#modalSlot").querySelector(".modal").scrollTop=0;
 }
-/* ===================== NIGHT ATLAS (3.11.0) =====================
+/* ===================== NIGHT ATLAS (4.0.0) =====================
    The redesign Andrew picked on 2026-12-09: a darker blue-black look, a home screen led by
    the week strip and the Today card, two big tiles (Path, Weak), the units as coloured rows
    with one bar per deck, and the Path: every deck of the course in order on one long trail,
@@ -3720,7 +3732,8 @@ function unitRow(u){
   if(u.soon) return soonTile(u.name,folderIco);
   const p=unitParts(u),k=checkUnlock(u.id),t=tierBadge(u.id);
   const pill=t||(k.open?`<span class="tier tier-ready">Check ready</span>`:"");
-  return `<button class="urow" data-unit="${u.id}" style="--c:${unitColor(u.id)}"><span class="unum">${esc(p.n)}</span><span class="ubody"><span class="uname">${esc(p.t)}</span>${deckSegs(u.id)}</span>${pill}</button>`;
+  const tg=unitTier(u.id);
+  return `<button class="urow${tg?" tg-"+tg:""}" data-unit="${u.id}" style="--c:${unitColor(u.id)}"><span class="unum">${esc(p.n)}</span><span class="ubody"><span class="uname">${esc(p.t)}</span>${deckSegs(u.id)}</span>${pill}</button>`;
 }
 function pathPage(){
   const nx=pathNext(), XO=[0,56,84,56,0,-56,-84,-56];
@@ -3731,7 +3744,7 @@ function pathPage(){
   for(const u of UNITS){
     if(u.soon) continue;
     const p=unitParts(u),c=unitColor(u.id),k=checkUnlock(u.id),tier=unitTier(u.id),ds=unitDecks(u.id);
-    let s=`<section class="psec" style="--c:${c};--pat:${esc(unitPatBg(u.id))}"><button type="button" class="pban" data-punit="${u.id}"><span><small>Unit ${esc(p.n)}</small><b>${esc(p.t)}</b></span>${tier?`<span class="pt">${TIER_NAME[tier]}</span>`:""}</button><div class="ptrail">`;
+    let s=`<section class="psec${tier?" tg-"+tier:""}" style="--c:${c};--pat:${esc(unitPatBg(u.id))}"><button type="button" class="pban" data-punit="${u.id}"><span><small>Unit ${esc(p.n)}</small><b>${esc(p.t)}</b></span>${tier?`<span class="pt">${TIER_NAME[tier]}</span>`:""}</button><div class="ptrail">`;
     const offs=[];
     ds.forEach(()=>offs.push(XO[(step++)%XO.length]));
     const bossOff=XO[(step++)%XO.length];
@@ -3759,7 +3772,7 @@ function openPath(){
   const cur=app.querySelector(".pdot.cur")||app.querySelector(".pwarm.cur")||app.querySelector(".pboss.open");
   if(cur) cur.scrollIntoView({block:"center"}); else scrollTo(0,0);
 }
-/* Unit warm-up (3.11.0): one multiple-choice round that pools every deck in a unit, the
+/* Unit warm-up (4.0.0): one multiple-choice round that pools every deck in a unit, the
    warm-up before its typed mastery check. WARM_SIZE cards, at least WARM_MIN from every deck
    so none is skipped, the rest weighted toward cards that aren't ready yet; wrong choices come
    from each card's own deck like any study round, and identification cards keep their picture.
@@ -4068,7 +4081,7 @@ function pickChoice(k){
   if(!round||round.method!=="mc"||round.state!=="ask") return;
   const q=round.qs[round.i],c=q.choices[k]; if(!c) return;
   q.picked=k;logToday();
-  const qd=q.deck||round.deck;   /* 3.11.0: a warm-up mixes decks */
+  const qd=q.deck||round.deck;   /* 4.0.0: a warm-up mixes decks */
   if(c.right){
     const n=streakOf(qd,q.st.id)+1;
     setStreak(qd,q.st.id,n);

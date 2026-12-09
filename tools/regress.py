@@ -24,7 +24,7 @@ How it stays fast (v2.0; v2.1.0 clicks through the new "Type it" step):
     (Playwright taps) still runs on the first, middle and last card of every round
   - it waits for the page to be ready instead of sleeping a fixed time
   - the frozen-save check replays three decks instead of the whole app
-  - v2.3.0 (3.11.0): rounds of 30 cards or fewer show one progress segment per card; at the last
+  - v2.3.0 (4.0.0): rounds of 30 cards or fewer show one progress segment per card; at the last
     question every segment must be filled (right, retry or missed). Longer rounds keep the bar.
   - v2.2.0 (3.9.0): every mode ends with a Weak Cards pass on the saved stats from the first pass:
     card memory must have been saved, the lobby's Weak cards button tapped for real, the round
