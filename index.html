@@ -285,7 +285,7 @@ details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 .pban small{font-size:12px;font-weight:600;opacity:.75}
 .pban b{font:700 24px/1.05 var(--display)}
 .pt{background:rgba(13,17,23,.18);border-radius:99px;padding:4px 10px;font-weight:700;font-size:12px}
-.ptrail{position:relative;padding-top:18px}
+.ptrail{position:relative;padding-top:40px}
 .pnode{position:relative;display:grid;justify-items:center;transform:translateX(var(--x));width:150px;margin:0 auto;text-align:center}
 .pdot{width:66px;height:60px;border-radius:50%;border:0;display:grid;place-items:center;font:700 22px var(--display);background:var(--panel2);color:var(--dim);box-shadow:0 6px 0 #0f141b}
 .pdot.done{background:var(--c);color:#0d1117;box-shadow:0 6px 0 color-mix(in srgb,var(--c) 60%,#000)}
@@ -3731,7 +3731,7 @@ function pathPage(){
   for(const u of UNITS){
     if(u.soon) continue;
     const p=unitParts(u),c=unitColor(u.id),k=checkUnlock(u.id),tier=unitTier(u.id),ds=unitDecks(u.id);
-    let s=`<section class="psec" style="--c:${c};--pat:${unitPatBg(u.id)}"><button type="button" class="pban" data-punit="${u.id}"><span><small>Unit ${esc(p.n)}</small><b>${esc(p.t)}</b></span>${tier?`<span class="pt">${TIER_NAME[tier]}</span>`:""}</button><div class="ptrail">`;
+    let s=`<section class="psec" style="--c:${c};--pat:${esc(unitPatBg(u.id))}"><button type="button" class="pban" data-punit="${u.id}"><span><small>Unit ${esc(p.n)}</small><b>${esc(p.t)}</b></span>${tier?`<span class="pt">${TIER_NAME[tier]}</span>`:""}</button><div class="ptrail">`;
     const offs=[];
     ds.forEach(()=>offs.push(XO[(step++)%XO.length]));
     const bossOff=XO[(step++)%XO.length];
