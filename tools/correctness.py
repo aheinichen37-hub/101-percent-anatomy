@@ -1,4 +1,4 @@
-"""101% Anatomy CORRECTNESS test, v1.0. Companion to regress.py (which checks the app *behaves*;
+"""101% Anatomy CORRECTNESS test, v1.3.0. Companion to regress.py (which checks the app *behaves*;
 this checks the app is *right*).
 
 Usage: python3 tools/correctness.py [index.html] [--tabs N] [--decks a,b] [--strict]
@@ -17,6 +17,9 @@ Errors (exit 1):
   - a card's textbook figure file does not load
   - (v1.1.0) a multiple-choice card does not get 4 distinct choices with exactly one right, or offers a wrong choice that is also right
   - (v1.2.0) a multiple-choice card mixes numbers with words, or numbers with different units
+  - (v1.3.0) a scenario card without 4 distinct choices and exactly one right, or an order card with
+    fewer than 3 or repeated items; picking the right choice or tapping the right order is not marked
+    correct; a card's extra wordings (v) contain its answer (warning)
   - typing the right answer on the first card is not marked correct, or "zzzz" twice is not marked wrong
 Warnings (shown; errors only with --strict):
   - two cards in one deck accept the same answer (ambiguous)
@@ -25,7 +28,7 @@ Warnings (shown; errors only with --strict):
 import argparse, asyncio, functools, http.server, json, os, sys, threading
 from playwright.async_api import async_playwright
 
-ap = argparse.ArgumentParser(description="101% Anatomy correctness test v1.2.0")
+ap = argparse.ArgumentParser(description="101% Anatomy correctness test v1.3.0")
 ap.add_argument("page", nargs="?", default="index.html")
 ap.add_argument("--tabs", type=int, default=4)
 ap.add_argument("--decks", help="comma-separated deck ids")
@@ -58,6 +61,7 @@ const px=img=>{const c=document.createElement("canvas");c.width=img.naturalWidth
 const seen=new Set(),owner=new Map();
 for(const st of items){
   if(seen.has(st.id))E.push(st.id+": duplicate card id");seen.add(st.id);
+  (st.v||[]).forEach(v=>{if(norm(v).includes(norm(st.name))&&norm(st.name).length>3)W.push(st.id+": extra wording gives away '"+st.name+"'");});
   if(!st.accept||!st.accept.length){E.push(st.id+": no accepted answers");continue;}
   {const c=classify(st.name,deckId);
    if(!(c.kind==="answer"&&(c.id===st.id||(st.also||[]).includes(c.id)||st.accept.some(x=>norm(x)===c.n))))
@@ -114,6 +118,26 @@ for(const st of items){
 }
 return{E,W,n:items.length};}'''
 
+# 4.1.0 special decks (scenario choices, order cards): data checks and one real play each.
+SPECIAL = r'''async deckId=>{const E=[],W=[];const d=DECKS[deckId];const items=itemsFor(deckId);
+for(const st of items){
+  if(st.opts){const ch=pickChoices(deckId,st);if(ch.length!==4)E.push(st.id+": "+ch.length+" choices, not 4");
+    if(ch.filter(c=>c.right).length!==1)E.push(st.id+": not exactly one right choice");
+    if(new Set(ch.map(c=>norm(c.name))).size!==ch.length)E.push(st.id+": two choices with the same words");
+    if(!st.clue)E.push(st.id+": no scenario text");if(!st.flavor)E.push(st.id+": no Clinic/Gym flavor");}
+  else if(st.order){if(st.order.length<3)E.push(st.id+": fewer than 3 items to order");
+    if(new Set(st.order).size!==st.order.length)E.push(st.id+": repeated item in the order");}
+  else E.push(st.id+": special deck card is neither a scenario nor an order card");
+  if(!st.ex)W.push(st.id+": no why-line");}
+const tick=()=>new Promise(r=>setTimeout(r,30));const q=s=>document.querySelector(s);
+view={page:"unit",unit:d.unit};render();const tile=q('[data-deck="'+deckId+'"]');if(!tile){E.push("deck tile missing");return{E,W,n:items.length};}
+tile.click();{const h=q("#how-type");if(h)h.click();}{const f=q("#fl-mix");if(f)f.click();}
+const st=round.qs[round.i].st;
+if(st.opts){const ri=round.qs[round.i].choices.findIndex(c=>c.right);document.querySelectorAll("[data-choice]")[ri].click();}
+else{for(const s of st.order){[...document.querySelectorAll("[data-place]")].find(b=>b.dataset.place===s).click();await tick();}q("#ordcheck").click();}
+await tick();if(!q(".fb.ok"))E.push(st.id+": the right answer was not marked correct");
+return{E,W,n:items.length};}'''
+
 # Real typing path on one card per deck.
 UI = r'''async ([deckId,mode])=>{
 const tick=()=>new Promise(r=>setTimeout(r,30));const q=s=>document.querySelector(s);
@@ -149,6 +173,11 @@ async def worker(tag, browser, queue, stats):
             except asyncio.QueueEmpty:
                 break
             try:
+                if await pg.evaluate("id=>isSpecial(id)", deck):
+                    r = await pg.evaluate(SPECIAL, deck)
+                    fails.extend(f"{deck}: {m}" for m in r["E"]); warns.extend(f"{deck}: {m}" for m in r["W"])
+                    stats["cards"] += r["n"]; stats["decks"] += 1
+                    continue
                 r = await pg.evaluate(CHECK, deck)
                 fails.extend(f"{deck}: {m}" for m in r["E"])
                 warns.extend(f"{deck}: {m}" for m in r["W"])
@@ -193,7 +222,7 @@ async def main():
         print("warn", w)
     if len(warns) > 25:
         print(f"... and {len(warns) - 25} more warnings")
-    print(f"RESULT: {'FAIL' if bad else 'PASS'} | correctness v1.2.0 | {stats['decks']} decks, {stats['cards']} cards | "
+    print(f"RESULT: {'FAIL' if bad else 'PASS'} | correctness v1.3.0 | {stats['decks']} decks, {stats['cards']} cards | "
           f"{len(fails)} errors, {len(warns)} warnings | {ARGS.tabs} tabs | {secs}s")
     return 1 if bad else 0
 

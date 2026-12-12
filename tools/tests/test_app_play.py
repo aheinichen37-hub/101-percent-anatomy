@@ -62,10 +62,11 @@ def test_tip_only_on_miss(page):
     assert "six-pack" in page.inner_text("#tip")
 
 
-def test_tip_hidden_on_a_concept_deck(page):
-    start(page, "ch12-ap", tip="should not show")
+def test_tip_shows_on_a_concept_deck_miss(page):
+    # 4.1.0: every card may carry a tip, so a miss on any deck shows it (it was identification decks only)
+    start(page, "ch12-ap", tip="shows on a miss")
     page.evaluate("giveUp()")
-    assert page.locator("#tip").count() == 0
+    assert page.locator("#tip").count() == 1
 
 
 def test_swipe_advances_only_after_answering(page):

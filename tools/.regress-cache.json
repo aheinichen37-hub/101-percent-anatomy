@@ -1,8 +1,8 @@
 {
 "ch1-reg": "d35bc8d40e04",
-"ch7-skull": "9329838f8917",
+"ch7-skull": "de8ed668e49a",
 "ch4-epi": "c789763d86f5",
-"ch7-vert": "828c70386c13",
+"ch7-vert": "514dedff6ec8",
 "ch22-anat": "513ec5540a14",
 "ch8-arm": "e3276c689f4c",
 "ch19-anat": "6a7c4e1c0e2d",
@@ -44,7 +44,7 @@
 "ch3-ps": "e0941d0ab2dd",
 "ch11-hand": "31b54d2a559a",
 "ch2-org": "27e4e992740f",
-"ch7-thor": "0d3836c7adfa",
+"ch7-thor": "7a485390ab45",
 "ch8-pect": "29b3ca8292d8",
 "ch12-syn": "52b1d03341ad",
 "ch1-dir": "0af0f6f1157a",
@@ -143,5 +143,7 @@
 "ch6-fn": "ac32cbc06481",
 "ch10-typ": "afe56729779e",
 "ch10-dev": "1b05bce53ce6",
-"ch7-div": "a3acc0b56700"
+"ch7-div": "29f914cedc2a",
+"ch7-app": "196028eef6e1",
+"ch7-ord": "004bd6375d4a"
 }

@@ -12165,6 +12165,102 @@
 ],
 "answer":"Compact bone"
 },
+"ch7-app-0":{
+"decks":[
+"ch7-app"
+],
+"answer":"Foramen magnum"
+},
+"ch7-app-1":{
+"decks":[
+"ch7-app"
+],
+"answer":"Cribriform plate"
+},
+"ch7-app-10":{
+"decks":[
+"ch7-app"
+],
+"answer":"Dens"
+},
+"ch7-app-11":{
+"decks":[
+"ch7-app"
+],
+"answer":"Cervical and lumbar"
+},
+"ch7-app-12":{
+"decks":[
+"ch7-app"
+],
+"answer":"Lumbar vertebrae"
+},
+"ch7-app-13":{
+"decks":[
+"ch7-app"
+],
+"answer":"Costal cartilage"
+},
+"ch7-app-14":{
+"decks":[
+"ch7-app"
+],
+"answer":"Vertebra prominens"
+},
+"ch7-app-15":{
+"decks":[
+"ch7-app"
+],
+"answer":"Floating ribs"
+},
+"ch7-app-2":{
+"decks":[
+"ch7-app"
+],
+"answer":"Sella turcica"
+},
+"ch7-app-3":{
+"decks":[
+"ch7-app"
+],
+"answer":"Mental foramen"
+},
+"ch7-app-4":{
+"decks":[
+"ch7-app"
+],
+"answer":"Nucleus pulposus"
+},
+"ch7-app-5":{
+"decks":[
+"ch7-app"
+],
+"answer":"Scoliosis"
+},
+"ch7-app-6":{
+"decks":[
+"ch7-app"
+],
+"answer":"Kyphosis"
+},
+"ch7-app-7":{
+"decks":[
+"ch7-app"
+],
+"answer":"The xiphoid process can break and injure the liver"
+},
+"ch7-app-8":{
+"decks":[
+"ch7-app"
+],
+"answer":"Rib 2"
+},
+"ch7-app-9":{
+"decks":[
+"ch7-app"
+],
+"answer":"Between the occipital condyles and the atlas"
+},
 "ch7-div-0":{
 "decks":[
 "ch7-div"
@@ -12194,6 +12290,54 @@
 "ch7-div"
 ],
 "answer":"Skull"
+},
+"ch7-div-5":{
+"decks":[
+"ch7-div"
+],
+"answer":"206"
+},
+"ch7-ord-0":{
+"decks":[
+"ch7-ord"
+],
+"answer":"Cervical → Thoracic → Lumbar → Sacrum → Coccyx"
+},
+"ch7-ord-1":{
+"decks":[
+"ch7-ord"
+],
+"answer":"Manubrium → Body → Xiphoid process"
+},
+"ch7-ord-2":{
+"decks":[
+"ch7-ord"
+],
+"answer":"Frontal bone → Coronal suture → Parietal bones → Lambdoid suture → Occipital bone"
+},
+"ch7-ord-3":{
+"decks":[
+"ch7-ord"
+],
+"answer":"Body → Pedicle → Lamina → Spinous process"
+},
+"ch7-ord-4":{
+"decks":[
+"ch7-ord"
+],
+"answer":"True ribs → Vertebrochondral ribs → Floating ribs"
+},
+"ch7-ord-5":{
+"decks":[
+"ch7-ord"
+],
+"answer":"Thoracic and sacral (at birth) → Cervical (holding the head up) → Lumbar (standing and walking)"
+},
+"ch7-ord-6":{
+"decks":[
+"ch7-ord"
+],
+"answer":"Nucleus pulposus → Anulus fibrosus → Vertebral body"
 },
 "ch7-skull-0":{
 "decks":[
@@ -12369,11 +12513,83 @@
 ],
 "answer":"Alveolar process"
 },
+"ch7-skull-35":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Mental foramen"
+},
+"ch7-skull-36":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Mandibular condyle"
+},
+"ch7-skull-37":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Coronoid process"
+},
+"ch7-skull-38":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Mandibular fossa"
+},
+"ch7-skull-39":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Supraorbital foramen"
+},
 "ch7-skull-4":{
 "decks":[
 "ch7-skull"
 ],
 "answer":"Temporal bone"
+},
+"ch7-skull-40":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Infraorbital foramen"
+},
+"ch7-skull-41":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Jugular foramen"
+},
+"ch7-skull-42":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Carotid canal"
+},
+"ch7-skull-43":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Optic canal"
+},
+"ch7-skull-44":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Perpendicular plate"
+},
+"ch7-skull-45":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Fontanelles"
+},
+"ch7-skull-46":{
+"decks":[
+"ch7-skull"
+],
+"answer":"Internal acoustic meatus"
 },
 "ch7-skull-5":{
 "decks":[
@@ -12428,6 +12644,36 @@
 "ch7-thor"
 ],
 "answer":"12"
+},
+"ch7-thor-12":{
+"decks":[
+"ch7-thor"
+],
+"answer":"Head of the rib"
+},
+"ch7-thor-13":{
+"decks":[
+"ch7-thor"
+],
+"answer":"Tubercle of the rib"
+},
+"ch7-thor-14":{
+"decks":[
+"ch7-thor"
+],
+"answer":"Costal groove"
+},
+"ch7-thor-15":{
+"decks":[
+"ch7-thor"
+],
+"answer":"Angle of the rib"
+},
+"ch7-thor-16":{
+"decks":[
+"ch7-thor"
+],
+"answer":"Vertebrochondral ribs"
 },
 "ch7-thor-2":{
 "decks":[
@@ -12591,11 +12837,59 @@
 ],
 "answer":"Scoliosis"
 },
+"ch7-vert-26":{
+"decks":[
+"ch7-vert"
+],
+"answer":"Superior articular process"
+},
+"ch7-vert-27":{
+"decks":[
+"ch7-vert"
+],
+"answer":"Inferior articular process"
+},
+"ch7-vert-28":{
+"decks":[
+"ch7-vert"
+],
+"answer":"Vertebra prominens"
+},
+"ch7-vert-29":{
+"decks":[
+"ch7-vert"
+],
+"answer":"Costal facet"
+},
 "ch7-vert-3":{
 "decks":[
 "ch7-vert"
 ],
 "answer":"Lumbar vertebrae"
+},
+"ch7-vert-30":{
+"decks":[
+"ch7-vert"
+],
+"answer":"Sacral foramina"
+},
+"ch7-vert-31":{
+"decks":[
+"ch7-vert"
+],
+"answer":"Sacral promontory"
+},
+"ch7-vert-32":{
+"decks":[
+"ch7-vert"
+],
+"answer":"Sacral hiatus"
+},
+"ch7-vert-33":{
+"decks":[
+"ch7-vert"
+],
+"answer":"Auricular surface"
 },
 "ch7-vert-4":{
 "decks":[

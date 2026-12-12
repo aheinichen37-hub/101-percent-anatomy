@@ -55,7 +55,7 @@ def test_small_group_tops_up_without_repeats(page):
 def test_ungrouped_decks_and_missing_clues_do_not_crash(page):
     ids = page.evaluate("Object.keys(DECKS)")
     bad = page.evaluate("""ids => { const out = [];
-        for (const d of ids) for (const st of itemsFor(d)) {
+        for (const d of ids) for (const st of itemsFor(d).filter(st => !st.order)) {   // 4.1.0: order cards have no choices
           const cs = pickChoices(d, st);
           if (new Set(cs.map(c => c.name)).size !== cs.length || cs.filter(c => c.right).length !== 1) out.push(d + '|' + st.name);
         } return out.slice(0, 5); }""", ids)

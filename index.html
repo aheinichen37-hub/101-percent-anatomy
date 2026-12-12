@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
-/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 4.0.0 */
+/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 4.1.0 */
 :root{
   --bg:#0d1117; --panel:#161c24; --panel2:#1e2630; --line:#29323d; --line2:#3a4553;
   --fg:#e9edf2; --muted:#8b96a3; --dim:#5d6773;
@@ -219,6 +219,17 @@ details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 .legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin:-2px 0 12px;font-size:13px;color:var(--muted)}
 .legend span{display:flex;gap:5px;align-items:center}
 .sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* 4.1.0: why-line, order cards */
+.whyline{margin:10px 0 0;padding:11px 13px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--green);border-radius:10px;color:var(--fg);font-size:15px;line-height:1.45}
+.ordlist{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ordlist li.empty{padding:14px;border:1px dashed var(--line2);border-radius:12px;color:var(--muted);text-align:center;font-size:15px}
+.ordlist.done li{display:flex;align-items:center;gap:12px;min-height:50px;padding:10px 16px;border-radius:12px;border:1px solid var(--line2);background:var(--panel2);font-weight:600;font-size:17px}
+.ordlist.done li.ok{border-color:var(--green)}.ordlist.done li.fix{border-color:var(--yellow)}
+.ordpool{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.ordchip{display:flex;align-items:center;gap:10px;width:auto;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line2);background:var(--panel2);color:var(--fg);font-weight:600;font-size:16px;text-align:left}
+.ordlist .ordchip{width:100%}.ordchip.on{border-color:var(--accent,var(--green))}
+.ordchip .x{margin-left:auto;color:var(--muted);font-size:14px}
+.ordlist .ck,.ordchip .ck{flex:none;width:26px;height:26px;border-radius:7px;border:1px solid var(--line2);display:grid;place-items:center;font:500 13px var(--mono);color:var(--muted)}
 .tip{margin:10px 0 0;padding:11px 13px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--yellow);border-radius:10px;color:var(--fg);font-size:15px;line-height:1.45}
 .figure .phin svg{width:30px;height:24px;max-height:none}
 .figbtn{display:block;width:100%;padding:6px;background:#fff;border:1px solid var(--line);border-radius:14px;cursor:zoom-in}
@@ -343,7 +354,7 @@ details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 </div>
 <div id="answerSlot"></div>
 <div id="modalSlot"></div>
-<div id="ver" aria-hidden="true">v4.0.0</div>
+<div id="ver" aria-hidden="true">v4.1.0</div>
 
 <script id="fsrs-vendor">
 /* FSRS-6 scheduler built from ts-fsrs 828447d (tools/fsrs/build.mjs).
@@ -1156,6 +1167,7 @@ Appendicular skeleton | | Division made of the limbs and the girdles that attach
 80 | eighty | Number of bones in the axial skeleton.
 126 | one hundred twenty six | Number of bones in the appendicular skeleton.
 Skull | | Bony structure that forms the head and face.
+206 | two hundred six | Number of bones in a typical adult skeleton. | -
 `),
 D("ch7-skull","ch7","Skull","Which bone or feature is this?","7.4",`
 Cranium | brain case; braincase | Rounded part of the skull that surrounds and protects the brain. | 7.3
@@ -1193,6 +1205,18 @@ Nasal septum | | Wall that divides the nasal cavity into left and right halves. 
 Paranasal sinuses | sinuses | Air-filled spaces in the frontal, maxillary, sphenoid and ethmoid bones. | 7.18
 Orbit | orbits | Bony socket that holds the eyeball. | 7.16
 Alveolar process | | Ridge of the maxilla or mandible that holds the tooth sockets. | 7.14
+Mental foramen | | Opening on the front of the mandible below the premolars that passes nerves to the chin. | -
+Mandibular condyle | condylar process | Rounded knob at the back of the mandible that forms the jaw joint. | -
+Coronoid process | | Pointed front projection on the mandible where the temporalis attaches. | -
+Mandibular fossa | | Depression on the temporal bone that holds the mandibular condyle. | -
+Supraorbital foramen | supraorbital notch | Opening above each orbit on the frontal bone. | -
+Infraorbital foramen | | Opening below each orbit on the maxilla. | -
+Jugular foramen | | Opening between the temporal and occipital bones where the internal jugular vein leaves the skull. | -
+Carotid canal | | Passage in the temporal bone that carries the internal carotid artery into the skull. | -
+Optic canal | optic foramen | Opening in the sphenoid bone that carries the optic nerve. | -
+Perpendicular plate | perpendicular plate of the ethmoid | Downward plate of the ethmoid that forms the upper nasal septum. | -
+Fontanelles | fontanelle; fontanels; fontanel; soft spots | Soft, membrane-covered gaps between the skull bones of a baby. | -
+Internal acoustic meatus | internal auditory meatus | Opening on the inner temporal bone for the facial and vestibulocochlear nerves. | -
 `),
 D("ch7-vert","ch7","Vertebral Column","Which bone or feature is this?","7.23",`
 Vertebral column | spine; spinal column | Column of 24 vertebrae plus the sacrum and coccyx that supports the head and trunk. | 7.20
@@ -1221,6 +1245,14 @@ Secondary curves | secondary curve | Cervical and lumbar curves that develop aft
 Kyphosis | | Abnormal, exaggerated curve of the upper back (hunchback). | 7.21
 Lordosis | | Abnormal, exaggerated curve of the lower back (swayback). | 7.21
 Scoliosis | | Abnormal sideways curve of the spine. | 7.21
+Superior articular process | superior articular processes | Projection on top of a vertebra that joins the vertebra above. | -
+Inferior articular process | inferior articular processes | Projection under a vertebra that joins the vertebra below. | -
+Vertebra prominens | c7 | Seventh cervical vertebra, whose long spinous process you can feel at the base of the neck. | -
+Costal facet | costal facets; rib facet | Smooth spot on a thoracic vertebra where a rib attaches. | -
+Sacral foramina | sacral foramen | Paired openings on the sacrum that pass the sacral spinal nerves. | -
+Sacral promontory | | Front edge of the top of the sacrum, a landmark for measuring the pelvis. | -
+Sacral hiatus | | Opening at the lower end of the sacral canal. | -
+Auricular surface | | Ear-shaped surface on the side of the sacrum that joins the hip bone. | -
 `),
 D("ch7-thor","ch7","Thoracic Cage","Which bone or feature is this?","7.32",`
 Thoracic cage | rib cage | The sternum, ribs and costal cartilages that protect the heart and lungs.
@@ -1235,6 +1267,11 @@ False ribs | false rib | Ribs 8-12, which do not attach directly to the sternum.
 Floating ribs | floating rib | Ribs 11-12, which have no front attachment at all.
 Costal cartilage | costal cartilages | Hyaline cartilage that connects a rib to the sternum.
 12 | twelve | Number of pairs of ribs.
+Head of the rib | rib head | Back end of a rib that joins the body of a thoracic vertebra. | -
+Tubercle of the rib | rib tubercle | Bump near the back of a rib that joins the transverse process of a vertebra. | -
+Costal groove | | Groove on the inner lower edge of a rib that shelters intercostal nerves and vessels. | -
+Angle of the rib | rib angle | Point where the shaft of a rib bends most sharply forward. | -
+Vertebrochondral ribs | vertebrochondral | Ribs 8-10, whose cartilage joins the cartilage of the rib above. | -
 `),
 
 /* ---------------- Unit 8 - Appendicular Skeleton ---------------- */
@@ -3180,6 +3217,107 @@ function classify(raw,deckId){
   return {kind:"unknown"};
 }
 
+/* ===================== CONTENT REWORK (4.1.0) =====================
+   Extra card data, kept apart from the locked deck lines (tools/rework/ch7_content.py writes it):
+   v = more ways to ask (the clue rotates, least recently shown first), ex = why the answer is right,
+   acc = more accepted answers, close = part-right answers that get a free retry, conf = common wrong
+   answers with a message. Special decks: "app" (scenario cards with fixed choices, Clinic or Gym) and
+   "order" (tap the items in order). Both play inside every typed round with the usual two tries. */
+const REWORK=/*EX*/{"extras":{"ch7-div|Axial skeleton":{"v":["The 80 bones along the midline: skull, spine, ribs and sternum.","Which division holds the bones that protect the brain, spinal cord, heart and lungs?"],"ex":"Axial = axis. These bones sit on the body's central line.","conf":{"appendicularskeleton":"That's the limbs and girdles. This division runs down the middle."}},"ch7-div|Appendicular skeleton":{"v":["Arms, legs, the shoulder girdle and the pelvic girdle together.","Which division holds the 126 bones that move you around?"],"ex":"Appendicular comes from appendage: the parts hanging off the axis.","conf":{"axialskeleton":"That's the skull, spine and rib cage. This division is the limbs and girdles."}},"ch7-div|80":{"v":["How many bones make up the skull, vertebral column and thoracic cage?"],"ex":"80 axial + 126 appendicular = 206 bones."},"ch7-div|126":{"v":["How many bones are in the limbs plus their girdles?"],"ex":"126 appendicular + 80 axial = 206 bones."},"ch7-div|Skull":{"v":["The 22 bones of the head: cranium plus facial bones.","Which axial structure protects the brain and holds the face?"],"ex":"The skull = cranial bones (8) + facial bones (14)."},"ch7-div|206":{"v":["How many bones does a typical adult have?"],"ex":"80 axial + 126 appendicular. Babies start with more; many fuse."},"ch7-skull|Cranium":{"v":["The 8 bones that make the brain case.","Part of the skull above the face that holds the brain."],"ex":"Cranial bones: frontal, 2 parietal, 2 temporal, occipital, sphenoid, ethmoid.","conf":{"skull":"Skull includes the face too. Name the part that holds just the brain.","facialbones":"Those make the face. This part surrounds the brain."}},"ch7-skull|Facial bones":{"v":["The 14 bones of the face and jaws.","Group of skull bones that includes the maxillae, zygomatics and mandible."],"ex":"14 facial bones: 2 maxillae, 2 zygomatic, 2 nasal, 2 lacrimal, 2 palatine, 2 inferior conchae, vomer, mandible."},"ch7-skull|Frontal bone":{"v":["The forehead bone.","Single bone that forms the roof of both eye sockets."],"ex":"Frontal = front of the cranium; it meets the parietals at the coronal suture.","conf":{"parietalbone":"The parietals are behind it, on top of the head. This one is the forehead."}},"ch7-skull|Parietal bone":{"v":["Paired bones that form the roof and upper sides of the head.","Which bones meet each other at the sagittal suture?"],"ex":"Parietal comes from paries, 'wall'. They are the walls of the cranium.","conf":{"temporalbone":"The temporal bones sit lower, by the ears. These form the roof."}},"ch7-skull|Temporal bone":{"v":["Paired bones at the sides of the skull by the ears.","Bone that carries the mastoid process, styloid process and ear canal."],"ex":"Temporal ties to 'time': grey hair shows first at the temples.","conf":{"parietalbone":"The parietals are above it on the roof. This bone holds the ear."}},"ch7-skull|Occipital bone":{"v":["Bone at the back of the head with a large hole in its base.","Which bone holds the foramen magnum?"],"ex":"The occipital bone sits over the back (occiput) of the head."},"ch7-skull|Sphenoid bone":{"v":["Bat- or butterfly-shaped bone that touches every other cranial bone.","Bone with the saddle that holds the pituitary gland."],"ex":"Sphenoid = wedge. It locks the cranial bones together, so it's called the keystone.","conf":{"ethmoidbone":"The ethmoid is smaller and sits in front, between the eyes. This one is the butterfly."}},"ch7-skull|Ethmoid bone":{"v":["Light, spongy bone between the eye sockets.","Bone with the crista galli and the cribriform plate."],"ex":"Ethmoid = sieve: its cribriform plate is full of holes for smell nerves.","conf":{"sphenoidbone":"The sphenoid is the butterfly behind it. This one sits between the eyes."}},"ch7-skull|Maxilla":{"v":["The upper jaw bone.","Bone that holds the upper teeth and forms most of the hard palate."],"ex":"The two maxillae fuse in the midline; every facial bone except the mandible touches them.","conf":{"mandible":"The mandible is the lower jaw. This is the upper jaw."}},"ch7-skull|Mandible":{"v":["The lower jaw bone.","The only skull bone that moves."],"ex":"Mandible comes from mandere, 'to chew'.","conf":{"maxilla":"The maxilla is the upper jaw and doesn't move. This is the lower jaw."}},"ch7-skull|Zygomatic bone":{"v":["The cheekbone.","Bone that forms the front half of the zygomatic arch."],"ex":"Zygoma means 'yoke': it yokes the face to the side of the skull."},"ch7-skull|Nasal bone":{"v":["Small paired bones forming the bony bridge of the nose."],"ex":"Only the top of the nose is bone; the rest is cartilage."},"ch7-skull|Lacrimal bone":{"v":["The smallest facial bones, in the inner wall of each orbit.","Bone with a groove for the tear duct."],"ex":"Lacrima = tear."},"ch7-skull|Palatine bone":{"v":["L-shaped bones at the back of the roof of the mouth."],"ex":"Front of the hard palate = maxillae; back = palatine bones.","conf":{"maxilla":"The maxillae form the front of the palate. Name the bone at the back."}},"ch7-skull|Vomer":{"v":["Thin bone forming the lower back part of the nasal septum."],"ex":"Vomer = plowshare, from its shape. The ethmoid's perpendicular plate forms the upper septum.","conf":{"perpendicularplate":"That forms the upper septum. Name the bone forming the lower part."}},"ch7-skull|Inferior nasal concha":{"v":["Scroll-shaped bone on the side wall of the nasal cavity.","The only concha that is its own separate bone."],"ex":"Superior and middle conchae belong to the ethmoid; the inferior concha is a separate bone."},"ch7-skull|Hyoid bone":{"v":["Horseshoe-shaped bone above the larynx.","The only bone that doesn't join another bone."],"ex":"Hangs from ligaments off the styloid processes; it anchors the tongue."},"ch7-skull|Foramen magnum":{"v":["The large hole in the base of the skull.","Opening where the brainstem becomes the spinal cord."],"ex":"Magnum = large. It's the biggest foramen in the body.","close":{"foramen":"Close. Which foramen? It's the big one in the occipital bone."},"conf":{"vertebralforamen":"That's the hole in each vertebra. This one is in the skull base."}},"ch7-skull|Occipital condyles":{"v":["Knobs beside the big hole in the skull base that sit on the atlas.","Where the skull rocks on the first vertebra when you nod yes."],"ex":"They rest on the atlas: the 'yes' joint.","conf":{"mandibularcondyle":"That's on the jaw. These knobs sit on the first vertebra."}},"ch7-skull|External acoustic meatus":{"v":["The ear canal opening in the temporal bone."],"ex":"Meatus = passage. External opens outside; internal opens toward the brain.","acc":["ear canal"],"conf":{"internalacousticmeatus":"That one opens inside the skull. This one opens to the outside."}},"ch7-skull|Mastoid process":{"v":["Bump you can feel behind your ear.","Temporal-bone lump where the sternocleidomastoid attaches."],"ex":"Mastoid = breast-shaped. It's full of air cells.","conf":{"styloidprocess":"The styloid is the thin spike. This is the rounded bump behind the ear."}},"ch7-skull|Styloid process":{"v":["Thin spike pointing down from the temporal bone.","Needle-like projection that anchors ligaments of the hyoid."],"ex":"Stylus = pen. Thin and pointed.","conf":{"mastoidprocess":"The mastoid is the rounded bump. This is the thin spike."}},"ch7-skull|Zygomatic arch":{"v":["Bony bar along the side of the face, made by two bones.","Arch formed where the temporal and zygomatic bones meet."],"ex":"Temporal process of zygomatic + zygomatic process of temporal = the arch.","close":{"zygomatic":"Close. Is it the bone or the arch it helps build?","zygomaticbone":"That's half of it. Name the whole bar both bones make."}},"ch7-skull|Sella turcica":{"v":["Saddle-shaped part of the sphenoid that holds the pituitary gland.","The pituitary gland sits in which sphenoid depression?"],"ex":"Sella turcica = Turkish saddle; the pituitary rides in the saddle.","acc":["turkish saddle"]},"ch7-skull|Crista galli":{"v":["Ridge on the ethmoid that sticks up into the cranial cavity.","Rooster-comb ridge where the brain's outer membrane attaches."],"ex":"Crista galli = rooster's comb.","conf":{"cribriformplate":"The plate is the flat sieve on each side. This is the ridge between them."}},"ch7-skull|Cribriform plate":{"v":["Sieve-like part of the ethmoid that smell nerves pass through.","Holey shelf of the ethmoid under the frontal lobes."],"ex":"Cribrum = sieve. A hit here can affect smell.","conf":{"cristagalli":"That's the ridge between the plates. Name the sieve."}},"ch7-skull|Coronal suture":{"v":["Joint across the top of the head from ear to ear.","Suture where the frontal bone meets both parietals."],"ex":"Coronal: where a crown would sit.","close":{"suture":"Close. Which suture?"},"conf":{"sagittalsuture":"The sagittal runs front to back. This one runs side to side."}},"ch7-skull|Sagittal suture":{"v":["Joint running front to back along the top of the skull.","Suture between the two parietal bones."],"ex":"Sagittal like the sagittal plane: front to back down the middle.","close":{"suture":"Close. Which suture?"},"conf":{"coronalsuture":"The coronal runs side to side. This one runs front to back."}},"ch7-skull|Lambdoid suture":{"v":["Upside-down V suture at the back of the skull.","Suture where the parietals meet the occipital bone."],"ex":"Shaped like the Greek letter lambda (Λ).","close":{"suture":"Close. Which suture?"}},"ch7-skull|Squamous suture":{"v":["Curved joint on the side of the skull above the ear.","Suture where the parietal meets the temporal bone."],"ex":"Squama = scale: the flat part of the temporal bone overlaps like a scale.","close":{"suture":"Close. Which suture?"}},"ch7-skull|Hard palate":{"v":["The bony roof of the mouth.","Shelf formed by the maxillae in front and palatine bones behind."],"ex":"Hard palate = bone; the soft palate behind it is muscle.","close":{"palate":"Close. Hard or soft?"},"conf":{"softpalate":"The soft palate is muscle. Name the bony part."}},"ch7-skull|Nasal septum":{"v":["The midline wall between the two nasal passages.","Wall made of the vomer, the ethmoid's perpendicular plate and cartilage."],"ex":"A deviated septum is this wall bent to one side.","close":{"septum":"Close. Which septum?"}},"ch7-skull|Paranasal sinuses":{"v":["Air spaces in four skull bones around the nose.","Mucus-lined cavities that lighten the skull and warm air."],"ex":"Frontal, maxillary, sphenoid and ethmoid bones hold them.","close":{"sinus":"Close. Give the full name of the group."}},"ch7-skull|Orbit":{"v":["The eye socket.","Bony cavity formed by seven bones that holds the eye."],"ex":"Seven bones: frontal, sphenoid, ethmoid, lacrimal, maxilla, zygomatic, palatine.","acc":["eye socket"]},"ch7-skull|Alveolar process":{"v":["Ridge of the jaws holding the tooth sockets."],"ex":"Alveolus = small cavity, here a tooth socket."},"ch7-skull|Mental foramen":{"v":["Small hole on the front of the lower jaw under the premolars.","Opening dentists numb near for the chin and lower lip."],"ex":"Mental = chin (mentum), not mind.","close":{"foramen":"Close. Which foramen? It's on the chin."}},"ch7-skull|Mandibular condyle":{"v":["Knob at the back top of the jaw that forms the jaw joint.","Part of the mandible that sits in the temporal bone's fossa."],"ex":"Condyle = rounded knob at a joint.","close":{"condyle":"Close. Which condyle?"},"conf":{"occipitalcondyles":"Those sit on the atlas. This knob is on the jaw.","coronoidprocess":"The coronoid is the pointed front projection. This is the rounded back knob."}},"ch7-skull|Coronoid process":{"v":["Pointed front projection on the jaw's ramus.","Part of the mandible where the temporalis pulls to close the jaw."],"ex":"Corone = crow's beak: pointed.","conf":{"mandibularcondyle":"The condyle is the rounded back knob. This is the pointed front one."}},"ch7-skull|Mandibular fossa":{"v":["Socket on the temporal bone for the jaw joint.","Depression just in front of the ear canal that holds the jaw's condyle."],"ex":"Fossa = shallow pit. Condyle + fossa = TMJ.","close":{"fossa":"Close. Which fossa?"}},"ch7-skull|Supraorbital foramen":{"v":["Hole or notch above each eye socket in the frontal bone."],"ex":"Supra = above, orbital = eye socket.","close":{"foramen":"Close. Which foramen? It's above the eye."},"conf":{"infraorbitalforamen":"Infra means below. This one is above the eye."}},"ch7-skull|Infraorbital foramen":{"v":["Hole below each eye socket in the maxilla."],"ex":"Infra = below.","close":{"foramen":"Close. Which foramen? It's below the eye."},"conf":{"supraorbitalforamen":"Supra means above. This one is below the eye."}},"ch7-skull|Jugular foramen":{"v":["Opening in the skull base where the internal jugular vein exits."],"ex":"Jugular = throat; the vein drains the brain down the neck.","close":{"foramen":"Close. Which foramen?"},"conf":{"carotidcanal":"The carotid canal brings blood in. This opening lets the vein out."}},"ch7-skull|Carotid canal":{"v":["Tunnel in the temporal bone that brings the internal carotid artery in."],"ex":"Artery in through the carotid canal; vein out through the jugular foramen.","close":{"canal":"Close. Which canal?"},"conf":{"jugularforamen":"That's where the vein leaves. Name the tunnel the artery uses."}},"ch7-skull|Optic canal":{"v":["Opening in the sphenoid for the optic nerve.","Passage from the orbit into the skull that carries vision fibers."],"ex":"Optic = eye/vision.","close":{"canal":"Close. Which canal?"}},"ch7-skull|Perpendicular plate":{"v":["Thin downward plate of the ethmoid in the nasal septum."],"ex":"It meets the vomer below to build the bony septum.","close":{"plate":"Close. Which plate?"},"conf":{"vomer":"The vomer is the lower part. Name the ethmoid's piece above it.","cribriformplate":"That's the flat sieve. This plate hangs straight down."}},"ch7-skull|Fontanelles":{"v":["Membrane-covered soft spots on a newborn's skull.","Gaps that let a baby's skull squeeze through birth and grow."],"ex":"They close as bone fills in; the anterior one closes last, around age 2."},"ch7-skull|Internal acoustic meatus":{"v":["Opening on the inner temporal bone for the facial and hearing nerves."],"ex":"Internal opens toward the brain; external opens to the ear.","conf":{"externalacousticmeatus":"That one opens outside. This one opens inside the skull."}},"ch7-vert|Vertebral column":{"v":["The spine as a whole.","26 bones in the adult that hold up the head and trunk."],"ex":"24 separate vertebrae + sacrum + coccyx = 26.","acc":["backbone"]},"ch7-vert|Cervical vertebrae":{"v":["The 7 neck vertebrae.","Vertebrae with holes in their transverse processes."],"ex":"Breakfast at 7, lunch at 12, dinner at 5: cervical 7, thoracic 12, lumbar 5.","close":{"cervical vertebra":"Plural: name the group."},"conf":{"thoracicvertebrae":"Those are in the chest and join ribs. These are the neck."}},"ch7-vert|Thoracic vertebrae":{"v":["The 12 chest vertebrae that join the ribs.","Vertebrae with facets for the ribs."],"ex":"12 thoracic vertebrae, 12 pairs of ribs.","conf":{"lumbarvertebrae":"Lumbar are the big low-back ones. These carry the ribs.","cervicalvertebrae":"Cervical are the neck. These are the chest."}},"ch7-vert|Lumbar vertebrae":{"v":["The 5 big vertebrae of the lower back.","Vertebrae with the largest bodies, built to carry weight."],"ex":"They carry the most weight, so they have the biggest bodies.","conf":{"thoracicvertebrae":"Thoracic carry the ribs. These are the big low-back ones."}},"ch7-vert|Sacrum":{"v":["Triangle of 5 fused vertebrae at the back of the pelvis.","Bone that joins the hip bones at the sacroiliac joints."],"ex":"Sacrum = 'sacred bone'.","conf":{"coccyx":"The coccyx is the tiny tailbone below it."}},"ch7-vert|Coccyx":{"v":["The tailbone.","Small fused vertebrae at the very bottom of the spine."],"ex":"Coccyx = cuckoo, from the beak-like shape.","conf":{"sacrum":"The sacrum is the bigger triangle above it."}},"ch7-vert|Atlas":{"v":["C1, the ring that holds up the skull.","Vertebra with no body that the occipital condyles rest on."],"ex":"Named for the Titan who held up the world. Atlas-skull joint = nodding yes.","conf":{"axis":"The axis is C2 with the peg. The atlas is C1, the ring above it."}},"ch7-vert|Axis":{"v":["C2, the vertebra with the upward peg.","Vertebra the atlas pivots on when you shake your head no."],"ex":"Axis = the pivot. Atlas turns around it for 'no'.","conf":{"atlas":"The atlas is C1, the ring. The axis is C2 with the peg."}},"ch7-vert|Dens":{"v":["The tooth-shaped peg on C2.","Projection of the axis that the atlas turns around."],"ex":"Dens = tooth (think dentist)."},"ch7-vert|Body":{"v":["Weight-bearing front block of a vertebra."],"ex":"Bodies get bigger going down the spine because they carry more weight.","close":{"vertebra":"Close. Which part of the vertebra?"}},"ch7-vert|Vertebral arch":{"v":["Bony ring behind the body made of pedicles and laminae."],"ex":"Arch = pedicles + laminae. It shields the spinal cord.","close":{"arch":"Close. Give its full name."},"conf":{"vertebralforamen":"That's the hole. Name the bony ring around it."}},"ch7-vert|Vertebral foramen":{"v":["Hole in a vertebra for the spinal cord.","Stacked together, these make the vertebral canal."],"ex":"All vertebral foramina stacked = vertebral canal.","close":{"foramen":"Close. Which foramen?"},"conf":{"intervertebralforamen":"That's the gap between vertebrae for nerves. This hole carries the cord.","transverseforamen":"That's in the transverse process. This is the big central hole."}},"ch7-vert|Spinous process":{"v":["Single backward projection you can feel down your back."],"ex":"Spine-like and single. The bumps you feel down your back.","close":{"process":"Close. Which process?"},"conf":{"transverseprocess":"Those stick out to the sides in pairs. This one points straight back."}},"ch7-vert|Transverse process":{"v":["Paired side projections of a vertebra.","Projections that anchor back muscles and, in the chest, the ribs."],"ex":"Transverse = across: they stick out sideways.","close":{"process":"Close. Which process?"},"conf":{"spinousprocess":"That one points straight back. These stick out to the sides."}},"ch7-vert|Pedicle":{"v":["Short stalk joining the body to the arch.","Part of the arch next to the body."],"ex":"Pedicle = little foot; it's the arch's foot on the body.","conf":{"lamina":"The laminae are the flat back plates. The pedicles are the stalks next to the body."}},"ch7-vert|Lamina":{"v":["Flat plate of the arch between the transverse and spinous processes.","Part removed in a laminectomy."],"ex":"Lamina = thin plate.","conf":{"pedicle":"The pedicles join the body. The laminae are the flat plates behind."}},"ch7-vert|Intervertebral foramen":{"v":["Gap between two vertebrae where a spinal nerve exits."],"ex":"Inter = between.","close":{"foramen":"Close. Which foramen?"},"conf":{"vertebralforamen":"That's the big hole for the cord. This gap is between vertebrae."}},"ch7-vert|Transverse foramen":{"v":["Hole in a cervical transverse process for the vertebral artery."],"ex":"Only cervical vertebrae have it; it's how you tell them apart.","close":{"foramen":"Close. Which foramen?"}},"ch7-vert|Intervertebral disc":{"v":["Fibrocartilage cushion between two vertebral bodies."],"ex":"Outer ring + gel center. A herniated disc is the center pushing out.","close":{"disk":"Close. Which disc?"}},"ch7-vert|Nucleus pulposus":{"v":["Gel-like center of a disc."],"ex":"Pulposus = pulpy. It squeezes out in a herniation.","conf":{"anulusfibrosus":"That's the tough outer ring. This is the gel center."}},"ch7-vert|Anulus fibrosus":{"v":["Tough fiber ring around the outside of a disc."],"ex":"Anulus = ring, fibrosus = fibers.","conf":{"nucleuspulposus":"That's the gel center. This is the outer ring."}},"ch7-vert|Primary curves":{"v":["Spine curves a baby is born with.","Thoracic and sacral curves."],"ex":"Present at birth. They bend backward like the curl of a fetus.","conf":{"secondarycurves":"Those develop later, when lifting the head and walking."}},"ch7-vert|Secondary curves":{"v":["Spine curves that form after birth.","Neck and low-back curves that come with lifting the head and walking."],"ex":"Cervical forms when a baby holds its head up; lumbar when it stands and walks.","conf":{"primarycurves":"Those are there at birth. These form later."}},"ch7-vert|Kyphosis":{"v":["Hunchback: too much upper-back curve."],"ex":"Kyphos = hump.","conf":{"lordosis":"Lordosis is the low-back swayback. This is the upper-back hump.","scoliosis":"Scoliosis bends sideways. This curve is front to back."}},"ch7-vert|Lordosis":{"v":["Swayback: too much low-back curve."],"ex":"Seen in late pregnancy and with a big belly pulling forward.","conf":{"kyphosis":"Kyphosis is the upper-back hump. This is the low back."}},"ch7-vert|Scoliosis":{"v":["Sideways S- or C-curve of the spine."],"ex":"Skoliosis = crooked. Checked in teens with the forward-bend test.","conf":{"kyphosis":"Kyphosis curves front to back. This bends sideways."}},"ch7-vert|Superior articular process":{"v":["Upward joint projection that meets the vertebra above."],"ex":"Superior = upper. Its facet faces the inferior process above.","close":{"articularprocess":"Close. Superior or inferior?"},"conf":{"inferiorarticularprocess":"Inferior points down. This one points up."}},"ch7-vert|Inferior articular process":{"v":["Downward joint projection that meets the vertebra below."],"ex":"Inferior = lower.","close":{"articularprocess":"Close. Superior or inferior?"},"conf":{"superiorarticularprocess":"Superior points up. This one points down."}},"ch7-vert|Vertebra prominens":{"v":["C7, the bump you feel at the base of the neck.","Cervical vertebra with the longest spinous process."],"ex":"A handy landmark for counting vertebrae down the back.","acc":["seventh cervical vertebra"]},"ch7-vert|Costal facet":{"v":["Smooth spot on a thoracic vertebra for a rib."],"ex":"Costa = rib. Only thoracic vertebrae have them."},"ch7-vert|Sacral foramina":{"v":["Paired holes on the sacrum for sacral nerves."],"ex":"They're the fused versions of intervertebral foramina.","close":{"foramina":"Close. Which foramina?"}},"ch7-vert|Sacral promontory":{"v":["Bulging front edge of the top of the sacrum."],"ex":"A landmark for pelvic measurements in childbirth."},"ch7-vert|Sacral hiatus":{"v":["Opening at the bottom of the sacral canal."],"ex":"Used for caudal epidural injections."},"ch7-vert|Auricular surface":{"v":["Ear-shaped joint surface on the side of the sacrum."],"ex":"Auricle = ear. Meets the ilium at the sacroiliac joint."},"ch7-thor|Thoracic cage":{"v":["Sternum, ribs, cartilages and thoracic vertebrae together.","Bony cage around the heart and lungs."],"ex":"It also moves for breathing.","acc":["ribcage"]},"ch7-thor|Sternum":{"v":["The breastbone.","Flat bone of three parts in the middle of the chest."],"ex":"Manubrium + body + xiphoid. CPR presses on its lower half."},"ch7-thor|Manubrium":{"v":["Top part of the sternum where the clavicles attach."],"ex":"Manubrium = handle: the sternum looks like a sword, and this is its grip.","conf":{"xiphoidprocess":"The xiphoid is the bottom tip. This is the top."}},"ch7-thor|Body of the sternum":{"v":["Long middle part of the sternum."],"ex":"Sword-shaped sternum: handle (manubrium), blade (body), tip (xiphoid).","close":{"body":"Close. Body of what?","sternum":"Close. Which part of the sternum?"}},"ch7-thor|Xiphoid process":{"v":["Small tip at the bottom of the sternum.","Cartilage tip that bones over in middle age."],"ex":"Xiphos = sword: the sword's point. Keep CPR hands above it.","close":{"sternum":"Close. Which part of the sternum?"},"conf":{"manubrium":"The manubrium is the top. This is the bottom tip."}},"ch7-thor|Jugular notch":{"v":["Dip at the top of the sternum between the clavicles."],"ex":"You can feel it at the base of your throat.","close":{"notch":"Close. Which notch?"}},"ch7-thor|Sternal angle":{"v":["Ridge between the manubrium and the body of the sternum.","Landmark used to find the second rib."],"ex":"Find it, slide sideways, and you're on rib 2: the start for counting ribs.","close":{"angle":"Close. Which angle?"}},"ch7-thor|True ribs":{"v":["Ribs 1 to 7.","Ribs that each join the sternum by their own cartilage."],"ex":"True = direct connection to the sternum.","conf":{"falseribs":"False ribs (8-12) don't join the sternum directly."}},"ch7-thor|False ribs":{"v":["Ribs 8 to 12.","Ribs that don't attach straight to the sternum."],"ex":"Includes the floating ribs 11 and 12.","conf":{"trueribs":"True ribs (1-7) join the sternum directly.","floatingribs":"Those are only 11-12. Name the larger group 8-12."}},"ch7-thor|Floating ribs":{"v":["Ribs 11 and 12.","Ribs with no front attachment."],"ex":"They float: no connection in front.","conf":{"falseribs":"That's the bigger group 8-12. Name the last two."}},"ch7-thor|Costal cartilage":{"v":["Hyaline cartilage joining a rib to the sternum."],"ex":"It flexes so the chest can expand when you breathe."},"ch7-thor|12":{"v":["How many pairs of ribs do most people have?"],"ex":"One pair per thoracic vertebra."},"ch7-thor|Head of the rib":{"v":["Back end of a rib that joins a vertebral body."],"ex":"Head meets the body; tubercle meets the transverse process.","close":{"head":"Close. Head of what?"},"conf":{"tubercleoftherib":"The tubercle meets the transverse process. The head meets the body."}},"ch7-thor|Tubercle of the rib":{"v":["Bump near the back of a rib that meets a transverse process."],"ex":"Tubercle = small bump.","close":{"tubercle":"Close. Tubercle of what?"},"conf":{"headoftherib":"The head meets the vertebral body. The tubercle meets the transverse process."}},"ch7-thor|Costal groove":{"v":["Groove on the lower inner edge of a rib for nerves and vessels."],"ex":"Needles go above a rib, not below, to miss this bundle."},"ch7-thor|Angle of the rib":{"v":["Where a rib bends most sharply forward."],"ex":"The weakest spot; a common place for rib fractures.","close":{"angle":"Close. Which angle?"}},"ch7-thor|Vertebrochondral ribs":{"v":["Ribs 8 to 10, joined to the sternum through the cartilage above.","False ribs that do reach the sternum, indirectly."],"ex":"Vertebro (spine) + chondral (cartilage): spine to cartilage."}},"special":[{"id":"ch7-app","unit":"ch7","name":"Application: Clinic & Gym","q":"Pick the best answer.","kind":"app","cards":[{"f":"clinic","s":"A patient takes a hard hit to the back of the head and now has trouble with the brainstem. Which opening does the brainstem pass through as it becomes the spinal cord?","a":"Foramen magnum","w":["Jugular foramen","Vertebral foramen","Optic canal"],"ex":"The foramen magnum in the occipital bone is where the brainstem continues as the spinal cord."},{"f":"clinic","s":"After a blow to the forehead, clear fluid drips from a patient's nose and they lose their sense of smell. Which thin, holey bone surface was most likely broken?","a":"Cribriform plate","w":["Crista galli","Sella turcica","Hard palate"],"ex":"Smell nerves pass through the cribriform plate of the ethmoid; a fracture can leak cerebrospinal fluid into the nose."},{"f":"clinic","s":"A pituitary tumor grows inside the skull. Which sphenoid structure is it sitting in?","a":"Sella turcica","w":["Crista galli","Foramen magnum","Mandibular fossa"],"ex":"The pituitary gland rests in the sella turcica, the 'Turkish saddle' of the sphenoid."},{"f":"clinic","s":"A dentist numbs the chin and lower lip on one side. Near which opening on the mandible does the nerve come out?","a":"Mental foramen","w":["Infraorbital foramen","Supraorbital foramen","Jugular foramen"],"ex":"The mental foramen sits below the premolars; 'mental' here means chin."},{"f":"clinic","s":"A lifter feels sharp low-back pain shooting down one leg. Scans show the gel center of a disc pushing out onto a nerve. Which part pushed out?","a":"Nucleus pulposus","w":["Anulus fibrosus","Spinous process","Lamina"],"ex":"In a herniated disc the nucleus pulposus pushes through a tear in the anulus fibrosus."},{"f":"clinic","s":"A teen bends forward and one side of the upper back sits higher than the other. Which spinal curve problem does this screen for?","a":"Scoliosis","w":["Kyphosis","Lordosis","Primary curve"],"ex":"The forward-bend test shows the rib hump of a sideways (scoliotic) curve."},{"f":"clinic","s":"An older woman with thinning bones develops a forward hump in her upper back. What is this curve called?","a":"Kyphosis","w":["Lordosis","Scoliosis","Secondary curve"],"ex":"Collapsing thoracic vertebrae (often from osteoporosis) exaggerate the upper-back curve: kyphosis."},{"f":"clinic","s":"During CPR, why do rescuers keep their hands above the very bottom tip of the sternum?","a":"The xiphoid process can break and injure the liver","w":["The manubrium is too thick to compress","The floating ribs attach there","The jugular notch protects the heart"],"ex":"Pressing on the xiphoid process can snap it into the liver; compress the lower half of the sternum's body instead."},{"f":"clinic","s":"A clinician finds the ridge on the upper sternum and slides sideways to count ribs. Which rib are they on?","a":"Rib 2","w":["Rib 1","Rib 4","Rib 7"],"ex":"The sternal angle lines up with the second rib's cartilage, the standard starting point for counting ribs."},{"f":"gym","s":"A client nods yes during a neck mobility warm-up. Which joint does most of this nodding?","a":"Between the occipital condyles and the atlas","w":["Between the atlas and the axis","Between C7 and T1","At the temporomandibular joint"],"ex":"Nodding yes happens where the occipital condyles rock on the atlas (C1)."},{"f":"gym","s":"Shaking the head no during a warm-up mostly happens where the atlas pivots around which structure?","a":"Dens","w":["Spinous process of C7","Mastoid process","Occipital condyles"],"ex":"The atlas (C1) rotates around the dens of the axis (C2) when you shake your head no."},{"f":"gym","s":"A coach tells a lifter to keep a 'neutral spine' under the bar. Which two curves of a healthy spine bend forward (toward the belly)?","a":"Cervical and lumbar","w":["Thoracic and sacral","Cervical and thoracic","Lumbar and sacral"],"ex":"The secondary curves (cervical and lumbar) bend forward; neutral spine keeps them, not a flat back."},{"f":"gym","s":"Which vertebrae carry the most body weight in a heavy deadlift, and so have the largest bodies?","a":"Lumbar vertebrae","w":["Thoracic vertebrae","Cervical vertebrae","Sacrum"],"ex":"Lumbar vertebrae bear the most load above the pelvis, so their bodies are the biggest."},{"f":"gym","s":"During deep breathing drills the ribs lift and the chest expands. What lets the front of the rib cage flex instead of snapping?","a":"Costal cartilage","w":["Intervertebral discs","Floating ribs","Xiphoid process"],"ex":"Hyaline costal cartilage bends, letting the ribs swing up and out with each breath."},{"f":"gym","s":"A trainer runs a finger down a client's back to count vertebrae. Which bump at the base of the neck is the usual starting landmark?","a":"Vertebra prominens","w":["Atlas","Dens","Sacral promontory"],"ex":"C7, the vertebra prominens, has the longest spinous process you can feel at the base of the neck."},{"f":"gym","s":"A client's lower ribs have no bony or cartilage link to the sternum in front. Which ribs are these?","a":"Floating ribs","w":["True ribs","Vertebrochondral ribs","First ribs"],"ex":"Ribs 11 and 12 float: they attach only to the vertebrae."}]},{"id":"ch7-ord","unit":"ch7","name":"Put It in Order","q":"Tap in order.","kind":"order","cards":[{"q":"Put the regions of the spine in order from top to bottom.","seq":["Cervical","Thoracic","Lumbar","Sacrum","Coccyx"],"ex":"7 cervical, 12 thoracic, 5 lumbar, then the fused sacrum and coccyx."},{"q":"Put the parts of the sternum in order from top to bottom.","seq":["Manubrium","Body","Xiphoid process"],"ex":"Handle, blade, tip: manubrium, body, xiphoid."},{"q":"Trace a line along the top of the skull from front to back.","seq":["Frontal bone","Coronal suture","Parietal bones","Lambdoid suture","Occipital bone"],"ex":"Frontal, cross the coronal suture, parietals, cross the lambdoid suture, occipital."},{"q":"Follow a vertebra from front to back.","seq":["Body","Pedicle","Lamina","Spinous process"],"ex":"The body is in front; the pedicles join it to the laminae, which meet at the spinous process."},{"q":"Put the rib groups in order from top to bottom.","seq":["True ribs","Vertebrochondral ribs","Floating ribs"],"ex":"Ribs 1-7 true, 8-10 vertebrochondral, 11-12 floating."},{"q":"Put the spine's curves in the order they appear in life.","seq":["Thoracic and sacral (at birth)","Cervical (holding the head up)","Lumbar (standing and walking)"],"ex":"Primary curves come first; the cervical curve forms when a baby lifts its head, the lumbar when it walks."},{"q":"Order these from the inside of a disc outward.","seq":["Nucleus pulposus","Anulus fibrosus","Vertebral body"],"ex":"Gel center, fiber ring, then the vertebral body the disc sits against."}]}]}/*END EX*/;
+(function(){
+  const ex=REWORK.extras||{};
+  for(const key of Object.keys(ex)){
+    const [deck,name]=[key.slice(0,key.indexOf("|")),key.slice(key.indexOf("|")+1)];
+    const d=DECKS[deck]; if(!d||!d.items) continue;
+    const st=d.items.find(c=>c.name===name); if(!st) continue;
+    const e=ex[key];
+    if(e.v) st.v=e.v; if(e.ex) st.ex=e.ex;
+    if(e.acc) e.acc.forEach(a=>{if(!st.accept.includes(a.toLowerCase()))st.accept.push(a.toLowerCase());});
+    const nk=o=>{const out={};Object.keys(o||{}).forEach(k=>out[norm(k)]=o[k]);return out;};
+    if(e.close) st.close=nk(e.close); if(e.conf) st.conf=nk(e.conf);
+  }
+  (REWORK.special||[]).forEach(sd=>{
+    const items=sd.cards.map((c,i)=>sd.kind==="app"
+      ?{id:sd.id+"-"+i,name:c.a,accept:[c.a.toLowerCase()],clue:c.s,opts:[c.a].concat(c.w),flavor:c.f,ex:c.ex,fig:"-"}
+      :{id:sd.id+"-"+i,name:c.seq.join(" → "),accept:[],clue:c.q,order:c.seq,ex:c.ex,fig:"-"});
+    const d={id:sd.id,unit:sd.unit,name:sd.name,q:sd.q,fig:"-",kind:sd.kind,items,ident:false};
+    DECKS[d.id]=d;
+    const u=UNITS.find(u=>u.id===sd.unit); if(u&&!u.decks.includes(d.id)) u.decks.push(d.id);
+  });
+})();
+const isSpecial=id=>!!(DECKS[id]&&DECKS[id].kind);
+/* Mastery checks, tiers, the warm-up and "next on the Path" count the core decks only, so new
+   Application and Order decks never re-lock a check that was already open. */
+const coreDecks=uid=>unitDecks(uid).filter(d=>!isSpecial(d));
+/* Rotate the clue: each card shows the wording seen least recently (kept on this device only). */
+const LS_VAR="anat101.variants";
+function clueOf(q){
+  if(q.clue!=null) return q.clue;
+  const st=q.st,all=[st.clue].concat(st.v||[]).filter(Boolean);
+  if(all.length<2) return q.clue=st.clue||"";
+  let m={};try{m=JSON.parse(localStorage.getItem(LS_VAR)||"{}")||{};}catch(e){}
+  const k=((m[st.id]??-1)+1)%all.length; m[st.id]=k;
+  try{localStorage.setItem(LS_VAR,JSON.stringify(m));}catch(e){}
+  return q.clue=all[k];
+}
+/* Looser match for the card being asked: word order, "the/of/a" and plurals don't matter. */
+const STOP=new Set(["the","a","an","of","bone","bones"]);
+const looseKey=s=>s.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w&&!STOP.has(w)).map(w=>w.length>3&&/[^s]s$/.test(w)?w.slice(0,-1):w).sort().join(" ");
+const looseHit=(raw,st)=>{const k=looseKey(raw);return !!k&&st.accept.some(a=>looseKey(a)===k);};
+/* Part of the right name ("cranial" for cranial cavity): a free retry, once per card. */
+function closeMsg(raw,st){
+  const n=norm(raw); if(!n) return null;
+  if(st.close&&st.close[n]) return st.close[n];
+  const tw=looseKey(raw).split(" ").filter(Boolean); if(!tw.length) return null;
+  const nameW=new Set(looseKey(st.name).split(" "));
+  if(tw.length<nameW.size&&tw.every(w=>nameW.has(w))) return `Close. “${raw.trim()}” is part of the answer. Give the full name.`;
+  return null;
+}
+/* A wrong answer that is another card in the deck says what that card is. */
+function confMsg(raw,st,c,deckId){
+  const n=norm(raw);
+  if(st.conf&&st.conf[n]) return st.conf[n];
+  if(c&&c.kind==="answer"&&c.id!==st.id){
+    const o=itemsFor(deckId).find(x=>x.id===c.id);
+    if(o&&o.clue) return `That's the ${o.name}: ${o.clue.charAt(0).toLowerCase()+o.clue.slice(1)}`;
+  }
+  return null;
+}
+/* Wrong-answer log (this device only): what people actually type, to write better hints. */
+const LS_MISS="anat101.misslog";
+function logMiss(st,raw){
+  try{const n=(raw||"").trim().toLowerCase().slice(0,60); if(!n) return;
+    const m=JSON.parse(localStorage.getItem(LS_MISS)||"{}")||{};
+    const e=m[st.id]=m[st.id]||{}; e[n]=(e[n]||0)+1;
+    localStorage.setItem(LS_MISS,JSON.stringify(m));}catch(e){}
+}
+const missLogText=()=>{try{return localStorage.getItem(LS_MISS)||"{}";}catch(e){return "{}";}};
+const exHTML=q=>q.st.ex?`<p class="whyline" id="why"><b>Why:</b> ${esc(q.st.ex)}</p>`:"";
+/* Order cards */
+function orderUI(q){
+  const done=round.state==="done",seq=q.st.order;
+  if(!q.pool){q.pool=shuffle(seq.slice());if(q.pool.join("|")===seq.join("|"))q.pool.reverse();}
+  q.placed=q.placed||[];
+  if(done) return `<ol class="ordlist done">${seq.map((s,k)=>`<li class="${q.placed[k]===s?"ok":"fix"}"><span class="ck">${k+1}</span>${esc(s)}</li>`).join("")}</ol>`;
+  const left=q.pool.filter(s=>!q.placed.includes(s));
+  return `<ol class="ordlist" aria-label="Your order">${q.placed.map((s,k)=>`<li><button type="button" class="ordchip on" data-unplace="${k}"><span class="ck">${k+1}</span>${esc(s)}<span class="x" aria-label="Remove">✕</span></button></li>`).join("")||`<li class="empty">Tap the items below in order</li>`}</ol>
+  <div class="ordpool">${left.map(s=>`<button type="button" class="ordchip" data-place="${esc(s)}">${esc(s)}</button>`).join("")}</div>
+  ${left.length?"":`<div class="btnrow"><button type="button" class="btn primary" id="ordcheck">Check order</button><button type="button" class="btn" id="ordreset">Start over</button></div>`}`;
+}
+function bindOrder(q){
+  app.querySelectorAll("[data-place]").forEach(b=>b.onclick=()=>{q.placed.push(b.dataset.place);round.fb="";playPage();});
+  app.querySelectorAll("[data-unplace]").forEach(b=>b.onclick=()=>{q.placed.splice(Number(b.dataset.unplace),1);playPage();});
+  const r=$("#ordreset"); if(r) r.onclick=()=>{q.placed=[];playPage();};
+  const c=$("#ordcheck"); if(c) c.onclick=()=>{
+    const ok=q.placed.join("|")===q.st.order.join("|");
+    round.raw=q.placed.join(" → ");
+    if(round.method==="mc") return mcMark(q,ok);
+    if(ok) return grade({id:q.st.id,n:""});
+    if(round.tries===0) q.placed=[];
+    grade(null,"Not in the right order yet.");
+  };
+}
+
 /* ===================== STORAGE ===================== */
 /* Saved shape on disk: {v, rounds, best, mc, cardMem, savedAt}. DATA in memory: {rounds, best, mc, cardMem}.
    When the shape changes: bump SCHEMA and add a step to MIGRATE. Never drop an old save.
@@ -3367,19 +3505,19 @@ const starRow=n=>`<span class="stars" role="img" aria-label="${n} of 3 stars">${
    perfect check plus 3 stars on every deck. Retake any time; the best score is the one that counts. */
 const CHECK_SIZE=50;
 const unitDecks=uid=>UNITS.find(u=>u.id===uid).decks.filter(x=>typeof x==="string");
-function checkUnlock(uid){const ds=unitDecks(uid),have=ds.filter(d=>starsFor(d)>=2).length;return {have,total:ds.length,open:ds.length>0&&have===ds.length};}
+function checkUnlock(uid){const ds=coreDecks(uid),have=ds.filter(d=>starsFor(d)>=2).length;return {have,total:ds.length,open:ds.length>0&&have===ds.length};}
 function checkBest(uid){let b=null;for(const r of DATA.rounds){if(r&&r.kind==="check"&&r.unit===uid&&r.total>0&&(!b||r.credit/r.total>b.credit/b.total))b=r;}return b;}
 function checkGrade(credit,total){credit=Number(credit)||0;total=Number(total)||0;if(total<=0)return "none";if(credit>=total)return "perfect";if(credit*20>=19*total)return "gold";return "none";}
 function unitTier(uid){
   const b=checkBest(uid); if(!b) return "";
   const g=checkGrade(b.credit,b.total);
-  if(g==="perfect") return unitDecks(uid).every(d=>starsFor(d)===3)?"ruby":"diamond";
+  if(g==="perfect") return coreDecks(uid).every(d=>starsFor(d)===3)?"ruby":"diamond";
   return g==="gold"?"gold":"";
 }
 const TIER_NAME={gold:"Gold",diamond:"Diamond",ruby:"Ruby"};
 const tierBadge=uid=>{const t=unitTier(uid);return t?`<span class="tier tier-${t}">${TIER_NAME[t]}</span>`:"";};
 function checkBlock(uid){
-  const k=checkUnlock(uid),b=checkBest(uid),n=Math.min(CHECK_SIZE,unitDecks(uid).reduce((a,d)=>a+itemsFor(d).length,0));
+  const k=checkUnlock(uid),b=checkBest(uid),n=Math.min(CHECK_SIZE,coreDecks(uid).reduce((a,d)=>a+itemsFor(d).length,0));
   const best=b?`<div class="chkbest">Best <b>${Math.round(b.credit/b.total*100)}%</b> ${tierBadge(uid)}</div>`:"";
   return `<h2 class="sect">Mastery check</h2><div class="check ${k.open?"open":"locked"}" id="checkblock">
     <p>${k.open?`${n} random questions from every deck in this unit, typed. Gold at 95% or more, Diamond at a perfect 100%.`:`Locked. Earn 2 or more stars on every deck first: <b>${k.have} of ${k.total}</b> decks there so far.`}</p>${best}
@@ -3388,7 +3526,7 @@ function checkBlock(uid){
 function startCheck(uid){
   if(!checkUnlock(uid).open) return;
   const pool=[];
-  unitDecks(uid).forEach(id=>itemsFor(id).forEach(st=>pool.push({st,deck:id,view:st.views?st.views[Math.floor(Math.random()*st.views.length)]:null})));
+  coreDecks(uid).forEach(id=>itemsFor(id).forEach(st=>pool.push({st,deck:id,view:st.views?st.views[Math.floor(Math.random()*st.views.length)]:null})));
   const qs=shuffle(pool).slice(0,CHECK_SIZE);
   round={method:"check",unit:uid,deck:null,images:true,qs,i:0,tries:0,credit:0,first:0,second:0,missed:0,state:"ask",fb:"",lastMissed:false};
   view={page:"play"};render();scrollTo(0,0);
@@ -3593,6 +3731,12 @@ function showRules(){
    updates sees every entry they missed (newest first, at most 4). The last version seen is kept
    in its own key, outside the save, so export, import and sync never carry it. */
 const WHATS_NEW=[
+  {v:"4.1.0",date:"2026-12-12",items:[
+    ["Unit 7 rework","The Axial Skeleton is the first unit rebuilt: 26 new cards, every card asked more than one way, and a short 'why' after each answer."],
+    ["Close answers","Typing part of the name, like 'foramen' for foramen magnum, gets a hint and a free retry. Word order and 'the' or 'of' no longer matter."],
+    ["Smarter wrong answers","Type another card's answer and it tells you what that one is, so you learn the difference."],
+    ["Application deck","Real Clinic and Gym situations that use what you learned. Play them mixed, or one kind as practice."],
+    ["Put It in Order","Tap items into the right order: spine regions, sternum parts, skull sutures and more."]]},
   {v:"4.0.0",date:"2026-12-09",items:[
     ["Gold, Diamond and Ruby units","A unit that earns a tier turns that colour on the home screen and the Path: brushed gold, or cut-gem Diamond and Ruby."],
     ["New look","A darker, bluer theme. The home screen opens with your week, a 20-card Today round and your streak."],
@@ -3721,7 +3865,7 @@ function todayHero(){
 }
 const PATH_ICO=`<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a4 4 0 0 0 0-8h-4a4 4 0 0 1 0-8h6"/></svg>`;
 const WEAK_ICO=`<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg>`;
-const pathNext=()=>{for(const u of UNITS){if(u.soon)continue;for(const d of unitDecks(u.id))if(starsFor(d)<2)return {unit:u.id,deck:d};const k=checkUnlock(u.id);if(k.open&&!unitTier(u.id))return {unit:u.id,check:true};}return null;};
+const pathNext=()=>{for(const u of UNITS){if(u.soon)continue;for(const d of coreDecks(u.id))if(starsFor(d)<2)return {unit:u.id,deck:d};const k=checkUnlock(u.id);if(k.open&&!unitTier(u.id))return {unit:u.id,check:true};}return null;};
 const WARM_ICO=`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>`;
 function checkStrip(){
   const u=UNITS.find(x=>!x.soon&&checkUnlock(x.id).open&&!checkBest(x.id)); if(!u) return "";
@@ -3781,7 +3925,7 @@ function openPath(){
    a per-deck breakdown and a button to drill the weakest deck. */
 const WARM_SIZE=25, WARM_MIN=2;
 function warmPlan(uid){
-  const ds=unitDecks(uid),pick=[],used=new Set(),notReady=(d,st)=>streakOf(d,st.id)<READY_AT?1:0;
+  const ds=coreDecks(uid),pick=[],used=new Set(),notReady=(d,st)=>streakOf(d,st.id)<READY_AT?1:0;
   ds.forEach(d=>{shuffle(itemsFor(d).slice()).sort((a,b)=>notReady(d,b)-notReady(d,a)).slice(0,WARM_MIN).forEach(st=>{pick.push({deck:d,st});used.add(d+"|"+st.id);});});
   const rest=shuffle(ds.flatMap(d=>itemsFor(d).filter(st=>!used.has(d+"|"+st.id)).map(st=>({deck:d,st,w:notReady(d,st)})))).sort((a,b)=>b.w-a.w);
   pick.push(...rest.slice(0,Math.max(0,WARM_SIZE-pick.length)));
@@ -3879,6 +4023,15 @@ function unitPage(uid){
   const wg=$("#weak-go"); if(wg) wg.onclick=()=>startWeak(uid);
 }
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+/* 4.1.0: Application decks pick Clinic, Gym or both, the way picture decks pick images on or off. */
+function chooseFlavor(deckId){
+  const d=DECKS[deckId],n=f=>itemsFor(deckId).filter(st=>f==="mix"||st.flavor===f).length;
+  $("#modalSlot").innerHTML=`<div class="scrim"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mh"><h3 id="mh">${esc(d.name)}</h3><p>Real situations that use what you learned. Pick the best answer; you get two tries.</p><div class="modes"><button class="btn primary" id="fl-mix">Mixed<small>Clinic and Gym · ${n("mix")} cards · earns stars</small></button><button class="btn" id="fl-clinic">Clinic only<small>Injuries and conditions · ${n("clinic")} cards · practice</small></button><button class="btn" id="fl-gym">Gym only<small>Training and movement · ${n("gym")} cards · practice</small></button>${lastReview(deckId)?`<button class="btn" id="fl-rv">Review last round<small>What you got right and wrong last time</small></button>`:""}<button class="btn" id="fl-x" style="text-align:center">Cancel</button></div></div></div>`;
+  const close=()=>{$("#modalSlot").innerHTML="";};
+  ["mix","clinic","gym"].forEach(f=>{$("#fl-"+f).onclick=()=>{close();startRound(deckId,true,f);};});
+  const rv=$("#fl-rv"); if(rv) rv.onclick=()=>{close();openReview(deckId,"unit");};
+  $("#fl-x").onclick=close; $("#fl-mix").focus();
+}
 function chooseMode(deckId,method){
   $("#modalSlot").innerHTML=`<div class="scrim"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mh"><h3 id="mh">${esc(DECKS[deckId].name)}</h3>${DECKS[deckId].fn?`<p>Read what each structure does and name it.</p><div class="modes"><button class="btn primary" id="img-on">Images on<small>Description plus the picture</small></button><button class="btn" id="img-off">Images off<small>Description only</small></button>`:DECKS[deckId].ident?`<p>Name the structure from the picture, the way a lab practical asks it.</p><div class="modes"><button class="btn primary" id="img-on">Images on<small>See the structure before you answer</small></button><button class="btn" id="img-off">Images off<small>Clue only</small></button>`:`<p>Show the textbook figure after each answer?</p><div class="modes"><button class="btn primary" id="img-on">Images on<small>See the figure once you answer</small></button><button class="btn" id="img-off">Images off<small>Clues only, faster rounds</small></button>`}<button class="btn" id="mode-x" style="text-align:center">Cancel</button></div></div></div>`;
   const close=()=>{$("#modalSlot").innerHTML="";};
@@ -4021,6 +4174,8 @@ function groupReport(){
   return {decks};
 }
 function pickChoices(deckId,st){
+  if(st.opts) return shuffle(st.opts.map((n,i)=>({id:i===0?st.id:st.id+"#"+i,name:n,right:i===0})));   /* 4.1.0 fixed choices */
+  if(st.order) return [];
   const wrong=[],seen=new Set([norm(st.name)]),sn=parseNum(st.name),wantNum=!!sn;
   const accepted=new Set((st.accept||[]).map(norm));
   const take=(list,sameKind,max=3)=>{
@@ -4045,13 +4200,14 @@ function pickChoices(deckId,st){
   }
   take(deckItems,true);                                           /* same deck, same kind of answer */
   if(wantNum&&wrong.length<3) take(nearNumbers(sn).map(name=>({id:"num:"+name,name})),true);   /* made-up near misses */
-  const unit=DECKS[deckId].unit,others=Object.keys(DECKS).filter(k=>k!==deckId);
+  const unit=DECKS[deckId].unit,others=Object.keys(DECKS).filter(k=>k!==deckId&&!isSpecial(k));
   if(wrong.length<3) take(others.filter(k=>DECKS[k].unit===unit).flatMap(itemsFor),true);   /* small deck: same unit */
   if(wrong.length<3) take(others.flatMap(itemsFor),true);                                    /* then anywhere */
   if(wrong.length<3) take(others.flatMap(itemsFor).concat(deckItems),false);                 /* last resort: any kind */
   return shuffle([st].concat(wrong)).map(c=>({id:c.id,name:c.name,right:c===st}));
 }
 function chooseHow(deckId){
+  if(DECKS[deckId].kind==="app") return chooseFlavor(deckId);
   const d=DECKS[deckId],r=readiness(deckId),withPics=!!(d.fn||d.ident);
   $("#modalSlot").innerHTML=`<div class="scrim"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mh"><h3 id="mh">${esc(d.name)}</h3><p>How do you want to play this deck?</p><div class="modes"><button class="btn primary" id="how-type">Type it<small>The real test. Counts toward your high score</small></button><button class="btn" id="how-mc">Multiple choice<small>Study mode · ${r.ready} of ${r.total} cards ready</small></button>${lastReview(deckId)?`<button class="btn" id="how-rv">Review last round<small>What you got right and wrong last time</small></button>`:""}<button class="btn" id="how-x" style="text-align:center">Cancel</button></div></div></div>`;
   const close=()=>{$("#modalSlot").innerHTML="";};
@@ -4073,16 +4229,27 @@ function mcChoices(q){
       if(c.right){cls+=" right";mark=`<span class="mark" aria-label="Correct">✓</span>`;}
       else if(q.picked===k){cls+=" wrong";mark=`<span class="mark" aria-label="Wrong">✕</span>`;}
       else cls+=" dim";
-    }
-    return `<button type="button" class="${cls}" data-choice="${k}"${done?' aria-disabled="true" tabindex="-1"':""}><span class="ck">${k+1}</span><span class="ct">${esc(c.name)}</span>${mark}</button>`;
+    }else if(q.struck&&q.struck.includes(k)){cls+=" wrong";mark=`<span class="mark" aria-label="Wrong">✕</span>`;}
+    const off=done||(q.struck&&q.struck.includes(k));
+    return `<button type="button" class="${cls}" data-choice="${k}"${off?' aria-disabled="true" tabindex="-1"':""}><span class="ck">${k+1}</span><span class="ct">${esc(c.name)}</span>${mark}</button>`;
   }).join("")+`</div>`;
 }
 function pickChoice(k){
-  if(!round||round.method!=="mc"||round.state!=="ask") return;
-  const q=round.qs[round.i],c=q.choices[k]; if(!c) return;
+  if(!round||round.state!=="ask") return;
+  const q=round.qs[round.i],c=q.choices&&q.choices[k]; if(!c) return;
+  if(round.method!=="mc"){                       /* 4.1.0: scenario cards in a typed round, two tries as usual */
+    if(!q.st.opts||(q.struck||[]).includes(k)) return;
+    round.raw=c.name;q.picked=k;
+    if(c.right) return grade({id:q.st.id,n:norm(q.st.name)});
+    (q.struck=q.struck||[]).push(k); return grade(null);
+  }
   q.picked=k;logToday();
+  mcMark(q,c.right);
+}
+function mcMark(q,right){
   const qd=q.deck||round.deck;   /* 4.0.0: a warm-up mixes decks */
-  if(c.right){
+  q.res=right?"first":"missed";
+  if(right){
     const n=streakOf(qd,q.st.id)+1;
     setStreak(qd,q.st.id,n);
     round.right++;round.lastMissed=false;
@@ -4126,9 +4293,10 @@ document.addEventListener("keydown",e=>{
   if($("#modalSlot").innerHTML.trim()) return;
   if(/^[1-4]$/.test(e.key)) pickChoice(Number(e.key)-1);
 });
-function startRound(deckId,images=true){
-  const qs=shuffle(itemsFor(deckId).slice()).map(st=>({st,view:st.views?st.views[Math.floor(Math.random()*st.views.length)]:null}));
-  round={deck:deckId,images,qs,i:0,tries:0,credit:0,first:0,second:0,missed:0,state:"ask",fb:"",lastMissed:false};
+function startRound(deckId,images=true,flavor=null){
+  let pool=itemsFor(deckId).slice(); if(flavor&&flavor!=="mix") pool=pool.filter(st=>st.flavor===flavor);
+  const qs=shuffle(pool).map(st=>({st,view:st.views?st.views[Math.floor(Math.random()*st.views.length)]:null}));
+  round={deck:deckId,images,flavor,qs,i:0,tries:0,credit:0,first:0,second:0,missed:0,state:"ask",fb:"",lastMissed:false};
   view={page:"play"};render();scrollTo(0,0);
 }
 function playPage(){
@@ -4138,7 +4306,7 @@ function playPage(){
   let prompt,art,hint,tag,desc;
   if(dk.items){
     const f=q.st.fig&&q.st.fig!=="-"?q.st.fig:null;
-    prompt=esc(q.st.q||dk.q); desc=`<p class="desc">${esc(q.st.clue)}</p>`; hint="";
+    prompt=esc(q.st.q||dk.q); desc=`<p class="desc">${esc(clueOf(q))}</p>`; hint="";
     const ph=`<div class="figure ph" role="img" aria-label="Image coming soon"><div class="phin"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><path d="M3 6h5l2-3h10l2 3h5v15H3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="15" cy="13" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>Image coming soon</b>${f?`<span>OpenStax Figure ${esc(f)}</span>`:""}</div></div>`;
     /* An identification card shows the structure marked but unnamed before you answer,
        then the same picture with its name on it. Labeled textbook figures would give the
@@ -4152,8 +4320,9 @@ function playPage(){
     }else{
       art=after;   /* the figure follows the answer in both modes now */
     }
-    if(round.state==="done"&&ident&&round.lastMissed&&q.st.tip) art+=`<p class="tip" id="tip">${esc(q.st.tip)}</p>`;
+    if(round.state==="done"&&round.lastMissed&&q.st.tip) art+=`<p class="tip" id="tip">${esc(q.st.tip)}</p>`;
     tag=ident&&!round.images?"Clue only":!round.images&&!ident?"Images off":f?"Fig. "+esc(f):"No figure";
+    if(q.st.opts) tag=q.st.flavor==="gym"?"Gym":"Clinic"; else if(q.st.order) tag="Order";
   }else{
   prompt=fnDeck?"Which structure does this?":v.prompt?v.prompt:q.st.prompt&&!v.close?q.st.prompt:v.ring?(v.close?"Name the circled structure.":"What is the circled structure?"):"Name this structure.";
   art=showImg?`<div class="figure">${figureSVG(v)}</div>`:"";
@@ -4165,19 +4334,26 @@ function playPage(){
   <div class="qhead"><span class="qnum">Question ${round.i+1} / ${n}</span><span class="qnum">${tag}</span></div>
   ${progBar()}
   <h1 class="prompt">${prompt}</h1>
-  ${round.method==="mc"?((dk.ident||!dk.items)?desc+art+hint+mcChoices(q):desc+hint+mcChoices(q)+art):desc+art+hint}
+  ${(()=>{const sp=q.st.order?"order":q.st.opts?"opts":null,xb=round.state==="done"?exHTML(q):"";
+    if(sp==="opts"&&!q.choices) q.choices=pickChoices(q.deck||round.deck,q.st);
+    if(sp==="order") return desc+orderUI(q)+xb;
+    if(sp==="opts") return desc+mcChoices(q)+xb;
+    return (round.method==="mc"?((dk.ident||!dk.items)?desc+art+hint+mcChoices(q):desc+hint+mcChoices(q)+art):desc+art+hint)+xb;})()}
   <div class="feedback" id="fb"></div><div class="spacer"></div>`;
   const locked=round.state!=="ask";
   const last=round.i===round.qs.length-1;
   let bar;
   if(round.state==="done") bar=`<div class="answer"><div class="barrow"><button type="button" class="bbtn" id="next">${last?"See results":"Next"}<svg width="20" height="16" viewBox="0 0 20 16"><path d="M2 8h15m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>`;
   else if(round.method==="mc") bar="";
+  else if(q.st.order||q.st.opts) bar=`<div class="answer"><div class="barrow"><button type="button" class="bbtn sec" id="idk2">I don't know</button></div></div>`;
   else if(round.state==="suggest") bar=`<div class="answer"><div class="barrow"><button type="button" class="bbtn sec" id="sug-no">No, retype</button><button type="button" class="bbtn" id="sug-yes">Yes, submit</button></div></div>`;
   else bar=`<div class="answer"><form id="af" autocomplete="off"><button type="button" id="idk" class="idk" aria-label="I don't know" ${locked?"disabled":""}>I don't<br>know</button><input id="ans" type="text" placeholder="${locked?"":"Type your answer"}" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" ${locked?"disabled":""} aria-label="Your answer"><button type="submit" id="go" aria-label="Submit answer" ${locked?"disabled":""}><svg width="26" height="22" viewBox="0 0 26 22"><path d="M22 2v9a3 3 0 0 1-3 3H5m0 0 5-5m-5 5 5 5" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form></div>`;
   if(round.fb) bar=bar.replace('<div class="answer">','<div class="answer"><div class="barfb" role="status">'+round.fb+'</div>');
   $("#answerSlot").innerHTML=bar;
   const fz=$("#figzoom")||$("#aimg"); if(fz){fz.onclick=()=>{const s=fz.getAttribute("data-zoom")||fz.querySelector("img").getAttribute("src");$("#modalSlot").innerHTML=`<div class="zoom" role="dialog" aria-modal="true" aria-label="Figure"><img src="${s}" alt=""></div><button class="zoomx" id="zoomx" aria-label="Close">✕</button>`;$("#zoomx").onclick=()=>{$("#modalSlot").innerHTML="";};$("#zoomx").focus();};}
   app.querySelectorAll("[data-choice]").forEach(b=>b.onclick=()=>pickChoice(Number(b.dataset.choice)));
+  if(q.st.order&&round.state!=="done") bindOrder(q);
+  const ik2=$("#idk2"); if(ik2) ik2.onclick=giveUp;
   const af=$("#af"); if(af){af.onsubmit=e=>{e.preventDefault();submit($("#ans").value);};$("#idk").onclick=giveUp;}
 
   const nx=$("#next"); if(nx){nx.onclick=()=>{try{next();}catch(e){console.error(e);if(round.i>=round.qs.length-1)finish();}};nx.focus();}
@@ -4187,15 +4363,19 @@ function playPage(){
 function setFb(html,state){round.fb=html;round.state=state;playPage();}
 function submit(raw){
   round.raw=raw;
-  const c=classify(raw,round.qs[round.i].deck||round.deck);
+  const q0=round.qs[round.i],deckId=q0.deck||round.deck,st=q0.st;
+  const c=classify(raw,deckId);
   if(c.kind==="empty") return;
+  const right=c.kind==="answer"&&(c.id===st.id||(st.also||[]).includes(c.id)||st.accept.some(a=>norm(a)===c.n));
+  if(!right&&looseHit(raw,st)) return grade({id:st.id,n:norm(st.name)});          /* 4.1.0: word order and "the/of" don't matter */
+  if(!right&&!q0.closeUsed){const cm=closeMsg(raw,st);                            /* 4.1.0: part of the name gets one free retry */
+    if(cm){q0.closeUsed=true;round.keep=raw;logMiss(st,raw);return setFb(`<div class="fb warn">${esc(cm)}<small>Free retry. This doesn't count as a try.</small></div>`,"ask");}}
   if(c.kind==="nudge"){round.keep=raw;return setFb(`<div class="fb warn">${esc(c.msg)}<small>Free retry. This doesn't count as a try.</small></div>`,"ask");}
   if(c.kind==="suggest"){round.pending=c.v;return setFb(`<div class="fb warn">Did you mean “${esc(c.v.label)}”?</div>`,"suggest");}
-  const q0=round.qs[round.i];
-  if(c.kind==="answer"&&q0.st.near&&q0.st.near[c.id]){round.keep=raw;return setFb(`<div class="fb warn">${esc(q0.st.near[c.id])}<small>Free retry. This doesn't count as a try.</small></div>`,"ask");}
-  grade(c.kind==="answer"?c:null);
+  if(c.kind==="answer"&&st.near&&st.near[c.id]){round.keep=raw;return setFb(`<div class="fb warn">${esc(st.near[c.id])}<small>Free retry. This doesn't count as a try.</small></div>`,"ask");}
+  grade(c.kind==="answer"?c:null,right?null:confMsg(raw,st,c,deckId));
 }
-function grade(v){
+function grade(v,msg){
   const q=round.qs[round.i];
   (q.typed=q.typed||[]).push(round.raw||"");   /* 3.9.5: kept for the round review */
   if(v&&(v.id===q.st.id||(q.st.also||[]).includes(v.id)||q.st.accept.some(a=>norm(a)===v.n))){
@@ -4205,11 +4385,11 @@ function grade(v){
     round.lastMissed=false;
     return setFb(`<div class="fb ok"><svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="var(--green)"/><path d="m7 13.5 4 4 8-9" stroke="#111" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div>Correct${round.tries?" <small>On the retry: half credit.</small>":""}</div></div>`,"done");
   }
-  round.tries++;
-  if(round.tries<2) return setFb(`<div class="fb bad">✕ Not quite<small>One more try.</small></div>`,"ask");
+  round.tries++;logMiss(q.st,round.raw);
+  if(round.tries<2) return setFb(`<div class="fb bad">✕ ${msg?esc(msg):"Not quite"}<small>One more try.</small></div>`,"ask");
   round.missed++;round.lastMissed=true;q.res="missed";
   memAnswer(q,"again");
-  setFb(`<div class="fb bad">✕ The answer is ${esc(q.st.name)}</div>`,"done");
+  setFb(`<div class="fb bad">✕ The answer is ${esc(q.st.name)}${msg?`<small>${esc(msg)}</small>`:""}</div>`,"done");
 }
 function giveUp(){
   const q=round.qs[round.i];round.missed++;round.keep="";round.lastMissed=true;q.res="idk";
@@ -4229,14 +4409,15 @@ function finish(){
   keepReview();
   const total=round.qs.length,pct=Math.round(round.credit/total*100);
   let prev=null,isHigh=true;
-  const starsBefore=starsFor(round.deck);
-  try{
+  const starsBefore=starsFor(round.deck),practice=!!(round.flavor&&round.flavor!=="mix");
+  if(!practice) try{
     prev=DATA.best[round.deck]??null; isHigh=prev==null||pct>prev;
     const rounds=DATA.rounds.concat([{deck:round.deck,unit:DECKS[round.deck].unit,credit:round.credit,total,pct,ts:Date.now()}]);
     const best=Object.assign({},DATA.best); if(isHigh)best[round.deck]=pct;
     DATA=Object.assign({},DATA,{rounds,best});
   }catch(e){console.error("record failed",e);}
-  round.result={pct,prev,isHigh,total,best:Math.max(pct,prev??0),stars:starsFor(round.deck),starsBefore};
+  if(practice){isHigh=false;prev=DATA.best[round.deck]??null;}
+  round.result={pct,prev,isHigh,total,best:Math.max(pct,prev??0),stars:starsFor(round.deck),starsBefore,practice};
   view={page:"results"};
   try{render();}catch(e){console.error(e);}
   scrollTo(0,0);
@@ -4268,12 +4449,12 @@ function resultsPage(){
   app.innerHTML=`<div class="top"><div><div class="crumb">${esc(DECKS[round.deck].name)}</div><div class="brand">Round complete</div></div></div>
   <div class="res">${gaugeSVG(p)}${R.isHigh&&R.prev!=null?`<div class="newhs">New high score</div>`:""}
   <div id="starsline" class="starsline">${starRow(R.stars)}${R.stars>R.starsBefore?`<span class="earned">${R.stars-R.starsBefore>1?"New stars earned":"New star earned"}</span>`:""}</div>
-  <div class="breakdown">${round.first} first try · ${round.second} on retry (half credit) · ${round.missed} missed</div>
+  <div class="breakdown">${round.first} first try · ${round.second} on retry (half credit) · ${round.missed} missed</div>${R.practice?`<p class="note">${round.flavor==="gym"?"Gym":"Clinic"}-only rounds are practice. Play Mixed to earn stars and a high score.</p>`:""}
   <div class="stats"><div class="stat"><div class="v c-green">${p}%</div><div class="k">Right</div></div><div class="stat"><div class="v c-red">${100-p}%</div><div class="k">Wrong</div></div>
   <div class="stat"><div class="v ${pctClass(p)}">${p}%</div><div class="k">Current score</div></div><div class="stat"><div class="v c-yellow">${R.best}%</div><div class="k">High score</div></div></div>
   <div class="btnrow"><button class="btn primary" id="again">Play again</button><button class="btn" id="review">Review</button><button class="btn" id="tolobby">Back to the unit</button></div></div>`;
   reviewBtn();
-  $("#again").onclick=()=>startRound(round.deck,round.images);
+  $("#again").onclick=()=>startRound(round.deck,round.images,round.flavor);
   $("#tolobby").onclick=()=>{view={page:"unit",unit:DECKS[round.deck].unit};render();scrollTo(0,0);};  // v3.8.2
   requestAnimationFrame(()=>requestAnimationFrame(()=>{const f=$("#gfill");if(f)f.style.strokeDashoffset=f.getAttribute("stroke-dasharray")*(1-p/100);const nd=$("#needle");if(nd)nd.setAttribute("transform",`rotate(${-135+270*p/100} 120 120)`);}));
 }
@@ -4293,7 +4474,7 @@ function keepReview(){
       const dk=DECKS[q.deck||r.deck]||{},st=q.st;
       const it={name:st.name,clue:st.clue||st.fn||"",deck:r.deck?"":(dk.name||"")};
       if(!it.clue){const v=q.view||{};it.clue=v.prompt||st.prompt||(st.hint?"Picture question. "+st.hint:"Picture question");}
-      if(r.method==="mc"){it.choices=q.choices.map(c=>c.name);it.right=q.choices.findIndex(c=>c.right);it.picked=q.picked;it.res=q.picked===it.right?"first":"missed";}
+      if(r.method==="mc"&&q.choices&&q.choices.length){it.choices=q.choices.map(c=>c.name);it.right=q.choices.findIndex(c=>c.right);it.picked=q.picked;it.res=q.picked===it.right?"first":"missed";}
       else{it.typed=q.typed||[];it.res=q.res||"missed";}
       return it;
     });
@@ -4401,7 +4582,7 @@ function backupSheet(msg){
       Kept permanently: <b id="bk-persist">checking…</b><br>
       Running in: <b>${h(where)}</b></p>
     <p class="sub">Back up</p>
-    <div class="btnrow"><button class="btn primary" id="bk-dl">Download backup</button><button class="btn" id="bk-copy">Copy code</button></div>
+    <div class="btnrow"><button class="btn primary" id="bk-dl">Download backup</button><button class="btn" id="bk-copy">Copy code</button><button class="btn" id="bk-miss">Copy wrong-answer log</button></div>
     <textarea id="bk-out" readonly aria-label="Your backup code">${h(exportText())}</textarea>
     <p class="sub">Restore</p>
     <p class="note">Adds anything missing to this save. Nothing is deleted.</p>
@@ -4428,6 +4609,7 @@ function backupSheet(msg){
     try{await navigator.clipboard.writeText(exportText());done("Backup code copied.");}
     catch(e){try{document.execCommand("copy");done("Backup code copied.");}catch(e2){done("Couldn't copy. Select the code and copy it by hand.",true);}}
   };
+  $("#bk-miss").onclick=async()=>{try{await navigator.clipboard.writeText(missLogText());done("Wrong-answer log copied. Paste it to Claude to improve the hints.");}catch(e){done("Couldn't copy the log.",true);}};
   $("#bk-pick").onclick=()=>$("#bk-file").click();
   $("#bk-file").onchange=e=>{
     const f=e.target.files&&e.target.files[0]; if(!f) return;
