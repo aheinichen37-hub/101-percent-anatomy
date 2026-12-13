@@ -22,9 +22,20 @@ def fb(page):
 def test_part_of_the_name_gets_one_free_retry(page):
     on(page, "ch1-cav", "Cranial cavity")
     typ(page, "cranial")
-    assert page.evaluate("round.tries") == 0 and "part of the answer" in fb(page)
+    assert page.evaluate("round.tries") == 0 and "Which body cavity" in fb(page)
     typ(page, "cranial")                       # the free retry is used up
     assert page.evaluate("round.tries") == 1
+
+
+def test_generic_close_answer(page):
+    on(page, "ch3-tr", "Receptor-mediated endocytosis")
+    typ(page, "receptor")
+    assert page.evaluate("round.tries") == 0 and "part of the answer" in fb(page)
+
+
+def test_new_decks_never_lock_the_gate(page):
+    assert page.evaluate("gateDecks('ch1').includes('ch1-home')") is False
+    assert page.evaluate("coreDecks('ch1').includes('ch1-home')") is True
 
 
 def test_written_close_message(page):

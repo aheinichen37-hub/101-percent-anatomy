@@ -99,6 +99,108 @@
 ],
 "answer":"Left lumbar region"
 },
+"ch1-app-0":{
+"decks":[
+"ch1-app"
+],
+"answer":"Right lower quadrant"
+},
+"ch1-app-1":{
+"decks":[
+"ch1-app"
+],
+"answer":"Right hypochondriac region"
+},
+"ch1-app-10":{
+"decks":[
+"ch1-app"
+],
+"answer":"Sagittal plane"
+},
+"ch1-app-11":{
+"decks":[
+"ch1-app"
+],
+"answer":"Frontal plane"
+},
+"ch1-app-12":{
+"decks":[
+"ch1-app"
+],
+"answer":"Transverse plane"
+},
+"ch1-app-13":{
+"decks":[
+"ch1-app"
+],
+"answer":"Negative feedback"
+},
+"ch1-app-14":{
+"decks":[
+"ch1-app"
+],
+"answer":"Posterior"
+},
+"ch1-app-15":{
+"decks":[
+"ch1-app"
+],
+"answer":"Sural"
+},
+"ch1-app-16":{
+"decks":[
+"ch1-app"
+],
+"answer":"Acromial"
+},
+"ch1-app-2":{
+"decks":[
+"ch1-app"
+],
+"answer":"Antecubital"
+},
+"ch1-app-3":{
+"decks":[
+"ch1-app"
+],
+"answer":"Prone"
+},
+"ch1-app-4":{
+"decks":[
+"ch1-app"
+],
+"answer":"Transverse plane"
+},
+"ch1-app-5":{
+"decks":[
+"ch1-app"
+],
+"answer":"Serous fluid"
+},
+"ch1-app-6":{
+"decks":[
+"ch1-app"
+],
+"answer":"Pericardial cavity"
+},
+"ch1-app-7":{
+"decks":[
+"ch1-app"
+],
+"answer":"Vertebral canal"
+},
+"ch1-app-8":{
+"decks":[
+"ch1-app"
+],
+"answer":"Positive feedback"
+},
+"ch1-app-9":{
+"decks":[
+"ch1-app"
+],
+"answer":"Effector"
+},
 "ch1-cav-0":{
 "decks":[
 "ch1-cav"
@@ -122,6 +224,12 @@
 "ch1-cav"
 ],
 "answer":"Pelvic cavity"
+},
+"ch1-cav-12":{
+"decks":[
+"ch1-cav"
+],
+"answer":"Meninges"
 },
 "ch1-cav-2":{
 "decks":[
@@ -255,6 +363,24 @@
 ],
 "answer":"Superior"
 },
+"ch1-dir-21":{
+"decks":[
+"ch1-dir"
+],
+"answer":"Ipsilateral"
+},
+"ch1-dir-22":{
+"decks":[
+"ch1-dir"
+],
+"answer":"Contralateral"
+},
+"ch1-dir-23":{
+"decks":[
+"ch1-dir"
+],
+"answer":"Intermediate"
+},
 "ch1-dir-3":{
 "decks":[
 "ch1-dir"
@@ -296,6 +422,204 @@
 "ch1-dir"
 ],
 "answer":"Deep"
+},
+"ch1-home-0":{
+"decks":[
+"ch1-home"
+],
+"answer":"Homeostasis"
+},
+"ch1-home-1":{
+"decks":[
+"ch1-home"
+],
+"answer":"Set point"
+},
+"ch1-home-10":{
+"decks":[
+"ch1-home"
+],
+"answer":"Hypothalamus"
+},
+"ch1-home-11":{
+"decks":[
+"ch1-home"
+],
+"answer":"Vasodilation"
+},
+"ch1-home-12":{
+"decks":[
+"ch1-home"
+],
+"answer":"Vasoconstriction"
+},
+"ch1-home-13":{
+"decks":[
+"ch1-home"
+],
+"answer":"Oxytocin"
+},
+"ch1-home-14":{
+"decks":[
+"ch1-home"
+],
+"answer":"Blood clotting"
+},
+"ch1-home-2":{
+"decks":[
+"ch1-home"
+],
+"answer":"Normal range"
+},
+"ch1-home-3":{
+"decks":[
+"ch1-home"
+],
+"answer":"Sensor"
+},
+"ch1-home-4":{
+"decks":[
+"ch1-home"
+],
+"answer":"Control center"
+},
+"ch1-home-5":{
+"decks":[
+"ch1-home"
+],
+"answer":"Effector"
+},
+"ch1-home-6":{
+"decks":[
+"ch1-home"
+],
+"answer":"Negative feedback"
+},
+"ch1-home-7":{
+"decks":[
+"ch1-home"
+],
+"answer":"Positive feedback"
+},
+"ch1-home-8":{
+"decks":[
+"ch1-home"
+],
+"answer":"Stimulus"
+},
+"ch1-home-9":{
+"decks":[
+"ch1-home"
+],
+"answer":"Thermoregulation"
+},
+"ch1-lvl-0":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Chemical level"
+},
+"ch1-lvl-1":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Cell"
+},
+"ch1-lvl-10":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Catabolism"
+},
+"ch1-lvl-11":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Responsiveness"
+},
+"ch1-lvl-12":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Growth"
+},
+"ch1-lvl-2":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Tissue"
+},
+"ch1-lvl-3":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Organ"
+},
+"ch1-lvl-4":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Organ system"
+},
+"ch1-lvl-5":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Organism"
+},
+"ch1-lvl-6":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Anatomy"
+},
+"ch1-lvl-7":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Physiology"
+},
+"ch1-lvl-8":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Metabolism"
+},
+"ch1-lvl-9":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Anabolism"
+},
+"ch1-ord-0":{
+"decks":[
+"ch1-ord"
+],
+"answer":"Chemical → Cell → Tissue → Organ → Organ system → Organism"
+},
+"ch1-ord-1":{
+"decks":[
+"ch1-ord"
+],
+"answer":"A variable changes (stimulus) → Sensor detects it → Control center compares it to the set point → Effector responds → Variable returns toward the set point"
+},
+"ch1-ord-2":{
+"decks":[
+"ch1-ord"
+],
+"answer":"Acromial → Brachial → Antecubital → Antebrachial → Carpal → Palmar → Digital"
+},
+"ch1-ord-3":{
+"decks":[
+"ch1-ord"
+],
+"answer":"Coxal → Femoral → Patellar → Crural → Tarsal → Pedal"
+},
+"ch1-ord-4":{
+"decks":[
+"ch1-ord"
+],
+"answer":"Lung tissue → Visceral pleura → Pleural cavity with serous fluid → Parietal pleura → Chest wall"
 },
 "ch1-pl-0":{
 "decks":[
@@ -585,11 +909,35 @@
 ],
 "answer":"Hallux"
 },
+"ch1-reg-47":{
+"decks":[
+"ch1-reg"
+],
+"answer":"Manual"
+},
+"ch1-reg-48":{
+"decks":[
+"ch1-reg"
+],
+"answer":"Fibular"
+},
+"ch1-reg-49":{
+"decks":[
+"ch1-reg"
+],
+"answer":"Vertebral"
+},
 "ch1-reg-5":{
 "decks":[
 "ch1-reg"
 ],
 "answer":"Facial"
+},
+"ch1-reg-50":{
+"decks":[
+"ch1-reg"
+],
+"answer":"Pelvic"
 },
 "ch1-reg-6":{
 "decks":[
@@ -626,6 +974,24 @@
 "ch1-ser"
 ],
 "answer":"Parietal layer"
+},
+"ch1-ser-10":{
+"decks":[
+"ch1-ser"
+],
+"answer":"Parietal pericardium"
+},
+"ch1-ser-11":{
+"decks":[
+"ch1-ser"
+],
+"answer":"Visceral pericardium"
+},
+"ch1-ser-12":{
+"decks":[
+"ch1-ser"
+],
+"answer":"Parietal peritoneum"
 },
 "ch1-ser-2":{
 "decks":[
@@ -668,6 +1034,78 @@
 "ch1-ser"
 ],
 "answer":"Visceral peritoneum"
+},
+"ch1-ser-9":{
+"decks":[
+"ch1-ser"
+],
+"answer":"Visceral pleura"
+},
+"ch10-app-0":{
+"decks":[
+"ch10-app"
+],
+"answer":"Creatine phosphate"
+},
+"ch10-app-1":{
+"decks":[
+"ch10-app"
+],
+"answer":"Slow oxidative fibers"
+},
+"ch10-app-10":{
+"decks":[
+"ch10-app"
+],
+"answer":"The long plateau phase stops new contractions until the heart relaxes"
+},
+"ch10-app-2":{
+"decks":[
+"ch10-app"
+],
+"answer":"Eccentric contraction"
+},
+"ch10-app-3":{
+"decks":[
+"ch10-app"
+],
+"answer":"Isometric contraction"
+},
+"ch10-app-4":{
+"decks":[
+"ch10-app"
+],
+"answer":"Delayed onset muscle soreness from eccentric work"
+},
+"ch10-app-5":{
+"decks":[
+"ch10-app"
+],
+"answer":"It recruits larger motor units after the small ones"
+},
+"ch10-app-6":{
+"decks":[
+"ch10-app"
+],
+"answer":"Each fiber added myofibrils (hypertrophy)"
+},
+"ch10-app-7":{
+"decks":[
+"ch10-app"
+],
+"answer":"Disuse atrophy"
+},
+"ch10-app-8":{
+"decks":[
+"ch10-app"
+],
+"answer":"ACh isn't cleared, so muscles keep getting stimulated"
+},
+"ch10-app-9":{
+"decks":[
+"ch10-app"
+],
+"answer":"Sarcopenia; resistance training slows it"
 },
 "ch10-con-0":{
 "decks":[
@@ -921,6 +1359,12 @@
 ],
 "answer":"Muscle fatigue"
 },
+"ch10-ex-11":{
+"decks":[
+"ch10-ex"
+],
+"answer":"Delayed onset muscle soreness"
+},
 "ch10-ex-2":{
 "decks":[
 "ch10-ex"
@@ -1034,6 +1478,36 @@
 "ch10-fib"
 ],
 "answer":"Postural muscles"
+},
+"ch10-ord-0":{
+"decks":[
+"ch10-ord"
+],
+"answer":"Motor neuron releases ACh → Action potential spreads down T-tubules → SR releases calcium → Calcium binds troponin → Myosin forms cross-bridges and pulls"
+},
+"ch10-ord-1":{
+"decks":[
+"ch10-ord"
+],
+"answer":"Epimysium → Perimysium → Endomysium"
+},
+"ch10-ord-2":{
+"decks":[
+"ch10-ord"
+],
+"answer":"Muscle → Fascicle → Muscle fiber → Myofibril → Sarcomere → Myofilament"
+},
+"ch10-ord-3":{
+"decks":[
+"ch10-ord"
+],
+"answer":"Myosin head binds actin → Power stroke pulls actin → ATP binds and myosin lets go → ATP is split and the head re-cocks"
+},
+"ch10-ord-4":{
+"decks":[
+"ch10-ord"
+],
+"answer":"Creatine phosphate → Anaerobic glycolysis → Aerobic respiration"
 },
 "ch10-str-0":{
 "decks":[
@@ -1227,6 +1701,12 @@
 ],
 "answer":"Treppe"
 },
+"ch10-ten-17":{
+"decks":[
+"ch10-ten"
+],
+"answer":"Size principle"
+},
 "ch10-ten-2":{
 "decks":[
 "ch10-ten"
@@ -1347,6 +1827,90 @@
 ],
 "answer":"Linea alba"
 },
+"ch11-app-0":{
+"decks":[
+"ch11-app"
+],
+"answer":"Latissimus dorsi"
+},
+"ch11-app-1":{
+"decks":[
+"ch11-app"
+],
+"answer":"Brachioradialis"
+},
+"ch11-app-10":{
+"decks":[
+"ch11-app"
+],
+"answer":"Gluteus medius"
+},
+"ch11-app-11":{
+"decks":[
+"ch11-app"
+],
+"answer":"Tibialis anterior"
+},
+"ch11-app-12":{
+"decks":[
+"ch11-app"
+],
+"answer":"Orbicularis oculi"
+},
+"ch11-app-13":{
+"decks":[
+"ch11-app"
+],
+"answer":"Piriformis"
+},
+"ch11-app-2":{
+"decks":[
+"ch11-app"
+],
+"answer":"Antagonist"
+},
+"ch11-app-3":{
+"decks":[
+"ch11-app"
+],
+"answer":"The gastrocnemius crosses the knee and is slack when it's bent"
+},
+"ch11-app-4":{
+"decks":[
+"ch11-app"
+],
+"answer":"Tensor fasciae latae"
+},
+"ch11-app-5":{
+"decks":[
+"ch11-app"
+],
+"answer":"Transversus abdominis"
+},
+"ch11-app-6":{
+"decks":[
+"ch11-app"
+],
+"answer":"Rectus femoris"
+},
+"ch11-app-7":{
+"decks":[
+"ch11-app"
+],
+"answer":"Second-class lever"
+},
+"ch11-app-8":{
+"decks":[
+"ch11-app"
+],
+"answer":"Serratus anterior"
+},
+"ch11-app-9":{
+"decks":[
+"ch11-app"
+],
+"answer":"Supraspinatus"
+},
 "ch11-arm-0":{
 "decks":[
 "ch11-arm"
@@ -1448,6 +2012,12 @@
 "ch11-back"
 ],
 "answer":"Semispinalis thoracis"
+},
+"ch11-back-9":{
+"decks":[
+"ch11-back"
+],
+"answer":"Multifidus"
 },
 "ch11-hand-0":{
 "decks":[
@@ -1701,6 +2271,18 @@
 ],
 "answer":"Tensor fasciae latae"
 },
+"ch11-hip-8":{
+"decks":[
+"ch11-hip"
+],
+"answer":"Piriformis"
+},
+"ch11-hip-9":{
+"decks":[
+"ch11-hip"
+],
+"answer":"Iliotibial band"
+},
 "ch11-int-0":{
 "decks":[
 "ch11-int"
@@ -1815,6 +2397,12 @@
 ],
 "answer":"Extensor digitorum longus"
 },
+"ch11-leg-10":{
+"decks":[
+"ch11-leg"
+],
+"answer":"Popliteus"
+},
 "ch11-leg-2":{
 "decks":[
 "ch11-leg"
@@ -1844,6 +2432,24 @@
 "ch11-leg"
 ],
 "answer":"Calcaneal tendon"
+},
+"ch11-leg-7":{
+"decks":[
+"ch11-leg"
+],
+"answer":"Fibularis longus"
+},
+"ch11-leg-8":{
+"decks":[
+"ch11-leg"
+],
+"answer":"Fibularis brevis"
+},
+"ch11-leg-9":{
+"decks":[
+"ch11-leg"
+],
+"answer":"Tibialis posterior"
 },
 "ch11-name-0":{
 "decks":[
@@ -1970,6 +2576,36 @@
 "ch11-name"
 ],
 "answer":"Quadriceps"
+},
+"ch11-ord-0":{
+"decks":[
+"ch11-ord"
+],
+"answer":"Supraspinatus → Infraspinatus → Teres minor → Subscapularis"
+},
+"ch11-ord-1":{
+"decks":[
+"ch11-ord"
+],
+"answer":"Spinalis → Longissimus → Iliocostalis"
+},
+"ch11-ord-2":{
+"decks":[
+"ch11-ord"
+],
+"answer":"External oblique → Internal oblique → Transversus abdominis"
+},
+"ch11-ord-3":{
+"decks":[
+"ch11-ord"
+],
+"answer":"Gluteus maximus → Gluteus medius → Gluteus minimus"
+},
+"ch11-ord-4":{
+"decks":[
+"ch11-ord"
+],
+"answer":"Biceps femoris → Semitendinosus → Semimembranosus"
 },
 "ch11-resp-0":{
 "decks":[
@@ -2313,6 +2949,60 @@
 ],
 "answer":"Voltage-gated potassium channel"
 },
+"ch12-app-0":{
+"decks":[
+"ch12-app"
+],
+"answer":"Action potentials can no longer jump from node to node"
+},
+"ch12-app-1":{
+"decks":[
+"ch12-app"
+],
+"answer":"Action potentials, so pain signals can't travel"
+},
+"ch12-app-2":{
+"decks":[
+"ch12-app"
+],
+"answer":"Dopamine"
+},
+"ch12-app-3":{
+"decks":[
+"ch12-app"
+],
+"answer":"The blood-brain barrier"
+},
+"ch12-app-4":{
+"decks":[
+"ch12-app"
+],
+"answer":"By blocking serotonin reuptake"
+},
+"ch12-app-5":{
+"decks":[
+"ch12-app"
+],
+"answer":"Endorphins (neuropeptides)"
+},
+"ch12-app-6":{
+"decks":[
+"ch12-app"
+],
+"answer":"By firing more action potentials per second"
+},
+"ch12-app-7":{
+"decks":[
+"ch12-app"
+],
+"answer":"Saltatory conduction skips between nodes"
+},
+"ch12-app-8":{
+"decks":[
+"ch12-app"
+],
+"answer":"Spatial summation"
+},
 "ch12-cell-0":{
 "decks":[
 "ch12-cell"
@@ -2426,6 +3116,30 @@
 "ch12-cell"
 ],
 "answer":"Multipolar neuron"
+},
+"ch12-ord-0":{
+"decks":[
+"ch12-ord"
+],
+"answer":"Resting at -70 mV → Threshold reached at about -55 mV → Depolarization as Na+ rushes in → Repolarization as K+ flows out → Hyperpolarization → Back to rest"
+},
+"ch12-ord-1":{
+"decks":[
+"ch12-ord"
+],
+"answer":"Action potential reaches the axon terminal → Calcium enters the terminal → Vesicles release neurotransmitter → Transmitter binds postsynaptic receptors → Transmitter is broken down or taken back up"
+},
+"ch12-ord-2":{
+"decks":[
+"ch12-ord"
+],
+"answer":"Dendrites → Soma → Axon hillock → Axon → Axon terminal"
+},
+"ch12-ord-3":{
+"decks":[
+"ch12-ord"
+],
+"answer":"Sensation → Integration → Response"
 },
 "ch12-org-0":{
 "decks":[
@@ -2601,6 +3315,18 @@
 ],
 "answer":"Metabotropic receptor"
 },
+"ch12-syn-22":{
+"decks":[
+"ch12-syn"
+],
+"answer":"Neurotransmitter"
+},
+"ch12-syn-23":{
+"decks":[
+"ch12-syn"
+],
+"answer":"Reuptake"
+},
 "ch12-syn-3":{
 "decks":[
 "ch12-syn"
@@ -2642,6 +3368,66 @@
 "ch12-syn"
 ],
 "answer":"IPSP"
+},
+"ch13-app-0":{
+"decks":[
+"ch13-app"
+],
+"answer":"Stroke"
+},
+"ch13-app-1":{
+"decks":[
+"ch13-app"
+],
+"answer":"Subarachnoid space"
+},
+"ch13-app-2":{
+"decks":[
+"ch13-app"
+],
+"answer":"Median nerve"
+},
+"ch13-app-3":{
+"decks":[
+"ch13-app"
+],
+"answer":"Hydrocephalus"
+},
+"ch13-app-4":{
+"decks":[
+"ch13-app"
+],
+"answer":"Radial nerve"
+},
+"ch13-app-5":{
+"decks":[
+"ch13-app"
+],
+"answer":"It follows one dermatome"
+},
+"ch13-app-6":{
+"decks":[
+"ch13-app"
+],
+"answer":"Cerebellum"
+},
+"ch13-app-7":{
+"decks":[
+"ch13-app"
+],
+"answer":"Brachial plexus"
+},
+"ch13-app-8":{
+"decks":[
+"ch13-app"
+],
+"answer":"Shrug the shoulders against resistance"
+},
+"ch13-app-9":{
+"decks":[
+"ch13-app"
+],
+"answer":"The phrenic nerve to the diaphragm comes from C3-C5"
 },
 "ch13-cn-0":{
 "decks":[
@@ -2816,6 +3602,18 @@
 "ch13-cns"
 ],
 "answer":"Ventral horn"
+},
+"ch13-cns-23":{
+"decks":[
+"ch13-cns"
+],
+"answer":"Brainstem"
+},
+"ch13-cns-24":{
+"decks":[
+"ch13-cns"
+],
+"answer":"Broca's area"
 },
 "ch13-cns-3":{
 "decks":[
@@ -3027,6 +3825,36 @@
 ],
 "answer":"Metencephalon"
 },
+"ch13-ord-0":{
+"decks":[
+"ch13-ord"
+],
+"answer":"Dura mater → Arachnoid mater → Subarachnoid space → Pia mater → Brain"
+},
+"ch13-ord-1":{
+"decks":[
+"ch13-ord"
+],
+"answer":"Choroid plexus in the lateral ventricles → Third ventricle → Cerebral aqueduct → Fourth ventricle → Subarachnoid space → Arachnoid granulations into the dural sinus"
+},
+"ch13-ord-2":{
+"decks":[
+"ch13-ord"
+],
+"answer":"Midbrain → Pons → Medulla oblongata → Spinal cord"
+},
+"ch13-ord-3":{
+"decks":[
+"ch13-ord"
+],
+"answer":"Olfactory → Optic → Oculomotor → Trochlear → Trigeminal → Abducens"
+},
+"ch13-ord-4":{
+"decks":[
+"ch13-ord"
+],
+"answer":"Neural plate → Neural groove → Neural tube → Three primary vesicles → Five secondary vesicles"
+},
 "ch13-pns-0":{
 "decks":[
 "ch13-pns"
@@ -3075,11 +3903,53 @@
 ],
 "answer":"Dermatome"
 },
+"ch13-pns-16":{
+"decks":[
+"ch13-pns"
+],
+"answer":"Axillary nerve"
+},
+"ch13-pns-17":{
+"decks":[
+"ch13-pns"
+],
+"answer":"Musculocutaneous nerve"
+},
+"ch13-pns-18":{
+"decks":[
+"ch13-pns"
+],
+"answer":"Radial nerve"
+},
+"ch13-pns-19":{
+"decks":[
+"ch13-pns"
+],
+"answer":"Median nerve"
+},
 "ch13-pns-2":{
 "decks":[
 "ch13-pns"
 ],
 "answer":"Dorsal root"
+},
+"ch13-pns-20":{
+"decks":[
+"ch13-pns"
+],
+"answer":"Ulnar nerve"
+},
+"ch13-pns-21":{
+"decks":[
+"ch13-pns"
+],
+"answer":"Common fibular nerve"
+},
+"ch13-pns-22":{
+"decks":[
+"ch13-pns"
+],
+"answer":"Tibial nerve"
 },
 "ch13-pns-3":{
 "decks":[
@@ -3123,6 +3993,66 @@
 ],
 "answer":"Phrenic nerve"
 },
+"ch14-app-0":{
+"decks":[
+"ch14-app"
+],
+"answer":"Muscle spindle"
+},
+"ch14-app-1":{
+"decks":[
+"ch14-app"
+],
+"answer":"Golgi tendon organ"
+},
+"ch14-app-2":{
+"decks":[
+"ch14-app"
+],
+"answer":"Reciprocal inhibition"
+},
+"ch14-app-3":{
+"decks":[
+"ch14-app"
+],
+"answer":"Proprioceptors"
+},
+"ch14-app-4":{
+"decks":[
+"ch14-app"
+],
+"answer":"Semicircular canals"
+},
+"ch14-app-5":{
+"decks":[
+"ch14-app"
+],
+"answer":"The right side"
+},
+"ch14-app-6":{
+"decks":[
+"ch14-app"
+],
+"answer":"Rods"
+},
+"ch14-app-7":{
+"decks":[
+"ch14-app"
+],
+"answer":"Auditory (Eustachian) tube"
+},
+"ch14-app-8":{
+"decks":[
+"ch14-app"
+],
+"answer":"Spinothalamic tract"
+},
+"ch14-app-9":{
+"decks":[
+"ch14-app"
+],
+"answer":"Receptor adaptation"
+},
 "ch14-mot-0":{
 "decks":[
 "ch14-mot"
@@ -3158,6 +4088,18 @@
 "ch14-mot"
 ],
 "answer":"Reciprocal inhibition"
+},
+"ch14-mot-14":{
+"decks":[
+"ch14-mot"
+],
+"answer":"Autogenic inhibition"
+},
+"ch14-mot-15":{
+"decks":[
+"ch14-mot"
+],
+"answer":"Crossed extensor reflex"
 },
 "ch14-mot-2":{
 "decks":[
@@ -3206,6 +4148,36 @@
 "ch14-mot"
 ],
 "answer":"Reflex arc"
+},
+"ch14-ord-0":{
+"decks":[
+"ch14-ord"
+],
+"answer":"Receptor → Sensory neuron → Integration center → Motor neuron → Effector"
+},
+"ch14-ord-1":{
+"decks":[
+"ch14-ord"
+],
+"answer":"External acoustic meatus → Tympanic membrane → Ossicles → Cochlea → Vestibulocochlear nerve"
+},
+"ch14-ord-2":{
+"decks":[
+"ch14-ord"
+],
+"answer":"Cornea → Pupil → Lens → Retina → Optic nerve"
+},
+"ch14-ord-3":{
+"decks":[
+"ch14-ord"
+],
+"answer":"Malleus → Incus → Stapes"
+},
+"ch14-ord-4":{
+"decks":[
+"ch14-ord"
+],
+"answer":"Stimulus → Transduction at the receptor → Signal travels to the CNS → Perception in the cortex"
 },
 "ch14-path-0":{
 "decks":[
@@ -3441,6 +4413,18 @@
 ],
 "answer":"Umami"
 },
+"ch14-spec-20":{
+"decks":[
+"ch14-spec"
+],
+"answer":"Pupil"
+},
+"ch14-spec-21":{
+"decks":[
+"ch14-spec"
+],
+"answer":"Auditory tube"
+},
 "ch14-spec-3":{
 "decks":[
 "ch14-spec"
@@ -3482,6 +4466,54 @@
 "ch14-spec"
 ],
 "answer":"Vestibule"
+},
+"ch15-app-0":{
+"decks":[
+"ch15-app"
+],
+"answer":"Sympathetic division"
+},
+"ch15-app-1":{
+"decks":[
+"ch15-app"
+],
+"answer":"The drug blocks receptors that speed up the heart"
+},
+"ch15-app-2":{
+"decks":[
+"ch15-app"
+],
+"answer":"Parasympathetic division"
+},
+"ch15-app-3":{
+"decks":[
+"ch15-app"
+],
+"answer":"Baroreceptor reflex"
+},
+"ch15-app-4":{
+"decks":[
+"ch15-app"
+],
+"answer":"Beta-2 adrenergic receptor"
+},
+"ch15-app-5":{
+"decks":[
+"ch15-app"
+],
+"answer":"They dilate"
+},
+"ch15-app-6":{
+"decks":[
+"ch15-app"
+],
+"answer":"Adrenal medulla"
+},
+"ch15-app-7":{
+"decks":[
+"ch15-app"
+],
+"answer":"Vagus nerve"
 },
 "ch15-div-0":{
 "decks":[
@@ -3554,6 +4586,24 @@
 "ch15-div"
 ],
 "answer":"Adrenal medulla"
+},
+"ch15-ord-0":{
+"decks":[
+"ch15-ord"
+],
+"answer":"Preganglionic neuron leaves the thoracic cord → Synapse in a chain ganglion (ACh) → Postganglionic neuron to the heart → Norepinephrine binds beta-1 receptors → Heart rate rises"
+},
+"ch15-ord-1":{
+"decks":[
+"ch15-ord"
+],
+"answer":"Blood pressure rises → Baroreceptors stretch → Medulla increases parasympathetic output → Heart rate slows → Blood pressure falls"
+},
+"ch15-ord-2":{
+"decks":[
+"ch15-ord"
+],
+"answer":"CNS → Preganglionic neuron → Autonomic ganglion → Postganglionic neuron → Target organ"
 },
 "ch15-rec-0":{
 "decks":[
@@ -3704,6 +4754,48 @@
 "ch15-refl"
 ],
 "answer":"Amygdala"
+},
+"ch16-app-0":{
+"decks":[
+"ch16-app"
+],
+"answer":"Broca's aphasia"
+},
+"ch16-app-1":{
+"decks":[
+"ch16-app"
+],
+"answer":"Upper motor neuron damage"
+},
+"ch16-app-2":{
+"decks":[
+"ch16-app"
+],
+"answer":"Romberg test"
+},
+"ch16-app-3":{
+"decks":[
+"ch16-app"
+],
+"answer":"A transient ischemic attack, a warning sign of stroke"
+},
+"ch16-app-4":{
+"decks":[
+"ch16-app"
+],
+"answer":"Cerebellum"
+},
+"ch16-app-5":{
+"decks":[
+"ch16-app"
+],
+"answer":"Anterograde amnesia"
+},
+"ch16-app-6":{
+"decks":[
+"ch16-app"
+],
+"answer":"Coordination (cerebellum)"
 },
 "ch16-cn-0":{
 "decks":[
@@ -3927,6 +5019,18 @@
 ],
 "answer":"Aphasia"
 },
+"ch16-ord-0":{
+"decks":[
+"ch16-ord"
+],
+"answer":"Mental status exam → Cranial nerve exam → Sensory exam → Motor exam → Coordination exam → Gait exam"
+},
+"ch16-ord-1":{
+"decks":[
+"ch16-ord"
+],
+"answer":"Cornea is touched → Trigeminal nerve (V) carries it in → Brainstem → Facial nerve (VII) carries it out → Eyelids blink"
+},
 "ch17-adr-0":{
 "decks":[
 "ch17-adr"
@@ -4010,6 +5114,60 @@
 "ch17-adr"
 ],
 "answer":"General adaptation syndrome"
+},
+"ch17-app-0":{
+"decks":[
+"ch17-app"
+],
+"answer":"Glucagon"
+},
+"ch17-app-1":{
+"decks":[
+"ch17-app"
+],
+"answer":"It makes muscle cells more sensitive to insulin"
+},
+"ch17-app-2":{
+"decks":[
+"ch17-app"
+],
+"answer":"During deep sleep"
+},
+"ch17-app-3":{
+"decks":[
+"ch17-app"
+],
+"answer":"Erythropoietin (EPO)"
+},
+"ch17-app-4":{
+"decks":[
+"ch17-app"
+],
+"answer":"Hypoglycemia"
+},
+"ch17-app-5":{
+"decks":[
+"ch17-app"
+],
+"answer":"Thyroid gland"
+},
+"ch17-app-6":{
+"decks":[
+"ch17-app"
+],
+"answer":"Antidiuretic hormone"
+},
+"ch17-app-7":{
+"decks":[
+"ch17-app"
+],
+"answer":"Cortisol (Cushing's)"
+},
+"ch17-app-8":{
+"decks":[
+"ch17-app"
+],
+"answer":"Beta cells"
 },
 "ch17-horm-0":{
 "decks":[
@@ -4119,6 +5277,30 @@
 ],
 "answer":"Intracellular receptor"
 },
+"ch17-ord-0":{
+"decks":[
+"ch17-ord"
+],
+"answer":"Hypothalamus releases TRH → Anterior pituitary releases TSH → Thyroid releases T3 and T4 → Metabolic rate rises → High T3/T4 shuts down TRH and TSH"
+},
+"ch17-ord-1":{
+"decks":[
+"ch17-ord"
+],
+"answer":"Zona glomerulosa → Zona fasciculata → Zona reticularis"
+},
+"ch17-ord-2":{
+"decks":[
+"ch17-ord"
+],
+"answer":"Blood glucose rises → Beta cells release insulin → Cells take up glucose → Blood glucose falls back to normal"
+},
+"ch17-ord-3":{
+"decks":[
+"ch17-ord"
+],
+"answer":"Alarm → Resistance → Exhaustion"
+},
 "ch17-panc-0":{
 "decks":[
 "ch17-panc"
@@ -4166,6 +5348,18 @@
 "ch17-panc"
 ],
 "answer":"Leptin"
+},
+"ch17-panc-16":{
+"decks":[
+"ch17-panc"
+],
+"answer":"Hypoglycemia"
+},
+"ch17-panc-17":{
+"decks":[
+"ch17-panc"
+],
+"answer":"Hyperglycemia"
 },
 "ch17-panc-2":{
 "decks":[
@@ -4395,6 +5589,60 @@
 ],
 "answer":"Calcitonin"
 },
+"ch18-app-0":{
+"decks":[
+"ch18-app"
+],
+"answer":"The kidneys released more erythropoietin in low oxygen"
+},
+"ch18-app-1":{
+"decks":[
+"ch18-app"
+],
+"answer":"Iron"
+},
+"ch18-app-2":{
+"decks":[
+"ch18-app"
+],
+"answer":"Plasma volume drops while red cell count stays the same"
+},
+"ch18-app-3":{
+"decks":[
+"ch18-app"
+],
+"answer":"Embolus"
+},
+"ch18-app-4":{
+"decks":[
+"ch18-app"
+],
+"answer":"Type O negative"
+},
+"ch18-app-5":{
+"decks":[
+"ch18-app"
+],
+"answer":"Vitamin K"
+},
+"ch18-app-6":{
+"decks":[
+"ch18-app"
+],
+"answer":"A bacterial infection"
+},
+"ch18-app-7":{
+"decks":[
+"ch18-app"
+],
+"answer":"RhoGAM"
+},
+"ch18-app-8":{
+"decks":[
+"ch18-app"
+],
+"answer":"Bilirubin"
+},
 "ch18-comp-0":{
 "decks":[
 "ch18-comp"
@@ -4592,6 +5840,30 @@
 "ch18-hem"
 ],
 "answer":"Thrombin"
+},
+"ch18-ord-0":{
+"decks":[
+"ch18-ord"
+],
+"answer":"Vascular spasm → Platelet plug forms → Coagulation (fibrin clot) → Clot retraction → Fibrinolysis"
+},
+"ch18-ord-1":{
+"decks":[
+"ch18-ord"
+],
+"answer":"Prothrombinase forms → Prothrombin becomes thrombin → Fibrinogen becomes fibrin → Fibrin mesh traps cells"
+},
+"ch18-ord-2":{
+"decks":[
+"ch18-ord"
+],
+"answer":"Hemopoietic stem cell in red marrow → Reticulocyte enters the blood → Mature erythrocyte circulates about 120 days → Spleen and liver break it down → Heme becomes bilirubin"
+},
+"ch18-ord-3":{
+"decks":[
+"ch18-ord"
+],
+"answer":"Plasma → Buffy coat → Red blood cells"
 },
 "ch18-rbc-0":{
 "decks":[
@@ -5007,6 +6279,66 @@
 ],
 "answer":"Left ventricle"
 },
+"ch19-app-0":{
+"decks":[
+"ch19-app"
+],
+"answer":"Training raised their stroke volume, so fewer beats move the same blood"
+},
+"ch19-app-1":{
+"decks":[
+"ch19-app"
+],
+"answer":"4.8 L/min"
+},
+"ch19-app-2":{
+"decks":[
+"ch19-app"
+],
+"answer":"Frank-Starling mechanism"
+},
+"ch19-app-3":{
+"decks":[
+"ch19-app"
+],
+"answer":"Defibrillator (AED)"
+},
+"ch19-app-4":{
+"decks":[
+"ch19-app"
+],
+"answer":"It pumps against higher pressure out to the whole body"
+},
+"ch19-app-5":{
+"decks":[
+"ch19-app"
+],
+"answer":"Conduction between the atria and ventricles (heart block)"
+},
+"ch19-app-6":{
+"decks":[
+"ch19-app"
+],
+"answer":"A faulty valve causing turbulent flow (murmur)"
+},
+"ch19-app-7":{
+"decks":[
+"ch19-app"
+],
+"answer":"Coronary arteries"
+},
+"ch19-app-8":{
+"decks":[
+"ch19-app"
+],
+"answer":"Afterload"
+},
+"ch19-app-9":{
+"decks":[
+"ch19-app"
+],
+"answer":"The left ventricle pumps out much less than normal each beat"
+},
 "ch19-cond-0":{
 "decks":[
 "ch19-cond"
@@ -5163,6 +6495,36 @@
 ],
 "answer":"Dub"
 },
+"ch19-ord-0":{
+"decks":[
+"ch19-ord"
+],
+"answer":"SA node → AV node → AV bundle → Bundle branches → Purkinje fibers"
+},
+"ch19-ord-1":{
+"decks":[
+"ch19-ord"
+],
+"answer":"Venae cavae → Right atrium → Tricuspid valve → Right ventricle → Pulmonary valve → Pulmonary trunk"
+},
+"ch19-ord-2":{
+"decks":[
+"ch19-ord"
+],
+"answer":"Pulmonary veins → Left atrium → Mitral valve → Left ventricle → Aortic valve → Aorta"
+},
+"ch19-ord-3":{
+"decks":[
+"ch19-ord"
+],
+"answer":"P wave → QRS complex → T wave"
+},
+"ch19-ord-4":{
+"decks":[
+"ch19-ord"
+],
+"answer":"Isovolumic contraction → Ventricular ejection → Isovolumic relaxation → Ventricular filling"
+},
 "ch19-phys-0":{
 "decks":[
 "ch19-phys"
@@ -5204,6 +6566,12 @@
 "ch19-phys"
 ],
 "answer":"Congestive heart failure"
+},
+"ch19-phys-15":{
+"decks":[
+"ch19-phys"
+],
+"answer":"Athlete's heart"
 },
 "ch19-phys-2":{
 "decks":[
@@ -5252,6 +6620,78 @@
 "ch19-phys"
 ],
 "answer":"Positive inotropic factor"
+},
+"ch2-app-0":{
+"decks":[
+"ch2-app"
+],
+"answer":"Radioactive isotope"
+},
+"ch2-app-1":{
+"decks":[
+"ch2-app"
+],
+"answer":"Up: blood becomes more basic"
+},
+"ch2-app-10":{
+"decks":[
+"ch2-app"
+],
+"answer":"It absorbs a lot of heat before its temperature rises"
+},
+"ch2-app-11":{
+"decks":[
+"ch2-app"
+],
+"answer":"Cholesterol"
+},
+"ch2-app-2":{
+"decks":[
+"ch2-app"
+],
+"answer":"Denaturation"
+},
+"ch2-app-3":{
+"decks":[
+"ch2-app"
+],
+"answer":"Hydrolysis"
+},
+"ch2-app-4":{
+"decks":[
+"ch2-app"
+],
+"answer":"Prostaglandins"
+},
+"ch2-app-5":{
+"decks":[
+"ch2-app"
+],
+"answer":"Electrolytes"
+},
+"ch2-app-6":{
+"decks":[
+"ch2-app"
+],
+"answer":"Buffers"
+},
+"ch2-app-7":{
+"decks":[
+"ch2-app"
+],
+"answer":"Liver and skeletal muscle"
+},
+"ch2-app-8":{
+"decks":[
+"ch2-app"
+],
+"answer":"ATP"
+},
+"ch2-app-9":{
+"decks":[
+"ch2-app"
+],
+"answer":"Triglycerides"
 },
 "ch2-atom-0":{
 "decks":[
@@ -5505,6 +6945,36 @@
 ],
 "answer":"Acid"
 },
+"ch2-ord-0":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Amino acids → Peptide bonds form → Polypeptide chain → Folded protein"
+},
+"ch2-ord-1":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Monosaccharide → Disaccharide → Polysaccharide"
+},
+"ch2-ord-2":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Nucleus (protons and neutrons) → Inner electron shell → Valence shell"
+},
+"ch2-ord-3":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Stomach acid (about pH 2) → Pure water (pH 7) → Blood (about pH 7.4) → Bleach (about pH 13)"
+},
+"ch2-ord-4":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Proton → Atom → Molecule → Macromolecule"
+},
 "ch2-org-0":{
 "decks":[
 "ch2-org"
@@ -5606,6 +7076,30 @@
 "ch2-org"
 ],
 "answer":"ATP"
+},
+"ch2-org-24":{
+"decks":[
+"ch2-org"
+],
+"answer":"Fatty acid"
+},
+"ch2-org-25":{
+"decks":[
+"ch2-org"
+],
+"answer":"Glycerol"
+},
+"ch2-org-26":{
+"decks":[
+"ch2-org"
+],
+"answer":"Cofactor"
+},
+"ch2-org-27":{
+"decks":[
+"ch2-org"
+],
+"answer":"Nucleic acid"
 },
 "ch2-org-3":{
 "decks":[
@@ -5720,6 +7214,66 @@
 "ch2-rxn"
 ],
 "answer":"Activation energy"
+},
+"ch20-app-0":{
+"decks":[
+"ch20-app"
+],
+"answer":"Vasodilate"
+},
+"ch20-app-1":{
+"decks":[
+"ch20-app"
+],
+"answer":"Blood pools in the legs; walking restarts the skeletal muscle pump"
+},
+"ch20-app-2":{
+"decks":[
+"ch20-app"
+],
+"answer":"Radial artery at the wrist"
+},
+"ch20-app-3":{
+"decks":[
+"ch20-app"
+],
+"answer":"45 mmHg"
+},
+"ch20-app-4":{
+"decks":[
+"ch20-app"
+],
+"answer":"Median cubital vein"
+},
+"ch20-app-5":{
+"decks":[
+"ch20-app"
+],
+"answer":"Low colloid osmotic pressure lets fluid stay in tissues"
+},
+"ch20-app-6":{
+"decks":[
+"ch20-app"
+],
+"answer":"Hypovolemic shock"
+},
+"ch20-app-7":{
+"decks":[
+"ch20-app"
+],
+"answer":"Angiotensin II"
+},
+"ch20-app-8":{
+"decks":[
+"ch20-app"
+],
+"answer":"Great saphenous vein"
+},
+"ch20-app-9":{
+"decks":[
+"ch20-app"
+],
+"answer":"Internal carotid artery"
 },
 "ch20-art-0":{
 "decks":[
@@ -5948,6 +7502,42 @@
 "ch20-flow"
 ],
 "answer":"Vasoconstriction"
+},
+"ch20-ord-0":{
+"decks":[
+"ch20-ord"
+],
+"answer":"Artery → Arteriole → Capillary → Venule → Vein"
+},
+"ch20-ord-1":{
+"decks":[
+"ch20-ord"
+],
+"answer":"Tunica intima → Tunica media → Tunica externa"
+},
+"ch20-ord-2":{
+"decks":[
+"ch20-ord"
+],
+"answer":"Aortic arch → Subclavian artery → Axillary artery → Brachial artery → Radial artery"
+},
+"ch20-ord-3":{
+"decks":[
+"ch20-ord"
+],
+"answer":"Abdominal aorta → Common iliac artery → Femoral artery → Popliteal artery → Dorsalis pedis artery"
+},
+"ch20-ord-4":{
+"decks":[
+"ch20-ord"
+],
+"answer":"Blood pressure drops → Kidneys release renin → Angiotensin II forms → Aldosterone is released → Blood pressure rises"
+},
+"ch20-ord-5":{
+"decks":[
+"ch20-ord"
+],
+"answer":"Intestinal capillaries → Hepatic portal vein → Liver → Hepatic veins → Inferior vena cava"
 },
 "ch20-reg-0":{
 "decks":[
@@ -6375,6 +7965,60 @@
 ],
 "answer":"IgA"
 },
+"ch21-app-0":{
+"decks":[
+"ch21-app"
+],
+"answer":"Spleen"
+},
+"ch21-app-1":{
+"decks":[
+"ch21-app"
+],
+"answer":"The spleen is enlarged and could rupture"
+},
+"ch21-app-2":{
+"decks":[
+"ch21-app"
+],
+"answer":"A lymph node filtering the infection"
+},
+"ch21-app-3":{
+"decks":[
+"ch21-app"
+],
+"answer":"Anaphylaxis; give epinephrine"
+},
+"ch21-app-4":{
+"decks":[
+"ch21-app"
+],
+"answer":"Natural passive immunity"
+},
+"ch21-app-5":{
+"decks":[
+"ch21-app"
+],
+"answer":"To trigger a faster, stronger secondary response and more memory cells"
+},
+"ch21-app-6":{
+"decks":[
+"ch21-app"
+],
+"answer":"Helper T cells"
+},
+"ch21-app-7":{
+"decks":[
+"ch21-app"
+],
+"answer":"A new, recent infection"
+},
+"ch21-app-8":{
+"decks":[
+"ch21-app"
+],
+"answer":"More infections"
+},
 "ch21-dis-0":{
 "decks":[
 "ch21-dis"
@@ -6416,6 +8060,12 @@
 "ch21-dis"
 ],
 "answer":"Graft-versus-host disease"
+},
+"ch21-dis-15":{
+"decks":[
+"ch21-dis"
+],
+"answer":"Cell-mediated immunity"
 },
 "ch21-dis-2":{
 "decks":[
@@ -6668,6 +8318,30 @@
 "ch21-lym"
 ],
 "answer":"Spleen"
+},
+"ch21-ord-0":{
+"decks":[
+"ch21-ord"
+],
+"answer":"Tissue fluid → Lymphatic capillary → Lymph vessel → Lymph node → Thoracic duct → Left subclavian vein"
+},
+"ch21-ord-1":{
+"decks":[
+"ch21-ord"
+],
+"answer":"Dendritic cell presents antigen → Helper T cell is activated → Matching B cell is selected and copied → Plasma cells release antibodies → Memory cells remain"
+},
+"ch21-ord-2":{
+"decks":[
+"ch21-ord"
+],
+"answer":"Chemotaxis toward the germ → Germ attaches to the phagocyte → Germ is engulfed → Germ is digested → Debris is released"
+},
+"ch21-ord-3":{
+"decks":[
+"ch21-ord"
+],
+"answer":"First exposure: B cells make IgE → IgE coats mast cells → Second exposure: allergen binds IgE → Mast cells release histamine → Allergy symptoms"
 },
 "ch21-tc-0":{
 "decks":[
@@ -6927,6 +8601,60 @@
 ],
 "answer":"Epiglottis"
 },
+"ch22-app-0":{
+"decks":[
+"ch22-app"
+],
+"answer":"Rising carbon dioxide"
+},
+"ch22-app-1":{
+"decks":[
+"ch22-app"
+],
+"answer":"It shifts hemoglobin to release oxygen more easily (Bohr effect)"
+},
+"ch22-app-2":{
+"decks":[
+"ch22-app"
+],
+"answer":"Less of each breath is wasted in dead space"
+},
+"ch22-app-3":{
+"decks":[
+"ch22-app"
+],
+"answer":"Exercise-induced bronchoconstriction"
+},
+"ch22-app-4":{
+"decks":[
+"ch22-app"
+],
+"answer":"Hyperventilation lowered blood CO2"
+},
+"ch22-app-5":{
+"decks":[
+"ch22-app"
+],
+"answer":"Surfactant"
+},
+"ch22-app-6":{
+"decks":[
+"ch22-app"
+],
+"answer":"Emphysema"
+},
+"ch22-app-7":{
+"decks":[
+"ch22-app"
+],
+"answer":"Right main bronchus"
+},
+"ch22-app-8":{
+"decks":[
+"ch22-app"
+],
+"answer":"Vital capacity"
+},
 "ch22-gas-0":{
 "decks":[
 "ch22-gas"
@@ -7125,6 +8853,36 @@
 ],
 "answer":"Compliance"
 },
+"ch22-ord-0":{
+"decks":[
+"ch22-ord"
+],
+"answer":"Nasal cavity → Pharynx → Larynx → Trachea → Bronchus → Bronchiole → Alveolus"
+},
+"ch22-ord-1":{
+"decks":[
+"ch22-ord"
+],
+"answer":"Diaphragm contracts → Chest volume increases → Alveolar pressure drops below atmospheric → Air flows in → Diaphragm relaxes and air flows out"
+},
+"ch22-ord-2":{
+"decks":[
+"ch22-ord"
+],
+"answer":"Alveolus → Respiratory membrane → Binds hemoglobin in a red cell → Carried in systemic arteries → Released in tissue capillaries → Enters the muscle cell"
+},
+"ch22-ord-3":{
+"decks":[
+"ch22-ord"
+],
+"answer":"Nasopharynx → Oropharynx → Laryngopharynx"
+},
+"ch22-ord-4":{
+"decks":[
+"ch22-ord"
+],
+"answer":"Leaves the muscle cell → Enters a red cell → Becomes bicarbonate (carbonic anhydrase) → Turns back into CO2 in the lungs → Diffuses into the alveolus → Exhaled"
+},
 "ch22-reg-0":{
 "decks":[
 "ch22-reg"
@@ -7166,6 +8924,12 @@
 "ch22-reg"
 ],
 "answer":"Emphysema"
+},
+"ch22-reg-15":{
+"decks":[
+"ch22-reg"
+],
+"answer":"Exercise-induced bronchoconstriction"
 },
 "ch22-reg-2":{
 "decks":[
@@ -7316,6 +9080,60 @@
 "ch23-acc"
 ],
 "answer":"Hepatopancreatic ampulla"
+},
+"ch23-app-0":{
+"decks":[
+"ch23-app"
+],
+"answer":"Fat slows stomach emptying (CCK), so it sits heavy during exercise"
+},
+"ch23-app-1":{
+"decks":[
+"ch23-app"
+],
+"answer":"Sympathetic activity sends blood away from the gut to muscles"
+},
+"ch23-app-2":{
+"decks":[
+"ch23-app"
+],
+"answer":"Peptic ulcer from NSAIDs"
+},
+"ch23-app-3":{
+"decks":[
+"ch23-app"
+],
+"answer":"Appendix"
+},
+"ch23-app-4":{
+"decks":[
+"ch23-app"
+],
+"answer":"Lactase"
+},
+"ch23-app-5":{
+"decks":[
+"ch23-app"
+],
+"answer":"Gallbladder"
+},
+"ch23-app-6":{
+"decks":[
+"ch23-app"
+],
+"answer":"Fewer parietal cells means less intrinsic factor"
+},
+"ch23-app-7":{
+"decks":[
+"ch23-app"
+],
+"answer":"Lower esophageal sphincter"
+},
+"ch23-app-8":{
+"decks":[
+"ch23-app"
+],
+"answer":"Poor nutrient absorption from less surface area"
 },
 "ch23-chem-0":{
 "decks":[
@@ -7671,6 +9489,42 @@
 ],
 "answer":"Salivary amylase"
 },
+"ch23-ord-0":{
+"decks":[
+"ch23-ord"
+],
+"answer":"Mouth → Pharynx → Esophagus → Stomach → Small intestine → Large intestine → Anus"
+},
+"ch23-ord-1":{
+"decks":[
+"ch23-ord"
+],
+"answer":"Duodenum → Jejunum → Ileum"
+},
+"ch23-ord-2":{
+"decks":[
+"ch23-ord"
+],
+"answer":"Cecum → Ascending colon → Transverse colon → Descending colon → Sigmoid colon → Rectum"
+},
+"ch23-ord-3":{
+"decks":[
+"ch23-ord"
+],
+"answer":"Mucosa → Submucosa → Muscularis → Serosa"
+},
+"ch23-ord-4":{
+"decks":[
+"ch23-ord"
+],
+"answer":"Liver → Hepatic ducts → Gallbladder (stored) → Common bile duct → Duodenum"
+},
+"ch23-ord-5":{
+"decks":[
+"ch23-ord"
+],
+"answer":"Cephalic phase → Gastric phase → Intestinal phase"
+},
 "ch23-ovr-0":{
 "decks":[
 "ch23-ovr"
@@ -7904,6 +9758,66 @@
 "ch23-stom"
 ],
 "answer":"Mucous neck cells"
+},
+"ch24-app-0":{
+"decks":[
+"ch24-app"
+],
+"answer":"Muscle and liver glycogen"
+},
+"ch24-app-1":{
+"decks":[
+"ch24-app"
+],
+"answer":"Fermentation (anaerobic glycolysis) making lactate"
+},
+"ch24-app-2":{
+"decks":[
+"ch24-app"
+],
+"answer":"Sweat can't evaporate well into wet air"
+},
+"ch24-app-3":{
+"decks":[
+"ch24-app"
+],
+"answer":"Electron transport chain (oxidative phosphorylation)"
+},
+"ch24-app-4":{
+"decks":[
+"ch24-app"
+],
+"answer":"BMI doesn't tell muscle from fat"
+},
+"ch24-app-5":{
+"decks":[
+"ch24-app"
+],
+"answer":"Ketoacidosis"
+},
+"ch24-app-6":{
+"decks":[
+"ch24-app"
+],
+"answer":"Atherosclerosis (plaque in arteries)"
+},
+"ch24-app-7":{
+"decks":[
+"ch24-app"
+],
+"answer":"Vitamin B12"
+},
+"ch24-app-8":{
+"decks":[
+"ch24-app"
+],
+"answer":"Hypothermia"
+},
+"ch24-app-9":{
+"decks":[
+"ch24-app"
+],
+"answer":"Gluconeogenesis"
 },
 "ch24-carb-0":{
 "decks":[
@@ -8169,6 +10083,12 @@
 ],
 "answer":"Fiber"
 },
+"ch24-nut-16":{
+"decks":[
+"ch24-nut"
+],
+"answer":"Calcium"
+},
 "ch24-nut-2":{
 "decks":[
 "ch24-nut"
@@ -8216,6 +10136,30 @@
 "ch24-nut"
 ],
 "answer":"Thiamine"
+},
+"ch24-ord-0":{
+"decks":[
+"ch24-ord"
+],
+"answer":"Glycolysis → Pyruvate becomes acetyl CoA → Krebs cycle → Electron transport chain"
+},
+"ch24-ord-1":{
+"decks":[
+"ch24-ord"
+],
+"answer":"NADH and FADH2 drop off electrons → Electrons pass along the chain → H+ is pumped across the membrane → H+ flows through ATP synthase → Oxygen accepts electrons, making water"
+},
+"ch24-ord-2":{
+"decks":[
+"ch24-ord"
+],
+"answer":"Lipolysis → Fatty acids enter mitochondria → Beta-oxidation → Acetyl CoA enters the Krebs cycle → ATP is made"
+},
+"ch24-ord-3":{
+"decks":[
+"ch24-ord"
+],
+"answer":"Deamination → Ammonia forms → Urea cycle in the liver → Urea in the blood → Kidneys excrete urea"
 },
 "ch24-state-0":{
 "decks":[
@@ -8439,6 +10383,54 @@
 ],
 "answer":"Renal pelvis"
 },
+"ch25-app-0":{
+"decks":[
+"ch25-app"
+],
+"answer":"Antidiuretic hormone"
+},
+"ch25-app-1":{
+"decks":[
+"ch25-app"
+],
+"answer":"Good hydration"
+},
+"ch25-app-2":{
+"decks":[
+"ch25-app"
+],
+"answer":"The nephron tubules"
+},
+"ch25-app-3":{
+"decks":[
+"ch25-app"
+],
+"answer":"Blood glucose exceeds the tubules' transport maximum"
+},
+"ch25-app-4":{
+"decks":[
+"ch25-app"
+],
+"answer":"Kidney stone"
+},
+"ch25-app-5":{
+"decks":[
+"ch25-app"
+],
+"answer":"The kidneys make less erythropoietin"
+},
+"ch25-app-6":{
+"decks":[
+"ch25-app"
+],
+"answer":"A shorter urethra"
+},
+"ch25-app-7":{
+"decks":[
+"ch25-app"
+],
+"answer":"Diuretic"
+},
 "ch25-neph-0":{
 "decks":[
 "ch25-neph"
@@ -8558,6 +10550,36 @@
 "ch25-neph"
 ],
 "answer":"Descending limb"
+},
+"ch25-ord-0":{
+"decks":[
+"ch25-ord"
+],
+"answer":"Glomerular capsule → Proximal convoluted tubule → Descending limb → Ascending limb → Distal convoluted tubule → Collecting duct"
+},
+"ch25-ord-1":{
+"decks":[
+"ch25-ord"
+],
+"answer":"Renal papilla → Minor calyx → Major calyx → Renal pelvis → Ureter → Urinary bladder → Urethra"
+},
+"ch25-ord-2":{
+"decks":[
+"ch25-ord"
+],
+"answer":"Renal artery → Afferent arteriole → Glomerulus → Efferent arteriole → Peritubular capillaries → Renal vein"
+},
+"ch25-ord-3":{
+"decks":[
+"ch25-ord"
+],
+"answer":"Glomerular filtration → Tubular reabsorption → Tubular secretion"
+},
+"ch25-ord-4":{
+"decks":[
+"ch25-ord"
+],
+"answer":"JG cells release renin → Angiotensinogen becomes angiotensin I → ACE makes angiotensin II → Aldosterone is released → Kidneys keep sodium and water"
 },
 "ch25-phys-0":{
 "decks":[
@@ -8817,6 +10839,54 @@
 ],
 "answer":"Acidosis"
 },
+"ch26-app-0":{
+"decks":[
+"ch26-app"
+],
+"answer":"Hyponatremia"
+},
+"ch26-app-1":{
+"decks":[
+"ch26-app"
+],
+"answer":"Bicarbonate buffer system"
+},
+"ch26-app-2":{
+"decks":[
+"ch26-app"
+],
+"answer":"Blowing off CO2 to raise blood pH (respiratory compensation)"
+},
+"ch26-app-3":{
+"decks":[
+"ch26-app"
+],
+"answer":"Faster breathing blows off CO2 (respiratory alkalosis)"
+},
+"ch26-app-4":{
+"decks":[
+"ch26-app"
+],
+"answer":"Metabolic alkalosis"
+},
+"ch26-app-5":{
+"decks":[
+"ch26-app"
+],
+"answer":"Respiratory acidosis"
+},
+"ch26-app-6":{
+"decks":[
+"ch26-app"
+],
+"answer":"Diabetes insipidus (too little ADH)"
+},
+"ch26-app-7":{
+"decks":[
+"ch26-app"
+],
+"answer":"Heart"
+},
 "ch26-elec-0":{
 "decks":[
 "ch26-elec"
@@ -8991,6 +11061,24 @@
 ],
 "answer":"Nonelectrolyte"
 },
+"ch26-ord-0":{
+"decks":[
+"ch26-ord"
+],
+"answer":"Chemical buffers → Respiratory compensation → Renal compensation"
+},
+"ch26-ord-1":{
+"decks":[
+"ch26-ord"
+],
+"answer":"Carbon dioxide → Joins water → Carbonic acid → Hydrogen ion plus bicarbonate"
+},
+"ch26-ord-2":{
+"decks":[
+"ch26-ord"
+],
+"answer":"Blood becomes more concentrated → Osmoreceptors detect it → Thirst and ADH release → Kidneys keep water and you drink → Blood concentration returns to normal"
+},
 "ch26-water-0":{
 "decks":[
 "ch26-water"
@@ -9045,6 +11133,54 @@
 ],
 "answer":"Obligatory water loss"
 },
+"ch27-app-0":{
+"decks":[
+"ch27-app"
+],
+"answer":"Female athlete triad (RED-S)"
+},
+"ch27-app-1":{
+"decks":[
+"ch27-app"
+],
+"answer":"Extra testosterone shuts down LH and FSH by negative feedback"
+},
+"ch27-app-2":{
+"decks":[
+"ch27-app"
+],
+"answer":"Estrogen protects bone, so bone loss speeds up"
+},
+"ch27-app-3":{
+"decks":[
+"ch27-app"
+],
+"answer":"Ectopic pregnancy"
+},
+"ch27-app-4":{
+"decks":[
+"ch27-app"
+],
+"answer":"Prostate gland"
+},
+"ch27-app-5":{
+"decks":[
+"ch27-app"
+],
+"answer":"Luteinizing hormone"
+},
+"ch27-app-6":{
+"decks":[
+"ch27-app"
+],
+"answer":"Ampulla of the uterine tube"
+},
+"ch27-app-7":{
+"decks":[
+"ch27-app"
+],
+"answer":"Ductus deferens"
+},
 "ch27-cyc-0":{
 "decks":[
 "ch27-cyc"
@@ -9098,6 +11234,12 @@
 "ch27-cyc"
 ],
 "answer":"Menopause"
+},
+"ch27-cyc-17":{
+"decks":[
+"ch27-cyc"
+],
+"answer":"Female athlete triad"
 },
 "ch27-cyc-2":{
 "decks":[
@@ -9327,6 +11469,12 @@
 ],
 "answer":"Ovum"
 },
+"ch27-gam-19":{
+"decks":[
+"ch27-gam"
+],
+"answer":"Mitosis"
+},
 "ch27-gam-2":{
 "decks":[
 "ch27-gam"
@@ -9482,6 +11630,96 @@
 "ch27-male"
 ],
 "answer":"Seminal vesicles"
+},
+"ch27-ord-0":{
+"decks":[
+"ch27-ord"
+],
+"answer":"Seminiferous tubules → Epididymis → Ductus deferens → Ejaculatory duct → Urethra"
+},
+"ch27-ord-1":{
+"decks":[
+"ch27-ord"
+],
+"answer":"Spermatogonium → Primary spermatocyte → Secondary spermatocyte → Spermatid → Sperm"
+},
+"ch27-ord-2":{
+"decks":[
+"ch27-ord"
+],
+"answer":"Ovarian follicle → Ovulation → Fimbriae → Ampulla → Uterus"
+},
+"ch27-ord-3":{
+"decks":[
+"ch27-ord"
+],
+"answer":"Follicular phase → LH surge → Ovulation → Luteal phase (corpus luteum) → Corpus albicans"
+},
+"ch27-ord-4":{
+"decks":[
+"ch27-ord"
+],
+"answer":"Menses → Proliferative phase → Secretory phase"
+},
+"ch27-ord-5":{
+"decks":[
+"ch27-ord"
+],
+"answer":"Endometrium → Myometrium → Perimetrium"
+},
+"ch28-app-0":{
+"decks":[
+"ch28-app"
+],
+"answer":"Relaxin"
+},
+"ch28-app-1":{
+"decks":[
+"ch28-app"
+],
+"answer":"Human chorionic gonadotropin"
+},
+"ch28-app-2":{
+"decks":[
+"ch28-app"
+],
+"answer":"Neural tube closure (neurulation)"
+},
+"ch28-app-3":{
+"decks":[
+"ch28-app"
+],
+"answer":"Positive feedback"
+},
+"ch28-app-4":{
+"decks":[
+"ch28-app"
+],
+"answer":"25%"
+},
+"ch28-app-5":{
+"decks":[
+"ch28-app"
+],
+"answer":"It's X-linked and males have only one X"
+},
+"ch28-app-6":{
+"decks":[
+"ch28-app"
+],
+"answer":"Nondisjunction during meiosis"
+},
+"ch28-app-7":{
+"decks":[
+"ch28-app"
+],
+"answer":"That's when organs form (organogenesis)"
+},
+"ch28-app-8":{
+"decks":[
+"ch28-app"
+],
+"answer":"Colostrum; it's rich in antibodies"
 },
 "ch28-birth-0":{
 "decks":[
@@ -9807,6 +12045,36 @@
 ],
 "answer":"Recessive"
 },
+"ch28-ord-0":{
+"decks":[
+"ch28-ord"
+],
+"answer":"Fertilization → Zygote → Cleavage → Morula → Blastocyst → Implantation"
+},
+"ch28-ord-1":{
+"decks":[
+"ch28-ord"
+],
+"answer":"Dilation stage → Expulsion stage → Afterbirth (placental stage)"
+},
+"ch28-ord-2":{
+"decks":[
+"ch28-ord"
+],
+"answer":"Zygote → Embryo (weeks 3-8) → Fetus (week 9 to birth) → Neonate"
+},
+"ch28-ord-3":{
+"decks":[
+"ch28-ord"
+],
+"answer":"Capacitation → Acrosomal reaction → Sperm reaches the egg membrane → Cortical reaction blocks other sperm → Zygote forms"
+},
+"ch28-ord-4":{
+"decks":[
+"ch28-ord"
+],
+"answer":"Ectoderm → Mesoderm → Endoderm"
+},
 "ch28-preg-0":{
 "decks":[
 "ch28-preg"
@@ -9890,6 +12158,78 @@
 "ch28-preg"
 ],
 "answer":"Teratogen"
+},
+"ch3-app-0":{
+"decks":[
+"ch3-app"
+],
+"answer":"Nothing: no net water movement"
+},
+"ch3-app-1":{
+"decks":[
+"ch3-app"
+],
+"answer":"Water rushes in and they can burst"
+},
+"ch3-app-10":{
+"decks":[
+"ch3-app"
+],
+"answer":"Simple diffusion"
+},
+"ch3-app-11":{
+"decks":[
+"ch3-app"
+],
+"answer":"Exocytosis"
+},
+"ch3-app-2":{
+"decks":[
+"ch3-app"
+],
+"answer":"Channel protein"
+},
+"ch3-app-3":{
+"decks":[
+"ch3-app"
+],
+"answer":"Sodium-potassium pump"
+},
+"ch3-app-4":{
+"decks":[
+"ch3-app"
+],
+"answer":"Phagocytosis"
+},
+"ch3-app-5":{
+"decks":[
+"ch3-app"
+],
+"answer":"Receptor-mediated endocytosis"
+},
+"ch3-app-6":{
+"decks":[
+"ch3-app"
+],
+"answer":"Hematopoietic stem cells"
+},
+"ch3-app-7":{
+"decks":[
+"ch3-app"
+],
+"answer":"Mutation"
+},
+"ch3-app-8":{
+"decks":[
+"ch3-app"
+],
+"answer":"Translation"
+},
+"ch3-app-9":{
+"decks":[
+"ch3-app"
+],
+"answer":"Water leaves and they shrink"
 },
 "ch3-diff-0":{
 "decks":[
@@ -10028,6 +12368,12 @@
 "ch3-mem"
 ],
 "answer":"Cholesterol"
+},
+"ch3-mem-17":{
+"decks":[
+"ch3-mem"
+],
+"answer":"Carrier protein"
 },
 "ch3-mem-2":{
 "decks":[
@@ -10190,6 +12536,42 @@
 "ch3-nuc"
 ],
 "answer":"Semiconservative replication"
+},
+"ch3-ord-0":{
+"decks":[
+"ch3-ord"
+],
+"answer":"RNA polymerase copies the gene → Introns are spliced out → mRNA exits a nuclear pore → A ribosome translates the mRNA → The polypeptide folds into a protein"
+},
+"ch3-ord-1":{
+"decks":[
+"ch3-ord"
+],
+"answer":"Ribosome finds the start codon (AUG) → tRNAs bring matching amino acids → Peptide bonds link the chain → A stop codon releases the chain"
+},
+"ch3-ord-2":{
+"decks":[
+"ch3-ord"
+],
+"answer":"DNA double helix → Nucleosome → Chromatin → Chromosome"
+},
+"ch3-ord-3":{
+"decks":[
+"ch3-ord"
+],
+"answer":"Totipotent → Pluripotent → Multipotent → Oligopotent → Unipotent"
+},
+"ch3-ord-4":{
+"decks":[
+"ch3-ord"
+],
+"answer":"Extracellular fluid → Outer hydrophilic heads → Hydrophobic tails → Inner hydrophilic heads → Intracellular fluid"
+},
+"ch3-ord-5":{
+"decks":[
+"ch3-ord"
+],
+"answer":"Helicase unwinds the helix → DNA polymerase builds new strands → Ligase seals the Okazaki fragments → Two identical DNA molecules"
 },
 "ch3-ps-0":{
 "decks":[
@@ -10395,6 +12777,18 @@
 ],
 "answer":"Exocytosis"
 },
+"ch3-tr-18":{
+"decks":[
+"ch3-tr"
+],
+"answer":"Vesicle"
+},
+"ch3-tr-19":{
+"decks":[
+"ch3-tr"
+],
+"answer":"Secondary active transport"
+},
 "ch3-tr-2":{
 "decks":[
 "ch3-tr"
@@ -10442,6 +12836,72 @@
 "ch3-tr"
 ],
 "answer":"Hypertonic"
+},
+"ch4-app-0":{
+"decks":[
+"ch4-app"
+],
+"answer":"Ligaments are dense connective tissue with a poor blood supply"
+},
+"ch4-app-1":{
+"decks":[
+"ch4-app"
+],
+"answer":"Fibrocartilage"
+},
+"ch4-app-10":{
+"decks":[
+"ch4-app"
+],
+"answer":"Oligodendrocytes"
+},
+"ch4-app-2":{
+"decks":[
+"ch4-app"
+],
+"answer":"Dense regular connective tissue"
+},
+"ch4-app-3":{
+"decks":[
+"ch4-app"
+],
+"answer":"More blood flowing into the area"
+},
+"ch4-app-4":{
+"decks":[
+"ch4-app"
+],
+"answer":"They're made of simple squamous epithelium"
+},
+"ch4-app-5":{
+"decks":[
+"ch4-app"
+],
+"answer":"Pseudostratified columnar epithelium"
+},
+"ch4-app-6":{
+"decks":[
+"ch4-app"
+],
+"answer":"Mast cell"
+},
+"ch4-app-7":{
+"decks":[
+"ch4-app"
+],
+"answer":"Scar tissue (fibrosis)"
+},
+"ch4-app-8":{
+"decks":[
+"ch4-app"
+],
+"answer":"Metastasis"
+},
+"ch4-app-9":{
+"decks":[
+"ch4-app"
+],
+"answer":"Hyaline cartilage"
 },
 "ch4-ct-0":{
 "decks":[
@@ -10544,6 +13004,24 @@
 "ch4-ct"
 ],
 "answer":"Mesenchyme"
+},
+"ch4-ct-24":{
+"decks":[
+"ch4-ct"
+],
+"answer":"Tendon"
+},
+"ch4-ct-25":{
+"decks":[
+"ch4-ct"
+],
+"answer":"Ligament"
+},
+"ch4-ct-26":{
+"decks":[
+"ch4-ct"
+],
+"answer":"Plasma"
 },
 "ch4-ct-3":{
 "decks":[
@@ -10700,6 +13178,18 @@
 "ch4-epi"
 ],
 "answer":"Holocrine secretion"
+},
+"ch4-epi-26":{
+"decks":[
+"ch4-epi"
+],
+"answer":"Endothelium"
+},
+"ch4-epi-27":{
+"decks":[
+"ch4-epi"
+],
+"answer":"Mesothelium"
 },
 "ch4-epi-3":{
 "decks":[
@@ -10965,6 +13455,36 @@
 ],
 "answer":"Schwann cell"
 },
+"ch4-ord-0":{
+"decks":[
+"ch4-ord"
+],
+"answer":"Ectoderm → Mesoderm → Endoderm"
+},
+"ch4-ord-1":{
+"decks":[
+"ch4-ord"
+],
+"answer":"Apical surface → Basal surface → Basement membrane → Connective tissue"
+},
+"ch4-ord-2":{
+"decks":[
+"ch4-ord"
+],
+"answer":"Dendrite → Cell body → Axon → Synapse"
+},
+"ch4-ord-3":{
+"decks":[
+"ch4-ord"
+],
+"answer":"Bleeding and clotting → Inflammation → Regeneration or scar formation → Remodeling"
+},
+"ch4-ord-4":{
+"decks":[
+"ch4-ord"
+],
+"answer":"A mutated cell divides out of control → A tumor forms → It invades nearby tissue → It metastasizes to distant organs"
+},
 "ch4-typ-0":{
 "decks":[
 "ch4-typ"
@@ -11103,6 +13623,12 @@
 ],
 "answer":"Sebum"
 },
+"ch5-acc-18":{
+"decks":[
+"ch5-acc"
+],
+"answer":"Ceruminous gland"
+},
 "ch5-acc-2":{
 "decks":[
 "ch5-acc"
@@ -11150,6 +13676,72 @@
 "ch5-acc"
 ],
 "answer":"Nail body"
+},
+"ch5-app-0":{
+"decks":[
+"ch5-app"
+],
+"answer":"Melanoma"
+},
+"ch5-app-1":{
+"decks":[
+"ch5-app"
+],
+"answer":"Second-degree"
+},
+"ch5-app-10":{
+"decks":[
+"ch5-app"
+],
+"answer":"Vitamin D"
+},
+"ch5-app-2":{
+"decks":[
+"ch5-app"
+],
+"answer":"It's third-degree and the nerve endings are destroyed"
+},
+"ch5-app-3":{
+"decks":[
+"ch5-app"
+],
+"answer":"9%"
+},
+"ch5-app-4":{
+"decks":[
+"ch5-app"
+],
+"answer":"Cyanosis"
+},
+"ch5-app-5":{
+"decks":[
+"ch5-app"
+],
+"answer":"Constant pressure cutting off blood flow"
+},
+"ch5-app-6":{
+"decks":[
+"ch5-app"
+],
+"answer":"Eccrine sweat glands"
+},
+"ch5-app-7":{
+"decks":[
+"ch5-app"
+],
+"answer":"Vasodilation of dermal vessels to release heat"
+},
+"ch5-app-8":{
+"decks":[
+"ch5-app"
+],
+"answer":"Stratum corneum"
+},
+"ch5-app-9":{
+"decks":[
+"ch5-app"
+],
+"answer":"Tears in the dermis (striae)"
 },
 "ch5-der-0":{
 "decks":[
@@ -11427,6 +14019,36 @@
 ],
 "answer":"Keratin"
 },
+"ch5-ord-0":{
+"decks":[
+"ch5-ord"
+],
+"answer":"Stratum basale → Stratum spinosum → Stratum granulosum → Stratum lucidum → Stratum corneum"
+},
+"ch5-ord-1":{
+"decks":[
+"ch5-ord"
+],
+"answer":"Epidermis → Papillary layer → Reticular layer → Hypodermis"
+},
+"ch5-ord-2":{
+"decks":[
+"ch5-ord"
+],
+"answer":"First-degree → Second-degree → Third-degree → Fourth-degree"
+},
+"ch5-ord-3":{
+"decks":[
+"ch5-ord"
+],
+"answer":"Medulla → Cortex → Cuticle"
+},
+"ch5-ord-4":{
+"decks":[
+"ch5-ord"
+],
+"answer":"Born in the stratum basale → Pushed up and fills with keratin → Dies and flattens → Flakes off the stratum corneum"
+},
 "ch5-str-0":{
 "decks":[
 "ch5-str"
@@ -11486,6 +14108,72 @@
 "ch5-str"
 ],
 "answer":"Keratohyalin"
+},
+"ch6-app-0":{
+"decks":[
+"ch6-app"
+],
+"answer":"Osteoporosis"
+},
+"ch6-app-1":{
+"decks":[
+"ch6-app"
+],
+"answer":"Greenstick fracture"
+},
+"ch6-app-10":{
+"decks":[
+"ch6-app"
+],
+"answer":"His growth plates have already closed"
+},
+"ch6-app-2":{
+"decks":[
+"ch6-app"
+],
+"answer":"Fracture hematoma"
+},
+"ch6-app-3":{
+"decks":[
+"ch6-app"
+],
+"answer":"Acromegaly"
+},
+"ch6-app-4":{
+"decks":[
+"ch6-app"
+],
+"answer":"Parathyroid hormone"
+},
+"ch6-app-5":{
+"decks":[
+"ch6-app"
+],
+"answer":"Calcitriol"
+},
+"ch6-app-6":{
+"decks":[
+"ch6-app"
+],
+"answer":"Red bone marrow"
+},
+"ch6-app-7":{
+"decks":[
+"ch6-app"
+],
+"answer":"Spiral fracture"
+},
+"ch6-app-8":{
+"decks":[
+"ch6-app"
+],
+"answer":"Stress fracture"
+},
+"ch6-app-9":{
+"decks":[
+"ch6-app"
+],
+"answer":"Bone remodels to get stronger where it's loaded (Wolff's law)"
 },
 "ch6-ca-0":{
 "decks":[
@@ -11769,6 +14457,12 @@
 ],
 "answer":"Dwarfism"
 },
+"ch6-ex-15":{
+"decks":[
+"ch6-ex"
+],
+"answer":"Wolff's law"
+},
 "ch6-ex-2":{
 "decks":[
 "ch6-ex"
@@ -12003,6 +14697,12 @@
 ],
 "answer":"Remodeling"
 },
+"ch6-frac-17":{
+"decks":[
+"ch6-frac"
+],
+"answer":"Stress fracture"
+},
 "ch6-frac-2":{
 "decks":[
 "ch6-frac"
@@ -12050,6 +14750,42 @@
 "ch6-frac"
 ],
 "answer":"Reduction"
+},
+"ch6-ord-0":{
+"decks":[
+"ch6-ord"
+],
+"answer":"Fracture hematoma → Fibrocartilage callus → Bony callus → Remodeling"
+},
+"ch6-ord-1":{
+"decks":[
+"ch6-ord"
+],
+"answer":"Zone of reserve cartilage → Zone of proliferation → Zone of maturation and hypertrophy → Zone of calcified matrix"
+},
+"ch6-ord-2":{
+"decks":[
+"ch6-ord"
+],
+"answer":"Osteogenic cell → Osteoblast → Osteocyte"
+},
+"ch6-ord-3":{
+"decks":[
+"ch6-ord"
+],
+"answer":"Periosteum → Compact bone → Endosteum → Medullary cavity"
+},
+"ch6-ord-4":{
+"decks":[
+"ch6-ord"
+],
+"answer":"Blood calcium drops → Parathyroid glands release PTH → Osteoclasts free calcium and kidneys save it → Blood calcium rises back to normal"
+},
+"ch6-ord-5":{
+"decks":[
+"ch6-ord"
+],
+"answer":"Articular cartilage → Epiphysis → Metaphysis → Diaphysis"
 },
 "ch6-str-0":{
 "decks":[
@@ -12927,6 +15663,72 @@
 ],
 "answer":"Body"
 },
+"ch8-app-0":{
+"decks":[
+"ch8-app"
+],
+"answer":"Scaphoid"
+},
+"ch8-app-1":{
+"decks":[
+"ch8-app"
+],
+"answer":"Medial epicondyle"
+},
+"ch8-app-10":{
+"decks":[
+"ch8-app"
+],
+"answer":"The glenoid cavity is shallow"
+},
+"ch8-app-2":{
+"decks":[
+"ch8-app"
+],
+"answer":"Neck of the femur"
+},
+"ch8-app-3":{
+"decks":[
+"ch8-app"
+],
+"answer":"Clavicle"
+},
+"ch8-app-4":{
+"decks":[
+"ch8-app"
+],
+"answer":"Fibula (lateral malleolus)"
+},
+"ch8-app-5":{
+"decks":[
+"ch8-app"
+],
+"answer":"Acromioclavicular joint"
+},
+"ch8-app-6":{
+"decks":[
+"ch8-app"
+],
+"answer":"Ischial tuberosity"
+},
+"ch8-app-7":{
+"decks":[
+"ch8-app"
+],
+"answer":"Tibial tuberosity"
+},
+"ch8-app-8":{
+"decks":[
+"ch8-app"
+],
+"answer":"Radial tuberosity"
+},
+"ch8-app-9":{
+"decks":[
+"ch8-app"
+],
+"answer":"Q-angle"
+},
 "ch8-arm-0":{
 "decks":[
 "ch8-arm"
@@ -13035,11 +15837,65 @@
 ],
 "answer":"Phalanges"
 },
+"ch8-arm-25":{
+"decks":[
+"ch8-arm"
+],
+"answer":"Lunate"
+},
+"ch8-arm-26":{
+"decks":[
+"ch8-arm"
+],
+"answer":"Triquetrum"
+},
+"ch8-arm-27":{
+"decks":[
+"ch8-arm"
+],
+"answer":"Trapezium"
+},
+"ch8-arm-28":{
+"decks":[
+"ch8-arm"
+],
+"answer":"Trapezoid"
+},
+"ch8-arm-29":{
+"decks":[
+"ch8-arm"
+],
+"answer":"Capitate"
+},
 "ch8-arm-3":{
 "decks":[
 "ch8-arm"
 ],
 "answer":"Lesser tubercle"
+},
+"ch8-arm-30":{
+"decks":[
+"ch8-arm"
+],
+"answer":"Surgical neck"
+},
+"ch8-arm-31":{
+"decks":[
+"ch8-arm"
+],
+"answer":"Anatomical neck"
+},
+"ch8-arm-32":{
+"decks":[
+"ch8-arm"
+],
+"answer":"Ulnar styloid process"
+},
+"ch8-arm-33":{
+"decks":[
+"ch8-arm"
+],
+"answer":"Coronoid fossa"
 },
 "ch8-arm-4":{
 "decks":[
@@ -13167,6 +16023,30 @@
 ],
 "answer":"Phalanges"
 },
+"ch8-leg-22":{
+"decks":[
+"ch8-leg"
+],
+"answer":"Head of the fibula"
+},
+"ch8-leg-23":{
+"decks":[
+"ch8-leg"
+],
+"answer":"Tibial condyles"
+},
+"ch8-leg-24":{
+"decks":[
+"ch8-leg"
+],
+"answer":"Medial longitudinal arch"
+},
+"ch8-leg-25":{
+"decks":[
+"ch8-leg"
+],
+"answer":"Transverse arch"
+},
 "ch8-leg-3":{
 "decks":[
 "ch8-leg"
@@ -13208,6 +16088,36 @@
 "ch8-leg"
 ],
 "answer":"Tibia"
+},
+"ch8-ord-0":{
+"decks":[
+"ch8-ord"
+],
+"answer":"Scapula → Humerus → Radius and ulna → Carpals → Metacarpals → Phalanges"
+},
+"ch8-ord-1":{
+"decks":[
+"ch8-ord"
+],
+"answer":"Hip bone → Femur → Tibia and fibula → Tarsals → Metatarsals → Phalanges"
+},
+"ch8-ord-2":{
+"decks":[
+"ch8-ord"
+],
+"answer":"Head of the femur → Neck of the femur → Lesser trochanter → Linea aspera → Femoral condyles"
+},
+"ch8-ord-3":{
+"decks":[
+"ch8-ord"
+],
+"answer":"Iliac crest → Anterior superior iliac spine → Acetabulum → Ischial tuberosity"
+},
+"ch8-ord-4":{
+"decks":[
+"ch8-ord"
+],
+"answer":"Head of the humerus → Surgical neck → Deltoid tuberosity → Trochlea"
 },
 "ch8-pect-0":{
 "decks":[
@@ -13323,6 +16233,24 @@
 ],
 "answer":"Female pelvis"
 },
+"ch8-pelv-15":{
+"decks":[
+"ch8-pelv"
+],
+"answer":"Posterior superior iliac spine"
+},
+"ch8-pelv-16":{
+"decks":[
+"ch8-pelv"
+],
+"answer":"Iliac fossa"
+},
+"ch8-pelv-17":{
+"decks":[
+"ch8-pelv"
+],
+"answer":"Ischial spine"
+},
 "ch8-pelv-2":{
 "decks":[
 "ch8-pelv"
@@ -13370,6 +16298,72 @@
 "ch8-pelv"
 ],
 "answer":"Ischial tuberosity"
+},
+"ch9-app-0":{
+"decks":[
+"ch9-app"
+],
+"answer":"Anterior cruciate ligament"
+},
+"ch9-app-1":{
+"decks":[
+"ch9-app"
+],
+"answer":"Unhappy triad"
+},
+"ch9-app-10":{
+"decks":[
+"ch9-app"
+],
+"answer":"A bursa"
+},
+"ch9-app-2":{
+"decks":[
+"ch9-app"
+],
+"answer":"Inversion"
+},
+"ch9-app-3":{
+"decks":[
+"ch9-app"
+],
+"answer":"Plantar flexion"
+},
+"ch9-app-4":{
+"decks":[
+"ch9-app"
+],
+"answer":"Horizontal adduction"
+},
+"ch9-app-5":{
+"decks":[
+"ch9-app"
+],
+"answer":"Retraction"
+},
+"ch9-app-6":{
+"decks":[
+"ch9-app"
+],
+"answer":"Supination"
+},
+"ch9-app-7":{
+"decks":[
+"ch9-app"
+],
+"answer":"The glenoid cavity is shallow; the acetabulum is deep"
+},
+"ch9-app-8":{
+"decks":[
+"ch9-app"
+],
+"answer":"Osteoarthritis"
+},
+"ch9-app-9":{
+"decks":[
+"ch9-app"
+],
+"answer":"Rheumatoid arthritis"
 },
 "ch9-cls-0":{
 "decks":[
@@ -13569,6 +16563,30 @@
 ],
 "answer":"Opposition"
 },
+"ch9-mov-21":{
+"decks":[
+"ch9-mov"
+],
+"answer":"Horizontal abduction"
+},
+"ch9-mov-22":{
+"decks":[
+"ch9-mov"
+],
+"answer":"Horizontal adduction"
+},
+"ch9-mov-23":{
+"decks":[
+"ch9-mov"
+],
+"answer":"Radial deviation"
+},
+"ch9-mov-24":{
+"decks":[
+"ch9-mov"
+],
+"answer":"Ulnar deviation"
+},
 "ch9-mov-3":{
 "decks":[
 "ch9-mov"
@@ -13611,6 +16629,30 @@
 ],
 "answer":"Lateral rotation"
 },
+"ch9-ord-0":{
+"decks":[
+"ch9-ord"
+],
+"answer":"Synarthrosis → Amphiarthrosis → Diarthrosis"
+},
+"ch9-ord-1":{
+"decks":[
+"ch9-ord"
+],
+"answer":"Fibrous layer of the capsule → Synovial membrane → Synovial fluid in the joint cavity → Articular cartilage → Bone"
+},
+"ch9-ord-2":{
+"decks":[
+"ch9-ord"
+],
+"answer":"Hinge joint → Condyloid joint → Ball-and-socket joint"
+},
+"ch9-ord-3":{
+"decks":[
+"ch9-ord"
+],
+"answer":"Hips and knees flex → Bottom position → Hips and knees extend → Standing tall"
+},
 "ch9-sel-0":{
 "decks":[
 "ch9-sel"
@@ -13652,6 +16694,18 @@
 "ch9-sel"
 ],
 "answer":"Talocrural joint"
+},
+"ch9-sel-15":{
+"decks":[
+"ch9-sel"
+],
+"answer":"Acetabular labrum"
+},
+"ch9-sel-16":{
+"decks":[
+"ch9-sel"
+],
+"answer":"Patellar ligament"
 },
 "ch9-sel-2":{
 "decks":[
@@ -13748,6 +16802,24 @@
 "ch9-syn"
 ],
 "answer":"Rheumatoid arthritis"
+},
+"ch9-syn-16":{
+"decks":[
+"ch9-syn"
+],
+"answer":"Bursitis"
+},
+"ch9-syn-17":{
+"decks":[
+"ch9-syn"
+],
+"answer":"Sprain"
+},
+"ch9-syn-18":{
+"decks":[
+"ch9-syn"
+],
+"answer":"Dislocation"
 },
 "ch9-syn-2":{
 "decks":[

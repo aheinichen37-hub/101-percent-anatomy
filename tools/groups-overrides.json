@@ -32,5 +32,6 @@
  "ch8-pelv|Acetabulum": "-",
  "ch8-pelv|Female pelvis": "-",
  "ch8-pelv|Hip bone": "bones",
- "ch8-pelv|Pelvic girdle": "bones"
+ "ch8-pelv|Pelvic girdle": "bones",
+ "ch8-arm|Coronoid process": "ulna"
 }

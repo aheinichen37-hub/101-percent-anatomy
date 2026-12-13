@@ -1,4 +1,4 @@
-"""Content rework pilot, Unit 7 (v1.0.0).
+"""Unit 7 content (rework pilot). Data only; tools/rework/build.py writes it into index.html.
 
 Writes the 4.1.0 extras block into index.html between /*EX*/ and /*END EX*/:
   EXTRAS  "deck|Answer" -> {v: extra clue wordings, ex: why, acc: more accepted answers,
@@ -6,20 +6,8 @@ Writes the 4.1.0 extras block into index.html between /*EX*/ and /*END EX*/:
   SPECIAL Application (Clinic / Gym scenario) and Put-in-order decks.
 Run: python3 tools/rework/ch7_content.py   (idempotent)
 """
-import json, os, re
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-INDEX = os.path.join(HERE, "..", "..", "index.html")
-
-X = {}
-def x(deck, ans, v=(), ex=None, acc=(), close=None, conf=None):
-    e = {}
-    if v: e["v"] = list(v)
-    if ex: e["ex"] = ex
-    if acc: e["acc"] = list(acc)
-    if close: e["close"] = close
-    if conf: e["conf"] = conf
-    X[deck + "|" + ans] = e
+from _kit import X, x
 
 D = "ch7-div"
 x(D, "Axial skeleton", ["The 80 bones along the midline: skull, spine, ribs and sternum.", "Which division holds the bones that protect the brain, spinal cord, heart and lungs?"],
@@ -269,29 +257,3 @@ ORD = [
     dict(q="Order these from the inside of a disc outward.", seq=["Nucleus pulposus", "Anulus fibrosus", "Vertebral body"], ex="Gel center, fiber ring, then the vertebral body the disc sits against."),
 ]
 
-SPECIAL = [
-    {"id": "ch7-app", "unit": "ch7", "name": "Application: Clinic & Gym", "q": "Pick the best answer.", "kind": "app",
-     "cards": [{"f": c["f"], "s": c["s"], "a": c["a"], "w": c["w"], "ex": c["ex"]} for c in APP]},
-    {"id": "ch7-ord", "unit": "ch7", "name": "Put It in Order", "q": "Tap in order.", "kind": "order",
-     "cards": ORD},
-]
-
-def main():
-    s = open(INDEX, encoding="utf-8").read()
-    # new cards: append to the end of their deck text (IDs stay locked)
-    for deck, lines in NEW.items():
-        m = re.search(r'D\("' + re.escape(deck) + r'",[^`]*`\n(.*?)\n`\)', s, re.S)
-        body = m.group(1)
-        have = {ln.split("|")[0].strip() for ln in body.split("\n")}
-        add = [ln for ln in lines if ln.split("|")[0].strip() not in have]
-        if add:
-            s = s[:m.end(1)] + "\n" + "\n".join(add) + s[m.end(1):]
-    block = "/*EX*/" + json.dumps({"extras": X, "special": SPECIAL}, ensure_ascii=False, separators=(",", ":")) + "/*END EX*/"
-    s, n = re.subn(r"/\*EX\*/.*?/\*END EX\*/", lambda _: block, s, flags=re.S)
-    if n != 1:
-        raise SystemExit("extras marker not found")
-    open(INDEX, "w", encoding="utf-8").write(s)
-    print(f"extras: {len(X)} cards, special decks: {len(SPECIAL)}, new cards: {sum(len(v) for v in NEW.values())}")
-
-if __name__ == "__main__":
-    main()
