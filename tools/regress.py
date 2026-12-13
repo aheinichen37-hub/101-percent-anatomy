@@ -1,4 +1,4 @@
-"""101% Anatomy regression playtest, v2.3.0. Run before EVERY release.
+"""101% Anatomy regression playtest, v2.4.0. Run before EVERY release.
 
 Usage: python3 tools/regress.py index.html [mode] [--tabs N|auto] [--seed N]
 
@@ -24,6 +24,9 @@ How it stays fast (v2.0; v2.1.0 clicks through the new "Type it" step):
     (Playwright taps) still runs on the first, middle and last card of every round
   - it waits for the page to be ready instead of sleeping a fixed time
   - the frozen-save check replays three decks instead of the whole app
+  - v2.4.0 (4.1.0): plays the new special cards too: scenario cards (tap a choice, sometimes a
+    wrong one first) and order cards (tap the items in order, sometimes a wrong order first);
+    Application decks open on Mixed.
   - v2.3.0 (4.0.0): rounds of 30 cards or fewer show one progress segment per card; at the last
     question every segment must be filled (right, retry or missed). Longer rounds keep the bar.
   - v2.2.0 (3.9.0): every mode ends with a Weak Cards pass on the saved stats from the first pass:
@@ -34,7 +37,7 @@ Every deck's random answers come from --seed (printed in the result line), so a 
 import argparse, asyncio, functools, hashlib, http.server, json, os, random, sys, threading, time
 from playwright.async_api import async_playwright
 
-ap = argparse.ArgumentParser(description="101% Anatomy regression playtest v2.3.0")
+ap = argparse.ArgumentParser(description="101% Anatomy regression playtest v2.4.0")
 ap.add_argument("page", nargs="?", default="index.html")
 mg = ap.add_mutually_exclusive_group()
 mg.add_argument("--quick", action="store_true")
@@ -101,10 +104,22 @@ const swipe=async(o,P)=>{const before=round.i,el=q("#app");
   el.dispatchEvent(new TouchEvent("touchend",{bubbles:true,touches:[],changedTouches:[t(200,410)]}));
   await tick();if(!(o.last||round.i===before+1))P.push("swipe did not advance card "+(o.i+1));};
 const open=(deck,mode)=>{view={page:"unit",unit:DECKS[deck].unit};render();
-  const tile=q('[data-deck="'+deck+'"]');if(!tile)return{err:"deck tile missing"};tile.click();{const h=q("#how-type");if(h)h.click();}
+  const tile=q('[data-deck="'+deck+'"]');if(!tile)return{err:"deck tile missing"};tile.click();{const h=q("#how-type");if(h)h.click();}{const f=q("#fl-mix");if(f)f.click();}
   if(mode){const b=q(mode);if(!b)return{err:"mode button "+mode+" missing"};b.click();}
   return{n:round.qs.length,ident:!!DECKS[deck].ident};};
-const card=async o=>{const P=[];const acc=round.qs[round.i].st.accept[0];const kind=kindOf(o.r,acc);
+const special=async(kind,P)=>{const st=round.qs[round.i].st;
+  if(kind==="idk"){press("#idk2",P);await tick();return;}
+  if(st.opts){const qq=round.qs[round.i];const ch=[...document.querySelectorAll("[data-choice]")];
+    const ri=qq.choices.findIndex(c=>c.right);
+    if(kind==="wrongright"){const wi=qq.choices.findIndex(c=>!c.right);ch[wi].click();await tick();}
+    const again=[...document.querySelectorAll("[data-choice]")];if(again[ri])again[ri].click();else P.push("choice missing");await tick();return;}
+  const place=async seq=>{for(const s of seq){const b=[...document.querySelectorAll("[data-place]")].find(b=>b.dataset.place===s);if(!b){P.push("order chip missing: "+s);return;}b.click();await tick();}
+    if(!q("#ordcheck")){P.push("no Check order button");return;}q("#ordcheck").click();await tick();};
+  if(kind==="wrongright"){await place(st.order.slice().reverse());if(round.state==="done")return;}
+  await place(st.order);};
+const card=async o=>{const P=[];const st0=round.qs[round.i].st;
+  if(st0.opts||st0.order){const kind=kindOf(o.r,"x");o.missed=kind==="idk";await special(kind,P);if(round.state!=="done")P.push(st0.id+": special card not finished");press("#next",P);await tick();return P;}
+  const acc=round.qs[round.i].st.accept[0];const kind=kindOf(o.r,acc);
   o.missed=kind==="idk";await answer(kind,acc,P);checks(o,P);
   if(o.swipe)await swipe(o,P);else press("#next",P);
   await tick();return P;};
@@ -167,7 +182,8 @@ async def play(pg, deck, mode):
     done = 0
     for i in range(n):
         opt = {"r": rng.random(), "last": i == n - 1, "ident": ident, "swipe": ident and i % 4 == 3, "i": i}
-        if i in (0, n // 2, n - 1):   # real touch + typing path on a sample of cards
+        sp = await pg.evaluate("!!(round.qs[round.i].st.opts||round.qs[round.i].st.order)")
+        if i in (0, n // 2, n - 1) and not sp:   # real touch + typing path on a sample of cards
             acc = await pg.evaluate("round.qs[round.i].st.accept[0]")
             kind = kind_of(opt["r"], acc)
             opt["missed"] = kind == "idk"

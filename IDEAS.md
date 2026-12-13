@@ -3,6 +3,9 @@
 Side ideas Andrew mentions while we work on something else. Claude adds new ones as they come up and checks this list before starting new work. Move an item to **Done** when it ships, or to **Dropped** if Andrew decides against it.
 
 ## Open
+- **Content rework, Andrew's answers on the plan doc** *(2026-12-12)*: close answers get a free retry (built in 4.1.0); Application section = option A, a deck per unit (built for Unit 7), "but more notes in chart" (meaning unclear, ask); application cards also "mixed in as many as seem needed" (ask: into regular decks, the mastery check, or both); Clinic and Gym either mixed or chosen like images on/off (built as Mixed / Clinic only / Gym only); a separate global Clinic mode (option C) saved for a later iteration; pilot = axial skeleton (Unit 7). Still to talk through: the 60/25/15 question mix per unit (Andrew didn't follow it) and accepting one credits-page line for BodyParts3D/Servier images (leaning yes). He'll allow any needed permissions; prompt him if a click is needed.
+- **Free-text answers should go green when right but worded differently** *(2026-12-12)*: 4.1.0 ignores word order, "the/of/a" and plurals; consider meaning-level matching for "what does it do" cards later.
+- **Application cards in the mastery check** *(2026-12-12)*: plan suggested ~10 of the 50; 4.1.0 keeps special decks out of the check and its unlock gate. Decide after the Unit 7 test.
 
 ### Images and sharing (2026-12-04)
 - **Remove every OpenStax image eventually** so no attribution/credit line is needed: replace with public-domain, CC0 or own images (Wikimedia Commons is a source; check each licence). Touches the pre-answer crops, the post-answer figures and the 4.1.0 specimens page. *(2026-12-04)*

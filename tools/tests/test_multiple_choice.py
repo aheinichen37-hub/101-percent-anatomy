@@ -107,7 +107,7 @@ def test_old_save_without_streaks_loads(page):
 def test_wrong_choices_never_also_right(page):
     bad = page.evaluate("""() => {
       const out=[];
-      for (const id of Object.keys(DECKS)) for (const st of itemsFor(id)) for (let k=0;k<3;k++) {
+      for (const id of Object.keys(DECKS)) for (const st of itemsFor(id).filter(st=>!st.order)) for (let k=0;k<3;k++) {
         const ch = pickChoices(id, st);
         if (ch.length!==4 || ch.filter(c=>c.right).length!==1) out.push(id+':'+st.id);
         if (ch.some(c=>!c.right && st.accept.some(a=>norm(a)===norm(c.name)))) out.push(id+':'+st.id+' alias');
