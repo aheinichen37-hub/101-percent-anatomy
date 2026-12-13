@@ -1,4 +1,4 @@
-"""Test build packer (v1.0.0).
+"""Test build packer (v1.1.0: --checks picks the checklist).
 
 Packs index.html plus the chosen units' pictures (as data URIs) into one page that can be published
 as a private claude.ai artifact for phone testing. It opens on the first chosen unit with a checklist.
@@ -10,6 +10,14 @@ import argparse, base64, glob, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
+
+CHECKS_PICTURES = [
+    ["Pictures appear", "Open an identification deck (bones, heart, vessels, digestive). New cards near the end of a deck now show a picture."],
+    ["Spot is right", "The blue spot sits on the structure the answer names. Flag any card where it points at the wrong thing."],
+    ["No giveaways", "No leftover label in the picture spells out the answer."],
+    ["Answer picture", "After answering, the picture names the structure."],
+    ["Readable on your phone", "Spots and small structures (carpals, nerves, heart nodes) are big enough to see."],
+]
 
 CHECK = [
     ["Close answers", "Type part of a name (e.g. 'cranial' for Cranial cavity). You get a hint and one free retry per card."],
@@ -27,6 +35,7 @@ def main():
     ap.add_argument("--units", required=True, help="e.g. 1,2,3")
     ap.add_argument("--out", required=True)
     ap.add_argument("--title", default="Test build")
+    ap.add_argument("--checks", default="rework", choices=["rework", "pictures"])
     a = ap.parse_args()
     units = [u.strip() for u in a.units.split(",") if u.strip()]
     s = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
@@ -45,7 +54,7 @@ def main():
             ".observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src']});</script>")
     i = s.index("<script")
     s = s[:i] + shim + s[i:]
-    lst = "".join(f"<li><b>{t}</b>{d}</li>" for t, d in CHECK)
+    lst = "".join(f"<li><b>{t}</b>{d}</li>" for t, d in (CHECKS_PICTURES if a.checks == "pictures" else CHECK))
     units_txt = ", ".join(units)
     first = "ch" + units[0]
     tail = ("<script>/* TEST BUILD ONLY */setTimeout(()=>{try{view={page:'unit',unit:'" + first + "'};render();scrollTo(0,0);"

@@ -13,6 +13,9 @@ hand-placed spot. The spots live in `tools/id-overrides.json` (`stored: true`, s
 shipped crop's pixels, not a PDF render), with `crop`, `cover` (white boxes), `keep` (areas where the
 label reader's hits are really drawing) and `wipe` (a looser second text pass). Rebuild with
 `python3 tools/idimg/build.py --decks <deck> --cards <ids> --no-register`.
+Still to do (Andrew chose option B, structures plus idea diagrams): about 260 cards, mostly idea
+cards (diagrams to draw) plus structures no shipped figure shows well (arm nerves, IT band, organ of
+Corti, cerebrum/brainstem, tissue types), to source from Wikimedia/Openverse per the image standard.
 
 ## Content rework (4.1.0 pilot: Unit 7; 4.2.0: Units 1-3; 4.3.0: Units 4-28, every unit done)
 
