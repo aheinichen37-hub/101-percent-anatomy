@@ -99,6 +99,108 @@
 ],
 "answer":"Left lumbar region"
 },
+"ch1-app-0":{
+"decks":[
+"ch1-app"
+],
+"answer":"Right lower quadrant"
+},
+"ch1-app-1":{
+"decks":[
+"ch1-app"
+],
+"answer":"Right hypochondriac region"
+},
+"ch1-app-10":{
+"decks":[
+"ch1-app"
+],
+"answer":"Sagittal plane"
+},
+"ch1-app-11":{
+"decks":[
+"ch1-app"
+],
+"answer":"Frontal plane"
+},
+"ch1-app-12":{
+"decks":[
+"ch1-app"
+],
+"answer":"Transverse plane"
+},
+"ch1-app-13":{
+"decks":[
+"ch1-app"
+],
+"answer":"Negative feedback"
+},
+"ch1-app-14":{
+"decks":[
+"ch1-app"
+],
+"answer":"Posterior"
+},
+"ch1-app-15":{
+"decks":[
+"ch1-app"
+],
+"answer":"Sural"
+},
+"ch1-app-16":{
+"decks":[
+"ch1-app"
+],
+"answer":"Acromial"
+},
+"ch1-app-2":{
+"decks":[
+"ch1-app"
+],
+"answer":"Antecubital"
+},
+"ch1-app-3":{
+"decks":[
+"ch1-app"
+],
+"answer":"Prone"
+},
+"ch1-app-4":{
+"decks":[
+"ch1-app"
+],
+"answer":"Transverse plane"
+},
+"ch1-app-5":{
+"decks":[
+"ch1-app"
+],
+"answer":"Serous fluid"
+},
+"ch1-app-6":{
+"decks":[
+"ch1-app"
+],
+"answer":"Pericardial cavity"
+},
+"ch1-app-7":{
+"decks":[
+"ch1-app"
+],
+"answer":"Vertebral canal"
+},
+"ch1-app-8":{
+"decks":[
+"ch1-app"
+],
+"answer":"Positive feedback"
+},
+"ch1-app-9":{
+"decks":[
+"ch1-app"
+],
+"answer":"Effector"
+},
 "ch1-cav-0":{
 "decks":[
 "ch1-cav"
@@ -122,6 +224,12 @@
 "ch1-cav"
 ],
 "answer":"Pelvic cavity"
+},
+"ch1-cav-12":{
+"decks":[
+"ch1-cav"
+],
+"answer":"Meninges"
 },
 "ch1-cav-2":{
 "decks":[
@@ -255,6 +363,24 @@
 ],
 "answer":"Superior"
 },
+"ch1-dir-21":{
+"decks":[
+"ch1-dir"
+],
+"answer":"Ipsilateral"
+},
+"ch1-dir-22":{
+"decks":[
+"ch1-dir"
+],
+"answer":"Contralateral"
+},
+"ch1-dir-23":{
+"decks":[
+"ch1-dir"
+],
+"answer":"Intermediate"
+},
 "ch1-dir-3":{
 "decks":[
 "ch1-dir"
@@ -296,6 +422,204 @@
 "ch1-dir"
 ],
 "answer":"Deep"
+},
+"ch1-home-0":{
+"decks":[
+"ch1-home"
+],
+"answer":"Homeostasis"
+},
+"ch1-home-1":{
+"decks":[
+"ch1-home"
+],
+"answer":"Set point"
+},
+"ch1-home-10":{
+"decks":[
+"ch1-home"
+],
+"answer":"Hypothalamus"
+},
+"ch1-home-11":{
+"decks":[
+"ch1-home"
+],
+"answer":"Vasodilation"
+},
+"ch1-home-12":{
+"decks":[
+"ch1-home"
+],
+"answer":"Vasoconstriction"
+},
+"ch1-home-13":{
+"decks":[
+"ch1-home"
+],
+"answer":"Oxytocin"
+},
+"ch1-home-14":{
+"decks":[
+"ch1-home"
+],
+"answer":"Blood clotting"
+},
+"ch1-home-2":{
+"decks":[
+"ch1-home"
+],
+"answer":"Normal range"
+},
+"ch1-home-3":{
+"decks":[
+"ch1-home"
+],
+"answer":"Sensor"
+},
+"ch1-home-4":{
+"decks":[
+"ch1-home"
+],
+"answer":"Control center"
+},
+"ch1-home-5":{
+"decks":[
+"ch1-home"
+],
+"answer":"Effector"
+},
+"ch1-home-6":{
+"decks":[
+"ch1-home"
+],
+"answer":"Negative feedback"
+},
+"ch1-home-7":{
+"decks":[
+"ch1-home"
+],
+"answer":"Positive feedback"
+},
+"ch1-home-8":{
+"decks":[
+"ch1-home"
+],
+"answer":"Stimulus"
+},
+"ch1-home-9":{
+"decks":[
+"ch1-home"
+],
+"answer":"Thermoregulation"
+},
+"ch1-lvl-0":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Chemical level"
+},
+"ch1-lvl-1":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Cell"
+},
+"ch1-lvl-10":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Catabolism"
+},
+"ch1-lvl-11":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Responsiveness"
+},
+"ch1-lvl-12":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Growth"
+},
+"ch1-lvl-2":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Tissue"
+},
+"ch1-lvl-3":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Organ"
+},
+"ch1-lvl-4":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Organ system"
+},
+"ch1-lvl-5":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Organism"
+},
+"ch1-lvl-6":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Anatomy"
+},
+"ch1-lvl-7":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Physiology"
+},
+"ch1-lvl-8":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Metabolism"
+},
+"ch1-lvl-9":{
+"decks":[
+"ch1-lvl"
+],
+"answer":"Anabolism"
+},
+"ch1-ord-0":{
+"decks":[
+"ch1-ord"
+],
+"answer":"Chemical → Cell → Tissue → Organ → Organ system → Organism"
+},
+"ch1-ord-1":{
+"decks":[
+"ch1-ord"
+],
+"answer":"A variable changes (stimulus) → Sensor detects it → Control center compares it to the set point → Effector responds → Variable returns toward the set point"
+},
+"ch1-ord-2":{
+"decks":[
+"ch1-ord"
+],
+"answer":"Acromial → Brachial → Antecubital → Antebrachial → Carpal → Palmar → Digital"
+},
+"ch1-ord-3":{
+"decks":[
+"ch1-ord"
+],
+"answer":"Coxal → Femoral → Patellar → Crural → Tarsal → Pedal"
+},
+"ch1-ord-4":{
+"decks":[
+"ch1-ord"
+],
+"answer":"Lung tissue → Visceral pleura → Pleural cavity with serous fluid → Parietal pleura → Chest wall"
 },
 "ch1-pl-0":{
 "decks":[
@@ -585,11 +909,35 @@
 ],
 "answer":"Hallux"
 },
+"ch1-reg-47":{
+"decks":[
+"ch1-reg"
+],
+"answer":"Manual"
+},
+"ch1-reg-48":{
+"decks":[
+"ch1-reg"
+],
+"answer":"Fibular"
+},
+"ch1-reg-49":{
+"decks":[
+"ch1-reg"
+],
+"answer":"Vertebral"
+},
 "ch1-reg-5":{
 "decks":[
 "ch1-reg"
 ],
 "answer":"Facial"
+},
+"ch1-reg-50":{
+"decks":[
+"ch1-reg"
+],
+"answer":"Pelvic"
 },
 "ch1-reg-6":{
 "decks":[
@@ -626,6 +974,24 @@
 "ch1-ser"
 ],
 "answer":"Parietal layer"
+},
+"ch1-ser-10":{
+"decks":[
+"ch1-ser"
+],
+"answer":"Parietal pericardium"
+},
+"ch1-ser-11":{
+"decks":[
+"ch1-ser"
+],
+"answer":"Visceral pericardium"
+},
+"ch1-ser-12":{
+"decks":[
+"ch1-ser"
+],
+"answer":"Parietal peritoneum"
 },
 "ch1-ser-2":{
 "decks":[
@@ -668,6 +1034,12 @@
 "ch1-ser"
 ],
 "answer":"Visceral peritoneum"
+},
+"ch1-ser-9":{
+"decks":[
+"ch1-ser"
+],
+"answer":"Visceral pleura"
 },
 "ch10-con-0":{
 "decks":[
@@ -5253,6 +5625,78 @@
 ],
 "answer":"Positive inotropic factor"
 },
+"ch2-app-0":{
+"decks":[
+"ch2-app"
+],
+"answer":"Radioactive isotope"
+},
+"ch2-app-1":{
+"decks":[
+"ch2-app"
+],
+"answer":"Up: blood becomes more basic"
+},
+"ch2-app-10":{
+"decks":[
+"ch2-app"
+],
+"answer":"It absorbs a lot of heat before its temperature rises"
+},
+"ch2-app-11":{
+"decks":[
+"ch2-app"
+],
+"answer":"Cholesterol"
+},
+"ch2-app-2":{
+"decks":[
+"ch2-app"
+],
+"answer":"Denaturation"
+},
+"ch2-app-3":{
+"decks":[
+"ch2-app"
+],
+"answer":"Hydrolysis"
+},
+"ch2-app-4":{
+"decks":[
+"ch2-app"
+],
+"answer":"Prostaglandins"
+},
+"ch2-app-5":{
+"decks":[
+"ch2-app"
+],
+"answer":"Electrolytes"
+},
+"ch2-app-6":{
+"decks":[
+"ch2-app"
+],
+"answer":"Buffers"
+},
+"ch2-app-7":{
+"decks":[
+"ch2-app"
+],
+"answer":"Liver and skeletal muscle"
+},
+"ch2-app-8":{
+"decks":[
+"ch2-app"
+],
+"answer":"ATP"
+},
+"ch2-app-9":{
+"decks":[
+"ch2-app"
+],
+"answer":"Triglycerides"
+},
 "ch2-atom-0":{
 "decks":[
 "ch2-atom"
@@ -5505,6 +5949,36 @@
 ],
 "answer":"Acid"
 },
+"ch2-ord-0":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Amino acids → Peptide bonds form → Polypeptide chain → Folded protein"
+},
+"ch2-ord-1":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Monosaccharide → Disaccharide → Polysaccharide"
+},
+"ch2-ord-2":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Nucleus (protons and neutrons) → Inner electron shell → Valence shell"
+},
+"ch2-ord-3":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Stomach acid (about pH 2) → Pure water (pH 7) → Blood (about pH 7.4) → Bleach (about pH 13)"
+},
+"ch2-ord-4":{
+"decks":[
+"ch2-ord"
+],
+"answer":"Proton → Atom → Molecule → Macromolecule"
+},
 "ch2-org-0":{
 "decks":[
 "ch2-org"
@@ -5606,6 +6080,30 @@
 "ch2-org"
 ],
 "answer":"ATP"
+},
+"ch2-org-24":{
+"decks":[
+"ch2-org"
+],
+"answer":"Fatty acid"
+},
+"ch2-org-25":{
+"decks":[
+"ch2-org"
+],
+"answer":"Glycerol"
+},
+"ch2-org-26":{
+"decks":[
+"ch2-org"
+],
+"answer":"Cofactor"
+},
+"ch2-org-27":{
+"decks":[
+"ch2-org"
+],
+"answer":"Nucleic acid"
 },
 "ch2-org-3":{
 "decks":[
@@ -9891,6 +10389,78 @@
 ],
 "answer":"Teratogen"
 },
+"ch3-app-0":{
+"decks":[
+"ch3-app"
+],
+"answer":"Nothing: no net water movement"
+},
+"ch3-app-1":{
+"decks":[
+"ch3-app"
+],
+"answer":"Water rushes in and they can burst"
+},
+"ch3-app-10":{
+"decks":[
+"ch3-app"
+],
+"answer":"Simple diffusion"
+},
+"ch3-app-11":{
+"decks":[
+"ch3-app"
+],
+"answer":"Exocytosis"
+},
+"ch3-app-2":{
+"decks":[
+"ch3-app"
+],
+"answer":"Channel protein"
+},
+"ch3-app-3":{
+"decks":[
+"ch3-app"
+],
+"answer":"Sodium-potassium pump"
+},
+"ch3-app-4":{
+"decks":[
+"ch3-app"
+],
+"answer":"Phagocytosis"
+},
+"ch3-app-5":{
+"decks":[
+"ch3-app"
+],
+"answer":"Receptor-mediated endocytosis"
+},
+"ch3-app-6":{
+"decks":[
+"ch3-app"
+],
+"answer":"Hematopoietic stem cells"
+},
+"ch3-app-7":{
+"decks":[
+"ch3-app"
+],
+"answer":"Mutation"
+},
+"ch3-app-8":{
+"decks":[
+"ch3-app"
+],
+"answer":"Translation"
+},
+"ch3-app-9":{
+"decks":[
+"ch3-app"
+],
+"answer":"Water leaves and they shrink"
+},
 "ch3-diff-0":{
 "decks":[
 "ch3-diff"
@@ -10028,6 +10598,12 @@
 "ch3-mem"
 ],
 "answer":"Cholesterol"
+},
+"ch3-mem-17":{
+"decks":[
+"ch3-mem"
+],
+"answer":"Carrier protein"
 },
 "ch3-mem-2":{
 "decks":[
@@ -10190,6 +10766,42 @@
 "ch3-nuc"
 ],
 "answer":"Semiconservative replication"
+},
+"ch3-ord-0":{
+"decks":[
+"ch3-ord"
+],
+"answer":"RNA polymerase copies the gene → Introns are spliced out → mRNA exits a nuclear pore → A ribosome translates the mRNA → The polypeptide folds into a protein"
+},
+"ch3-ord-1":{
+"decks":[
+"ch3-ord"
+],
+"answer":"Ribosome finds the start codon (AUG) → tRNAs bring matching amino acids → Peptide bonds link the chain → A stop codon releases the chain"
+},
+"ch3-ord-2":{
+"decks":[
+"ch3-ord"
+],
+"answer":"DNA double helix → Nucleosome → Chromatin → Chromosome"
+},
+"ch3-ord-3":{
+"decks":[
+"ch3-ord"
+],
+"answer":"Totipotent → Pluripotent → Multipotent → Oligopotent → Unipotent"
+},
+"ch3-ord-4":{
+"decks":[
+"ch3-ord"
+],
+"answer":"Extracellular fluid → Outer hydrophilic heads → Hydrophobic tails → Inner hydrophilic heads → Intracellular fluid"
+},
+"ch3-ord-5":{
+"decks":[
+"ch3-ord"
+],
+"answer":"Helicase unwinds the helix → DNA polymerase builds new strands → Ligase seals the Okazaki fragments → Two identical DNA molecules"
 },
 "ch3-ps-0":{
 "decks":[
@@ -10394,6 +11006,18 @@
 "ch3-tr"
 ],
 "answer":"Exocytosis"
+},
+"ch3-tr-18":{
+"decks":[
+"ch3-tr"
+],
+"answer":"Vesicle"
+},
+"ch3-tr-19":{
+"decks":[
+"ch3-tr"
+],
+"answer":"Secondary active transport"
 },
 "ch3-tr-2":{
 "decks":[

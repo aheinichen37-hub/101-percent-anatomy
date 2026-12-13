@@ -4,13 +4,15 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.1.0
+Current version: 4.2.0
 
-## Content rework pilot: Unit 7 (4.1.0)
+## Content rework (4.1.0 pilot: Unit 7; 4.2.0: Units 1-3)
 
 Plan: claude.ai doc "101% Anatomy — Content Rework Plan v1.0.0". Unit 7 is the pilot. Extra card data
 (more ways to ask, why-lines, close answers, common wrong answers) lives in the `/*EX*/` block of
-index.html, written by `tools/rework/ch7_content.py` (v1.0.0), so the locked deck lines don't move.
+index.html, written by `tools/rework/build.py` (v1.1.0) from one data file per unit in
+`tools/rework/units/`, so the locked deck lines don't move. New regular decks (TERM) join the
+mastery-check pool but never re-lock a check gate.
 New decks: Application (Clinic / Gym scenarios) and Put It in Order. They don't count toward the
 mastery check gate. Wrong answers are logged on the device (Save & backup → Copy wrong-answer log).
 
