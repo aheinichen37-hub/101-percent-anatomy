@@ -1,4 +1,999 @@
 {
+ "ch1-cav-12": {
+  "crop": [
+   205,
+   60,
+   725,
+   500
+  ],
+  "fig": "13.17",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   607,
+   180
+  ],
+  "stored": true
+ },
+ "ch1-cav-4": {
+  "cover": [
+   [
+    10,
+    194,
+    65,
+    253
+   ],
+   [
+    100,
+    72,
+    152,
+    92
+   ],
+   [
+    100,
+    354,
+    152,
+    374
+   ],
+   [
+    366,
+    268,
+    492,
+    307
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   470,
+   592
+  ],
+  "fig": "1.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   258,
+   235
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-pl-0": {
+  "cover": [
+   [
+    25,
+    20,
+    105,
+    75
+   ],
+   [
+    530,
+    55,
+    660,
+    135
+   ],
+   [
+    530,
+    200,
+    660,
+    250
+   ],
+   [
+    455,
+    475,
+    600,
+    505
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   658,
+   664
+  ],
+  "fig": "1.14",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   359,
+   437
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-10": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   150,
+   0,
+   450,
+   260
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   285,
+   122
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-11": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   150,
+   0,
+   450,
+   260
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   258,
+   135
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-12": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   150,
+   0,
+   450,
+   260
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   258,
+   149
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-14": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   150,
+   0,
+   450,
+   260
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   258,
+   168
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-18": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   182,
+   252
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-19": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   470,
+   0,
+   1018,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   705,
+   182
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-21": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   145,
+   288
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-22": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   145,
+   327
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-24": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   141,
+   368
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-25": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   133,
+   431
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-26": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   121,
+   474
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-27": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   102,
+   513
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-28": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   86,
+   478
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-3": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   470,
+   0,
+   1018,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   756,
+   70
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-35": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   270,
+   419
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-36": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   270,
+   440
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-37": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   313,
+   556
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-4": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   150,
+   0,
+   450,
+   260
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   250,
+   62
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-43": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   329,
+   814
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-45": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   470,
+   0,
+   1018,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   720,
+   803
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-47": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   470,
+   0,
+   1018,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   623,
+   482
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-50": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   0,
+   0,
+   560,
+   890
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   258,
+   395
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-6": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   150,
+   0,
+   450,
+   260
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   256,
+   86
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-7": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   150,
+   0,
+   450,
+   260
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   278,
+   100
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-8": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   150,
+   0,
+   450,
+   260
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   310,
+   113
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-reg-9": {
+  "cover": [
+   [
+    365,
+    588,
+    420,
+    622
+   ]
+  ],
+  "crop": [
+   150,
+   0,
+   450,
+   260
+  ],
+  "fig": "1.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   262,
+   121
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-ser-10": {
+  "crop": [
+   0,
+   0,
+   455,
+   389
+  ],
+  "fig": "1.17",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   284,
+   206
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch1-ser-11": {
+  "crop": [
+   0,
+   0,
+   455,
+   389
+  ],
+  "fig": "1.17",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   222,
+   150
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch10-str-0": {
+  "crop": [
+   55,
+   15,
+   585,
+   278
+  ],
+  "fig": "10.3",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   362,
+   80
+  ],
+  "stored": true
+ },
+ "ch10-str-11": {
+  "crop": [
+   140,
+   395,
+   520,
+   580
+  ],
+  "fig": "10.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   250,
+   494
+  ],
+  "stored": true
+ },
+ "ch10-str-12": {
+  "crop": [
+   140,
+   395,
+   520,
+   580
+  ],
+  "fig": "10.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   312,
+   494
+  ],
+  "stored": true
+ },
+ "ch10-str-14": {
+  "crop": [
+   140,
+   395,
+   520,
+   580
+  ],
+  "fig": "10.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   386,
+   494
+  ],
+  "stored": true
+ },
+ "ch10-str-15": {
+  "crop": [
+   470,
+   395,
+   775,
+   580
+  ],
+  "fig": "10.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   659,
+   494
+  ],
+  "stored": true
+ },
+ "ch10-str-16": {
+  "crop": [
+   470,
+   395,
+   775,
+   580
+  ],
+  "fig": "10.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   672,
+   431
+  ],
+  "stored": true
+ },
+ "ch10-str-17": {
+  "crop": [
+   140,
+   395,
+   520,
+   580
+  ],
+  "fig": "10.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   174,
+   428
+  ],
+  "stored": true
+ },
+ "ch10-str-18": {
+  "crop": [
+   8,
+   35,
+   575,
+   400
+  ],
+  "fig": "10.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   346,
+   196
+  ],
+  "stored": true
+ },
+ "ch10-str-21": {
+  "crop": [
+   10,
+   10,
+   430,
+   395
+  ],
+  "fig": "10.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   318,
+   347
+  ],
+  "stored": true
+ },
+ "ch10-str-3": {
+  "crop": [
+   55,
+   15,
+   585,
+   278
+  ],
+  "fig": "10.3",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   325,
+   156
+  ],
+  "stored": true
+ },
+ "ch10-str-5": {
+  "crop": [
+   60,
+   10,
+   660,
+   290
+  ],
+  "fig": "10.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   187,
+   156
+  ],
+  "stored": true
+ },
+ "ch10-str-7": {
+  "crop": [
+   8,
+   35,
+   575,
+   400
+  ],
+  "fig": "10.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   526,
+   342
+  ],
+  "stored": true
+ },
+ "ch10-str-8": {
+  "crop": [
+   19,
+   395,
+   400,
+   580
+  ],
+  "fig": "10.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   106,
+   437
+  ],
+  "stored": true,
+  "wipe": true
+ },
  "ch11-abd-1": {
   "fig": "11.16",
   "point": [
@@ -75,6 +1070,22 @@
    432,
    925
   ]
+ },
+ "ch11-back-9": {
+  "crop": [
+   822,
+   35,
+   1075,
+   335
+  ],
+  "fig": "11.14",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   909,
+   244
+  ],
+  "stored": true
  },
  "ch11-hand-0": {
   "fig": "11.25",
@@ -181,6 +1192,13 @@
    270
   ]
  },
+ "ch11-head-13": {
+  "fig": "11.11",
+  "point": [
+   237,
+   352
+  ]
+ },
  "ch11-head-14": {
   "fig": "11.13",
   "point": [
@@ -193,6 +1211,64 @@
   "point": [
    508,
    495
+  ]
+ },
+ "ch11-head-16": {
+  "fig": "11.9",
+  "point": [
+   965,
+   72
+  ]
+ },
+ "ch11-head-17": {
+  "fig": "11.9",
+  "point": [
+   975,
+   470
+  ]
+ },
+ "ch11-head-18": {
+  "fig": "11.9",
+  "point": [
+   672,
+   235
+  ]
+ },
+ "ch11-head-19": {
+  "fig": "11.9",
+  "point": [
+   1118,
+   285
+  ]
+ },
+ "ch11-head-2": {
+  "fig": "11.5",
+  "point": [
+   428,
+   55
+  ]
+ },
+ "ch11-head-20": {
+  "fig": "11.9",
+  "kind": "circle",
+  "point": [
+   772,
+   80
+  ]
+ },
+ "ch11-head-21": {
+  "fig": "11.9",
+  "kind": "circle",
+  "point": [
+   795,
+   478
+  ]
+ },
+ "ch11-head-3": {
+  "fig": "11.11",
+  "point": [
+   1010,
+   302
   ]
  },
  "ch11-head-9": {
@@ -237,6 +1313,22 @@
    780
   ]
  },
+ "ch11-hip-8": {
+  "crop": [
+   505,
+   560,
+   715,
+   985
+  ],
+  "fig": "11.29",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   636,
+   658
+  ],
+  "stored": true
+ },
  "ch11-leg-0": {
   "fig": "11.32",
   "point": [
@@ -250,6 +1342,22 @@
    265,
    260
   ]
+ },
+ "ch11-leg-10": {
+  "crop": [
+   795,
+   20,
+   985,
+   535
+  ],
+  "fig": "11.32",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   886,
+   148
+  ],
+  "stored": true
  },
  "ch11-leg-2": {
   "fig": "11.32",
@@ -272,11 +1380,67 @@
    370
   ]
  },
+ "ch11-leg-7": {
+  "crop": [
+   140,
+   20,
+   335,
+   535
+  ],
+  "fig": "11.32",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   206,
+   193
+  ],
+  "stored": true
+ },
+ "ch11-leg-8": {
+  "crop": [
+   140,
+   20,
+   335,
+   535
+  ],
+  "fig": "11.32",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   218,
+   279
+  ],
+  "stored": true
+ },
+ "ch11-leg-9": {
+  "crop": [
+   795,
+   20,
+   985,
+   535
+  ],
+  "fig": "11.32",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   902,
+   260
+  ],
+  "stored": true
+ },
  "ch11-resp-5": {
   "fig": "11.14",
   "point": [
    200,
    214
+  ]
+ },
+ "ch11-resp-8": {
+  "fig": "11.5",
+  "kind": "circle",
+  "point": [
+   380,
+   1320
   ]
  },
  "ch11-sh-1": {
@@ -412,6 +1576,4211 @@
    330
   ]
  },
+ "ch12-cell-1": {
+  "crop": [
+   0,
+   10,
+   712,
+   470
+  ],
+  "fig": "12.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   291,
+   116
+  ],
+  "stored": true
+ },
+ "ch12-cell-10": {
+  "crop": [
+   0,
+   0,
+   784,
+   497
+  ],
+  "fig": "12.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   588,
+   85
+  ],
+  "stored": true
+ },
+ "ch12-cell-11": {
+  "crop": [
+   0,
+   0,
+   784,
+   497
+  ],
+  "fig": "12.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   170,
+   175
+  ],
+  "stored": true
+ },
+ "ch12-cell-13": {
+  "crop": [
+   0,
+   10,
+   712,
+   470
+  ],
+  "fig": "12.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   594,
+   181
+  ],
+  "stored": true
+ },
+ "ch12-cell-2": {
+  "crop": [
+   0,
+   10,
+   712,
+   470
+  ],
+  "fig": "12.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   200,
+   191
+  ],
+  "stored": true
+ },
+ "ch12-cell-3": {
+  "crop": [
+   0,
+   10,
+   712,
+   470
+  ],
+  "fig": "12.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   360,
+   172
+  ],
+  "stored": true
+ },
+ "ch12-cell-4": {
+  "fig": "12.26",
+  "kind": "circle",
+  "point": [
+   432,
+   135
+  ]
+ },
+ "ch12-cell-6": {
+  "crop": [
+   0,
+   10,
+   712,
+   470
+  ],
+  "fig": "12.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   584,
+   388
+  ],
+  "stored": true
+ },
+ "ch12-cell-7": {
+  "fig": "12.13",
+  "kind": "circle",
+  "point": [
+   1203,
+   170
+  ]
+ },
+ "ch12-cell-8": {
+  "crop": [
+   0,
+   10,
+   712,
+   470
+  ],
+  "fig": "12.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   591,
+   319
+  ],
+  "stored": true
+ },
+ "ch12-cell-9": {
+  "crop": [
+   0,
+   0,
+   784,
+   497
+  ],
+  "fig": "12.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   366,
+   378
+  ],
+  "stored": true
+ },
+ "ch13-cn-0": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   510,
+   120
+  ]
+ },
+ "ch13-cn-1": {
+  "crop": [
+   205,
+   0,
+   665,
+   550
+  ],
+  "fig": "13.23",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   456,
+   213
+  ],
+  "stored": true
+ },
+ "ch13-cn-10": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   487,
+   594
+  ]
+ },
+ "ch13-cn-11": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   495,
+   528
+  ]
+ },
+ "ch13-cn-2": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   518,
+   342
+  ]
+ },
+ "ch13-cn-3": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   494,
+   350
+  ]
+ },
+ "ch13-cn-4": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   608,
+   408
+  ]
+ },
+ "ch13-cn-5": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   517,
+   447
+  ]
+ },
+ "ch13-cn-6": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   603,
+   461
+  ]
+ },
+ "ch13-cn-7": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   476,
+   474
+  ]
+ },
+ "ch13-cn-8": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   617,
+   509
+  ]
+ },
+ "ch13-cn-9": {
+  "fig": "13.23",
+  "kind": "circle",
+  "point": [
+   621,
+   535
+  ]
+ },
+ "ch13-cns-1": {
+  "crop": [
+   205,
+   60,
+   725,
+   500
+  ],
+  "fig": "13.17",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   542,
+   350
+  ],
+  "stored": true
+ },
+ "ch13-cns-10": {
+  "crop": [
+   60,
+   85,
+   545,
+   600
+  ],
+  "fig": "13.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   369,
+   128
+  ],
+  "stored": true
+ },
+ "ch13-cns-11": {
+  "crop": [
+   60,
+   85,
+   545,
+   600
+  ],
+  "fig": "13.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   325,
+   136
+  ],
+  "stored": true
+ },
+ "ch13-cns-12": {
+  "crop": [
+   60,
+   85,
+   545,
+   600
+  ],
+  "fig": "13.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   366,
+   160
+  ],
+  "stored": true
+ },
+ "ch13-cns-17": {
+  "crop": [
+   205,
+   0,
+   665,
+   550
+  ],
+  "fig": "13.23",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   432,
+   330
+  ],
+  "stored": true
+ },
+ "ch13-cns-3": {
+  "crop": [
+   60,
+   85,
+   545,
+   600
+  ],
+  "fig": "13.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   377,
+   271
+  ],
+  "stored": true
+ },
+ "ch13-cns-5": {
+  "fig": "13.6",
+  "kind": "circle",
+  "point": [
+   335,
+   242
+  ]
+ },
+ "ch13-cns-7": {
+  "fig": "13.7",
+  "point": [
+   485,
+   210
+  ]
+ },
+ "ch13-cns-8": {
+  "fig": "13.7",
+  "point": [
+   407,
+   413
+  ]
+ },
+ "ch13-cns-9": {
+  "fig": "13.7",
+  "point": [
+   577,
+   373
+  ]
+ },
+ "ch13-csf-0": {
+  "crop": [
+   205,
+   60,
+   725,
+   500
+  ],
+  "fig": "13.17",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   607,
+   180
+  ],
+  "stored": true
+ },
+ "ch13-csf-10": {
+  "crop": [
+   170,
+   20,
+   815,
+   660
+  ],
+  "fig": "13.18",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   587,
+   442
+  ],
+  "stored": true
+ },
+ "ch13-csf-11": {
+  "crop": [
+   170,
+   20,
+   815,
+   660
+  ],
+  "fig": "13.18",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   548,
+   374
+  ],
+  "stored": true
+ },
+ "ch13-csf-13": {
+  "crop": [
+   205,
+   60,
+   725,
+   500
+  ],
+  "fig": "13.17",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   468,
+   164
+  ],
+  "stored": true
+ },
+ "ch13-csf-6": {
+  "crop": [
+   170,
+   20,
+   815,
+   660
+  ],
+  "fig": "13.18",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   709,
+   176
+  ],
+  "stored": true
+ },
+ "ch13-csf-9": {
+  "crop": [
+   170,
+   20,
+   815,
+   660
+  ],
+  "fig": "13.18",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   435,
+   335
+  ],
+  "stored": true
+ },
+ "ch13-pns-11": {
+  "crop": [
+   160,
+   820,
+   660,
+   1332
+  ],
+  "fig": "13.24",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   372,
+   905
+  ],
+  "stored": true
+ },
+ "ch13-pns-14": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch13-pns-21": {
+  "crop": [
+   160,
+   820,
+   660,
+   1332
+  ],
+  "fig": "13.24",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   214,
+   1240
+  ],
+  "stored": true
+ },
+ "ch13-pns-22": {
+  "crop": [
+   160,
+   820,
+   660,
+   1332
+  ],
+  "fig": "13.24",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   247,
+   1282
+  ],
+  "stored": true
+ },
+ "ch13-pns-9": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch14-spec-10": {
+  "crop": [
+   90,
+   30,
+   605,
+   440
+  ],
+  "fig": "14.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   503,
+   186
+  ],
+  "stored": true
+ },
+ "ch14-spec-12": {
+  "fig": "14.15",
+  "kind": "circle",
+  "point": [
+   775,
+   350
+  ]
+ },
+ "ch14-spec-13": {
+  "fig": "14.15",
+  "point": [
+   742,
+   332
+  ]
+ },
+ "ch14-spec-14": {
+  "crop": [
+   185,
+   72,
+   660,
+   540
+  ],
+  "fig": "14.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   352,
+   219
+  ],
+  "stored": true
+ },
+ "ch14-spec-15": {
+  "crop": [
+   180,
+   318,
+   700,
+   436
+  ],
+  "fig": "14.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   474,
+   384
+  ],
+  "stored": true
+ },
+ "ch14-spec-17": {
+  "crop": [
+   185,
+   72,
+   660,
+   540
+  ],
+  "fig": "14.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   289,
+   317
+  ],
+  "stored": true
+ },
+ "ch14-spec-18": {
+  "crop": [
+   185,
+   72,
+   660,
+   540
+  ],
+  "fig": "14.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   304,
+   365
+  ],
+  "stored": true
+ },
+ "ch14-spec-19": {
+  "crop": [
+   185,
+   72,
+   660,
+   540
+  ],
+  "fig": "14.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   352,
+   154
+  ],
+  "stored": true
+ },
+ "ch14-spec-20": {
+  "crop": [
+   185,
+   72,
+   660,
+   540
+  ],
+  "fig": "14.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   627,
+   304
+  ],
+  "stored": true
+ },
+ "ch14-spec-21": {
+  "crop": [
+   90,
+   30,
+   605,
+   440
+  ],
+  "fig": "14.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   525,
+   353
+  ],
+  "stored": true
+ },
+ "ch14-spec-4": {
+  "crop": [
+   65,
+   110,
+   380,
+   420
+  ],
+  "fig": "14.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   261,
+   170
+  ],
+  "stored": true
+ },
+ "ch14-spec-8": {
+  "crop": [
+   90,
+   30,
+   605,
+   440
+  ],
+  "fig": "14.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   437,
+   234
+  ],
+  "stored": true
+ },
+ "ch18-wbc-12": {
+  "crop": [
+   0,
+   95,
+   260,
+   540
+  ],
+  "fig": "18.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   82,
+   488
+  ],
+  "stored": true
+ },
+ "ch18-wbc-13": {
+  "crop": [
+   0,
+   95,
+   260,
+   540
+  ],
+  "fig": "18.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   78,
+   365
+  ],
+  "stored": true
+ },
+ "ch18-wbc-3": {
+  "crop": [
+   0,
+   10,
+   712,
+   198
+  ],
+  "fig": "18.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   98,
+   105
+  ],
+  "stored": true
+ },
+ "ch18-wbc-4": {
+  "crop": [
+   0,
+   10,
+   712,
+   198
+  ],
+  "fig": "18.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   345,
+   103
+  ],
+  "stored": true
+ },
+ "ch18-wbc-5": {
+  "crop": [
+   0,
+   10,
+   712,
+   198
+  ],
+  "fig": "18.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   600,
+   105
+  ],
+  "stored": true
+ },
+ "ch18-wbc-6": {
+  "cover": [
+   [
+    679,
+    606,
+    820,
+    676
+   ],
+   [
+    885,
+    606,
+    1035,
+    636
+   ],
+   [
+    795,
+    454,
+    908,
+    479
+   ],
+   [
+    838,
+    734,
+    1090,
+    762
+   ],
+   [
+    185,
+    558,
+    292,
+    585
+   ],
+   [
+    168,
+    454,
+    300,
+    479
+   ],
+   [
+    376,
+    454,
+    470,
+    479
+   ],
+   [
+    565,
+    454,
+    655,
+    479
+   ],
+   [
+    150,
+    696,
+    680,
+    722
+   ]
+  ],
+  "crop": [
+   679,
+   470,
+   1104,
+   768
+  ],
+  "fig": "18.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   959,
+   573
+  ],
+  "stored": true
+ },
+ "ch18-wbc-7": {
+  "crop": [
+   420,
+   20,
+   845,
+   398
+  ],
+  "fig": "18.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   480,
+   213
+  ],
+  "stored": true
+ },
+ "ch19-anat-1": {
+  "crop": [
+   128,
+   248,
+   616,
+   816
+  ],
+  "fig": "19.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   468,
+   573
+  ],
+  "stored": true
+ },
+ "ch19-anat-10": {
+  "crop": [
+   220,
+   18,
+   635,
+   525
+  ],
+  "fig": "19.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   494,
+   424
+  ],
+  "stored": true
+ },
+ "ch19-anat-11": {
+  "crop": [
+   220,
+   18,
+   635,
+   525
+  ],
+  "fig": "19.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   341,
+   347
+  ],
+  "stored": true
+ },
+ "ch19-anat-13": {
+  "fig": "19.4",
+  "kind": "circle",
+  "point": [
+   805,
+   242
+  ]
+ },
+ "ch19-anat-18": {
+  "crop": [
+   220,
+   18,
+   635,
+   525
+  ],
+  "fig": "19.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   395,
+   82
+  ],
+  "stored": true
+ },
+ "ch19-anat-19": {
+  "crop": [
+   220,
+   18,
+   635,
+   525
+  ],
+  "fig": "19.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   323,
+   96
+  ],
+  "stored": true
+ },
+ "ch19-anat-2": {
+  "fig": "19.5",
+  "point": [
+   762,
+   445
+  ]
+ },
+ "ch19-anat-21": {
+  "crop": [
+   370,
+   24,
+   682,
+   458
+  ],
+  "fig": "19.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   583,
+   361
+  ],
+  "stored": true
+ },
+ "ch19-anat-22": {
+  "crop": [
+   385,
+   468,
+   675,
+   905
+  ],
+  "fig": "19.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   530,
+   686
+  ],
+  "stored": true
+ },
+ "ch19-anat-24": {
+  "crop": [
+   220,
+   18,
+   635,
+   525
+  ],
+  "fig": "19.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   358,
+   278
+  ],
+  "stored": true
+ },
+ "ch19-anat-4": {
+  "crop": [
+   220,
+   18,
+   635,
+   525
+  ],
+  "fig": "19.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   590,
+   467
+  ],
+  "stored": true
+ },
+ "ch19-anat-8": {
+  "crop": [
+   220,
+   18,
+   635,
+   525
+  ],
+  "fig": "19.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   518,
+   202
+  ],
+  "stored": true
+ },
+ "ch19-anat-9": {
+  "crop": [
+   220,
+   18,
+   635,
+   525
+  ],
+  "fig": "19.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   542,
+   357
+  ],
+  "stored": true
+ },
+ "ch19-cond-0": {
+  "crop": [
+   293,
+   66,
+   745,
+   566
+  ],
+  "fig": "19.18",
+  "keep": [
+   [
+    300,
+    150,
+    700,
+    560
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   353,
+   258
+  ],
+  "stored": true
+ },
+ "ch19-cond-1": {
+  "crop": [
+   293,
+   66,
+   745,
+   566
+  ],
+  "fig": "19.18",
+  "keep": [
+   [
+    300,
+    150,
+    700,
+    560
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   420,
+   328
+  ],
+  "stored": true
+ },
+ "ch19-cond-2": {
+  "crop": [
+   293,
+   66,
+   745,
+   566
+  ],
+  "fig": "19.18",
+  "keep": [
+   [
+    300,
+    150,
+    700,
+    560
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   492,
+   350
+  ],
+  "stored": true
+ },
+ "ch19-cond-3": {
+  "crop": [
+   293,
+   66,
+   745,
+   566
+  ],
+  "fig": "19.18",
+  "keep": [
+   [
+    300,
+    150,
+    700,
+    560
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   542,
+   428
+  ],
+  "stored": true
+ },
+ "ch19-cond-4": {
+  "crop": [
+   293,
+   66,
+   745,
+   566
+  ],
+  "fig": "19.18",
+  "keep": [
+   [
+    300,
+    150,
+    700,
+    560
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   682,
+   475
+  ],
+  "stored": true
+ },
+ "ch19-cond-6": {
+  "crop": [
+   60,
+   198,
+   738,
+   522
+  ],
+  "fig": "19.23",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   116,
+   394
+  ],
+  "stored": true
+ },
+ "ch19-cond-8": {
+  "crop": [
+   60,
+   198,
+   738,
+   522
+  ],
+  "fig": "19.23",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   305,
+   394
+  ],
+  "stored": true
+ },
+ "ch20-art-0": {
+  "crop": [
+   195,
+   28,
+   505,
+   720
+  ],
+  "fig": "20.25",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   312,
+   378
+  ],
+  "stored": true
+ },
+ "ch20-art-1": {
+  "crop": [
+   195,
+   28,
+   505,
+   720
+  ],
+  "fig": "20.25",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   384,
+   287
+  ],
+  "stored": true
+ },
+ "ch20-art-10": {
+  "crop": [
+   225,
+   8,
+   600,
+   900
+  ],
+  "fig": "20.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   290,
+   408
+  ],
+  "stored": true
+ },
+ "ch20-art-15": {
+  "crop": [
+   245,
+   258,
+   606,
+   812
+  ],
+  "fig": "20.28",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   475,
+   486
+  ],
+  "stored": true
+ },
+ "ch20-art-16": {
+  "crop": [
+   245,
+   258,
+   606,
+   812
+  ],
+  "fig": "20.28",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   474,
+   607
+  ],
+  "stored": true
+ },
+ "ch20-art-17": {
+  "crop": [
+   245,
+   258,
+   606,
+   812
+  ],
+  "fig": "20.28",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   412,
+   484
+  ],
+  "stored": true
+ },
+ "ch20-art-18": {
+  "crop": [
+   125,
+   38,
+   345,
+   772
+  ],
+  "fig": "20.33",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   271,
+   75
+  ],
+  "stored": true
+ },
+ "ch20-art-19": {
+  "crop": [
+   125,
+   38,
+   345,
+   772
+  ],
+  "fig": "20.33",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   243,
+   296
+  ],
+  "stored": true
+ },
+ "ch20-art-2": {
+  "crop": [
+   195,
+   28,
+   505,
+   720
+  ],
+  "fig": "20.25",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   328,
+   209
+  ],
+  "stored": true
+ },
+ "ch20-art-20": {
+  "crop": [
+   615,
+   38,
+   810,
+   772
+  ],
+  "fig": "20.33",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   696,
+   413
+  ],
+  "stored": true
+ },
+ "ch20-art-21": {
+  "crop": [
+   125,
+   38,
+   345,
+   772
+  ],
+  "fig": "20.33",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   246,
+   655
+  ],
+  "stored": true
+ },
+ "ch20-art-3": {
+  "crop": [
+   225,
+   8,
+   600,
+   900
+  ],
+  "fig": "20.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   450,
+   133
+  ],
+  "stored": true
+ },
+ "ch20-art-4": {
+  "crop": [
+   130,
+   20,
+   620,
+   845
+  ],
+  "fig": "20.26",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   349,
+   419
+  ],
+  "stored": true
+ },
+ "ch20-art-5": {
+  "crop": [
+   130,
+   20,
+   620,
+   845
+  ],
+  "fig": "20.26",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   375,
+   505
+  ],
+  "stored": true
+ },
+ "ch20-art-6": {
+  "crop": [
+   195,
+   28,
+   505,
+   720
+  ],
+  "fig": "20.25",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   447,
+   159
+  ],
+  "stored": true
+ },
+ "ch20-art-7": {
+  "crop": [
+   130,
+   20,
+   620,
+   845
+  ],
+  "fig": "20.26",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   329,
+   537
+  ],
+  "stored": true
+ },
+ "ch20-art-8": {
+  "crop": [
+   200,
+   40,
+   532,
+   505
+  ],
+  "fig": "20.31",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   399,
+   144
+  ],
+  "stored": true
+ },
+ "ch20-str-1": {
+  "cover": [
+   [
+    20,
+    20,
+    75,
+    62
+   ],
+   [
+    392,
+    20,
+    472,
+    62
+   ],
+   [
+    705,
+    24,
+    775,
+    46
+   ],
+   [
+    240,
+    20,
+    330,
+    140
+   ],
+   [
+    595,
+    30,
+    660,
+    140
+   ],
+   [
+    905,
+    40,
+    1018,
+    170
+   ]
+  ],
+  "crop": [
+   680,
+   20,
+   915,
+   271
+  ],
+  "fig": "20.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   752,
+   180
+  ],
+  "stored": true
+ },
+ "ch20-str-10": {
+  "cover": [
+   [
+    20,
+    20,
+    75,
+    62
+   ],
+   [
+    392,
+    20,
+    472,
+    62
+   ],
+   [
+    705,
+    24,
+    775,
+    46
+   ],
+   [
+    240,
+    20,
+    330,
+    140
+   ],
+   [
+    595,
+    30,
+    660,
+    140
+   ],
+   [
+    905,
+    40,
+    1018,
+    170
+   ]
+  ],
+  "crop": [
+   340,
+   30,
+   580,
+   271
+  ],
+  "fig": "20.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   454,
+   157
+  ],
+  "stored": true
+ },
+ "ch20-str-11": {
+  "crop": [
+   160,
+   60,
+   928,
+   318
+  ],
+  "fig": "20.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   236,
+   200
+  ],
+  "stored": true
+ },
+ "ch20-str-12": {
+  "crop": [
+   160,
+   60,
+   928,
+   318
+  ],
+  "fig": "20.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   485,
+   178
+  ],
+  "stored": true
+ },
+ "ch20-str-13": {
+  "crop": [
+   160,
+   60,
+   928,
+   318
+  ],
+  "fig": "20.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   700,
+   200
+  ],
+  "stored": true
+ },
+ "ch20-str-14": {
+  "crop": [
+   205,
+   40,
+   745,
+   524
+  ],
+  "fig": "20.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   317,
+   196
+  ],
+  "stored": true
+ },
+ "ch20-str-15": {
+  "crop": [
+   60,
+   358,
+   718,
+   624
+  ],
+  "fig": "20.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   653,
+   485
+  ],
+  "stored": true
+ },
+ "ch20-str-2": {
+  "crop": [
+   205,
+   40,
+   745,
+   524
+  ],
+  "fig": "20.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   546,
+   97
+  ],
+  "stored": true
+ },
+ "ch20-str-3": {
+  "crop": [
+   205,
+   40,
+   745,
+   524
+  ],
+  "fig": "20.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   690,
+   139
+  ],
+  "stored": true
+ },
+ "ch20-str-5": {
+  "fig": "20.7",
+  "kind": "circle",
+  "point": [
+   385,
+   141
+  ]
+ },
+ "ch20-str-6": {
+  "cover": [
+   [
+    20,
+    20,
+    75,
+    62
+   ],
+   [
+    392,
+    20,
+    472,
+    62
+   ],
+   [
+    705,
+    24,
+    775,
+    46
+   ],
+   [
+    240,
+    20,
+    330,
+    140
+   ],
+   [
+    595,
+    30,
+    660,
+    140
+   ],
+   [
+    905,
+    40,
+    1018,
+    170
+   ]
+  ],
+  "crop": [
+   0,
+   30,
+   250,
+   271
+  ],
+  "fig": "20.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   160,
+   85
+  ],
+  "stored": true
+ },
+ "ch20-str-7": {
+  "fig": "20.7",
+  "point": [
+   385,
+   70
+  ]
+ },
+ "ch20-str-8": {
+  "fig": "20.3",
+  "kind": "circle",
+  "point": [
+   180,
+   468
+  ]
+ },
+ "ch20-str-9": {
+  "cover": [
+   [
+    20,
+    20,
+    75,
+    62
+   ],
+   [
+    392,
+    20,
+    472,
+    62
+   ],
+   [
+    705,
+    24,
+    775,
+    46
+   ],
+   [
+    240,
+    20,
+    330,
+    140
+   ],
+   [
+    595,
+    30,
+    660,
+    140
+   ],
+   [
+    905,
+    40,
+    1018,
+    170
+   ]
+  ],
+  "crop": [
+   0,
+   30,
+   250,
+   271
+  ],
+  "fig": "20.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   117,
+   157
+  ],
+  "stored": true
+ },
+ "ch20-vein-11": {
+  "crop": [
+   215,
+   55,
+   690,
+   785
+  ],
+  "fig": "20.36",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   412,
+   415
+  ],
+  "stored": true
+ },
+ "ch20-vein-12": {
+  "crop": [
+   215,
+   55,
+   690,
+   785
+  ],
+  "fig": "20.36",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   384,
+   496
+  ],
+  "stored": true
+ },
+ "ch20-vein-13": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch20-vein-14": {
+  "crop": [
+   100,
+   25,
+   300,
+   780
+  ],
+  "fig": "20.41",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   206,
+   276
+  ],
+  "stored": true
+ },
+ "ch20-vein-2": {
+  "crop": [
+   230,
+   20,
+   700,
+   645
+  ],
+  "fig": "20.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   445,
+   130
+  ],
+  "stored": true
+ },
+ "ch20-vein-5": {
+  "crop": [
+   215,
+   55,
+   690,
+   785
+  ],
+  "fig": "20.36",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   436,
+   174
+  ],
+  "stored": true
+ },
+ "ch20-vein-6": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch20-vein-7": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch20-vein-8": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch21-lym-1": {
+  "cover": [
+   [
+    383,
+    358,
+    466,
+    398
+   ],
+   [
+    437,
+    94,
+    530,
+    116
+   ]
+  ],
+  "crop": [
+   28,
+   62,
+   460,
+   395
+  ],
+  "fig": "21.3",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   243,
+   161
+  ],
+  "stored": true
+ },
+ "ch21-lym-10": {
+  "crop": [
+   540,
+   68,
+   916,
+   352
+  ],
+  "fig": "21.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   583,
+   164
+  ],
+  "stored": true
+ },
+ "ch21-lym-11": {
+  "crop": [
+   540,
+   68,
+   916,
+   352
+  ],
+  "fig": "21.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   628,
+   239
+  ],
+  "stored": true
+ },
+ "ch21-lym-12": {
+  "cover": [
+   [
+    98,
+    248,
+    160,
+    284
+   ]
+  ],
+  "crop": [
+   100,
+   38,
+   435,
+   482
+  ],
+  "fig": "21.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   240,
+   198
+  ],
+  "stored": true
+ },
+ "ch21-lym-14": {
+  "crop": [
+   199,
+   14,
+   722,
+   597
+  ],
+  "fig": "21.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   508,
+   137
+  ],
+  "stored": true
+ },
+ "ch21-lym-2": {
+  "crop": [
+   388,
+   10,
+   690,
+   392
+  ],
+  "fig": "23.19",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   472,
+   117
+  ],
+  "stored": true
+ },
+ "ch21-lym-4": {
+  "cover": [
+   [
+    98,
+    248,
+    160,
+    284
+   ]
+  ],
+  "crop": [
+   100,
+   38,
+   435,
+   482
+  ],
+  "fig": "21.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   242,
+   255
+  ],
+  "stored": true
+ },
+ "ch21-lym-6": {
+  "cover": [
+   [
+    98,
+    248,
+    160,
+    284
+   ]
+  ],
+  "crop": [
+   100,
+   38,
+   435,
+   482
+  ],
+  "fig": "21.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   367,
+   319
+  ],
+  "stored": true
+ },
+ "ch21-lym-9": {
+  "crop": [
+   260,
+   48,
+   452,
+   352
+  ],
+  "fig": "21.9",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   364,
+   150
+  ],
+  "stored": true
+ },
+ "ch22-anat-11": {
+  "crop": [
+   190,
+   22,
+   648,
+   482
+  ],
+  "fig": "22.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   490,
+   223
+  ],
+  "stored": true
+ },
+ "ch22-anat-14": {
+  "crop": [
+   150,
+   20,
+   640,
+   650
+  ],
+  "fig": "22.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   388,
+   403
+  ],
+  "stored": true
+ },
+ "ch22-anat-16": {
+  "cover": [
+   [
+    348,
+    590,
+    424,
+    632
+   ],
+   [
+    270,
+    672,
+    350,
+    714
+   ]
+  ],
+  "crop": [
+   127,
+   18,
+   710,
+   736
+  ],
+  "fig": "22.10",
+  "keep": [
+   [
+    180,
+    250,
+    700,
+    736
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   369,
+   104
+  ],
+  "stored": true
+ },
+ "ch22-anat-17": {
+  "cover": [
+   [
+    348,
+    590,
+    424,
+    632
+   ],
+   [
+    270,
+    672,
+    350,
+    714
+   ]
+  ],
+  "crop": [
+   127,
+   18,
+   710,
+   736
+  ],
+  "fig": "22.10",
+  "keep": [
+   [
+    180,
+    250,
+    700,
+    736
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   347,
+   362
+  ],
+  "stored": true
+ },
+ "ch22-anat-19": {
+  "fig": "22.11",
+  "kind": "circle",
+  "point": [
+   268,
+   532
+  ]
+ },
+ "ch22-anat-20": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch22-anat-21": {
+  "fig": "22.11",
+  "point": [
+   102,
+   500
+  ]
+ },
+ "ch22-anat-23": {
+  "cover": [
+   [
+    80,
+    440,
+    178,
+    460
+   ]
+  ],
+  "crop": [
+   5,
+   300,
+   245,
+   525
+  ],
+  "fig": "22.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   207,
+   401
+  ],
+  "stored": true
+ },
+ "ch22-anat-4": {
+  "crop": [
+   150,
+   20,
+   640,
+   650
+  ],
+  "fig": "22.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   359,
+   209
+  ],
+  "stored": true
+ },
+ "ch22-anat-5": {
+  "crop": [
+   110,
+   8,
+   720,
+   600
+  ],
+  "fig": "22.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   401,
+   177
+  ],
+  "stored": true
+ },
+ "ch22-anat-6": {
+  "crop": [
+   110,
+   8,
+   720,
+   600
+  ],
+  "fig": "22.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   429,
+   272
+  ],
+  "stored": true
+ },
+ "ch22-anat-7": {
+  "crop": [
+   110,
+   8,
+   720,
+   600
+  ],
+  "fig": "22.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   446,
+   381
+  ],
+  "stored": true
+ },
+ "ch22-anat-8": {
+  "crop": [
+   150,
+   20,
+   640,
+   650
+  ],
+  "fig": "22.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   356,
+   279
+  ],
+  "stored": true
+ },
+ "ch23-acc-0": {
+  "crop": [
+   225,
+   490,
+   735,
+   1060
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   325,
+   575
+  ],
+  "stored": true
+ },
+ "ch23-acc-10": {
+  "crop": [
+   225,
+   490,
+   735,
+   1060
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   433,
+   712
+  ],
+  "stored": true
+ },
+ "ch23-acc-7": {
+  "crop": [
+   225,
+   490,
+   735,
+   1060
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   350,
+   646
+  ],
+  "stored": true
+ },
+ "ch23-acc-8": {
+  "fig": "23.24",
+  "kind": "circle",
+  "point": [
+   452,
+   695
+  ]
+ },
+ "ch23-int-10": {
+  "fig": "23.2",
+  "kind": "circle",
+  "point": [
+   382,
+   1018
+  ]
+ },
+ "ch23-int-14": {
+  "crop": [
+   225,
+   490,
+   735,
+   1060
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   433,
+   1017
+  ],
+  "stored": true
+ },
+ "ch23-int-15": {
+  "fig": "23.21",
+  "point": [
+   400,
+   520
+  ]
+ },
+ "ch23-int-16": {
+  "crop": [
+   10,
+   20,
+   360,
+   650
+  ],
+  "fig": "23.23",
+  "keep": [
+   [
+    20,
+    20,
+    360,
+    650
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   271,
+   353
+  ],
+  "stored": true
+ },
+ "ch23-int-17": {
+  "crop": [
+   10,
+   20,
+   360,
+   650
+  ],
+  "fig": "23.23",
+  "keep": [
+   [
+    20,
+    20,
+    360,
+    650
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   220,
+   553
+  ],
+  "stored": true
+ },
+ "ch23-int-4": {
+  "crop": [
+   388,
+   10,
+   690,
+   392
+  ],
+  "fig": "23.19",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   452,
+   34
+  ],
+  "stored": true
+ },
+ "ch23-int-5": {
+  "crop": [
+   853,
+   47,
+   1004,
+   330
+  ],
+  "fig": "23.19",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   928,
+   125
+  ],
+  "stored": true
+ },
+ "ch23-int-6": {
+  "crop": [
+   388,
+   10,
+   690,
+   392
+  ],
+  "fig": "23.19",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   540,
+   231
+  ],
+  "stored": true
+ },
+ "ch23-int-8": {
+  "crop": [
+   225,
+   490,
+   735,
+   1060
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   329,
+   938
+  ],
+  "stored": true
+ },
+ "ch23-int-9": {
+  "fig": "23.21",
+  "kind": "circle",
+  "point": [
+   320,
+   408
+  ]
+ },
+ "ch23-mouth-0": {
+  "crop": [
+   250,
+   95,
+   580,
+   335
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   383,
+   202
+  ],
+  "stored": true
+ },
+ "ch23-mouth-1": {
+  "fig": "23.12",
+  "kind": "circle",
+  "point": [
+   335,
+   172
+  ]
+ },
+ "ch23-mouth-14": {
+  "fig": "23.10",
+  "point": [
+   270,
+   78
+  ]
+ },
+ "ch23-mouth-15": {
+  "fig": "23.10",
+  "point": [
+   372,
+   103
+  ]
+ },
+ "ch23-mouth-16": {
+  "fig": "23.10",
+  "point": [
+   432,
+   247
+  ]
+ },
+ "ch23-mouth-18": {
+  "crop": [
+   250,
+   95,
+   735,
+   700
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   450,
+   460
+  ],
+  "stored": true
+ },
+ "ch23-mouth-2": {
+  "fig": "23.12",
+  "kind": "circle",
+  "point": [
+   452,
+   162
+  ]
+ },
+ "ch23-mouth-3": {
+  "fig": "23.12",
+  "kind": "circle",
+  "point": [
+   490,
+   204
+  ]
+ },
+ "ch23-mouth-4": {
+  "crop": [
+   250,
+   95,
+   580,
+   335
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   354,
+   229
+  ],
+  "stored": true
+ },
+ "ch23-mouth-5": {
+  "crop": [
+   250,
+   95,
+   580,
+   335
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   412,
+   271
+  ],
+  "stored": true
+ },
+ "ch23-mouth-6": {
+  "crop": [
+   250,
+   95,
+   580,
+   335
+  ],
+  "fig": "23.2",
+  "keep": [
+   [
+    280,
+    560,
+    700,
+    1050
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   458,
+   207
+  ],
+  "stored": true
+ },
+ "ch23-mouth-7": {
+  "fig": "23.2",
+  "point": [
+   520,
+   340
+  ]
+ },
+ "ch23-stom-2": {
+  "crop": [
+   110,
+   18,
+   766,
+   595
+  ],
+  "fig": "23.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   600,
+   230
+  ],
+  "stored": true
+ },
+ "ch23-stom-4": {
+  "crop": [
+   110,
+   18,
+   766,
+   595
+  ],
+  "fig": "23.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   245,
+   415
+  ],
+  "stored": true
+ },
+ "ch23-stom-5": {
+  "fig": "23.15",
+  "kind": "circle",
+  "point": [
+   573,
+   543
+  ]
+ },
+ "ch23-stom-7": {
+  "fig": "23.16",
+  "point": [
+   948,
+   106
+  ]
+ },
+ "ch23-stom-8": {
+  "fig": "23.16",
+  "kind": "circle",
+  "point": [
+   942,
+   297
+  ]
+ },
+ "ch25-anat-1": {
+  "fig": "25.8",
+  "kind": "circle",
+  "point": [
+   632,
+   508
+  ]
+ },
+ "ch25-anat-10": {
+  "fig": "25.8",
+  "kind": "circle",
+  "point": [
+   545,
+   330
+  ]
+ },
+ "ch25-anat-11": {
+  "crop": [
+   125,
+   65,
+   416,
+   356
+  ],
+  "fig": "25.3",
+  "keep": [
+   [
+    135,
+    80,
+    330,
+    330
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   268,
+   116
+  ],
+  "stored": true
+ },
+ "ch25-anat-12": {
+  "crop": [
+   125,
+   65,
+   416,
+   356
+  ],
+  "fig": "25.3",
+  "keep": [
+   [
+    135,
+    80,
+    330,
+    330
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   216,
+   216
+  ],
+  "stored": true
+ },
+ "ch25-anat-14": {
+  "crop": [
+   112,
+   20,
+   465,
+   495
+  ],
+  "fig": "25.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   300,
+   288
+  ],
+  "stored": true
+ },
+ "ch25-anat-15": {
+  "crop": [
+   125,
+   65,
+   416,
+   356
+  ],
+  "fig": "25.3",
+  "keep": [
+   [
+    135,
+    80,
+    330,
+    330
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   232,
+   260
+  ],
+  "stored": true
+ },
+ "ch25-anat-16": {
+  "crop": [
+   112,
+   20,
+   465,
+   495
+  ],
+  "fig": "25.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   286,
+   351
+  ],
+  "stored": true
+ },
+ "ch25-anat-17": {
+  "crop": [
+   112,
+   20,
+   465,
+   495
+  ],
+  "fig": "25.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   264,
+   421
+  ],
+  "stored": true
+ },
+ "ch25-anat-4": {
+  "fig": "25.8",
+  "point": [
+   790,
+   343
+  ]
+ },
+ "ch25-anat-6": {
+  "fig": "25.8",
+  "point": [
+   667,
+   371
+  ]
+ },
+ "ch25-anat-7": {
+  "fig": "25.8",
+  "point": [
+   690,
+   184
+  ]
+ },
+ "ch25-anat-8": {
+  "fig": "25.8",
+  "point": [
+   680,
+   232
+  ]
+ },
+ "ch25-anat-9": {
+  "fig": "25.8",
+  "point": [
+   655,
+   272
+  ]
+ },
+ "ch25-neph-16": {
+  "crop": [
+   215,
+   36,
+   980,
+   566
+  ],
+  "fig": "25.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   368,
+   286
+  ],
+  "stored": true
+ },
+ "ch25-neph-17": {
+  "crop": [
+   215,
+   36,
+   980,
+   566
+  ],
+  "fig": "25.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   388,
+   352
+  ],
+  "stored": true
+ },
+ "ch25-neph-4": {
+  "crop": [
+   215,
+   36,
+   980,
+   566
+  ],
+  "fig": "25.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   536,
+   171
+  ],
+  "stored": true
+ },
+ "ch25-neph-5": {
+  "crop": [
+   215,
+   36,
+   980,
+   566
+  ],
+  "fig": "25.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   429,
+   466
+  ],
+  "stored": true
+ },
+ "ch25-neph-6": {
+  "crop": [
+   215,
+   36,
+   980,
+   566
+  ],
+  "fig": "25.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   382,
+   145
+  ],
+  "stored": true
+ },
+ "ch25-neph-7": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch27-fem-0": {
+  "cover": [
+   [
+    764,
+    442,
+    822,
+    465
+   ]
+  ],
+  "crop": [
+   365,
+   115,
+   870,
+   495
+  ],
+  "fig": "27.14",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   783,
+   235
+  ],
+  "stored": true
+ },
+ "ch27-fem-1": {
+  "crop": [
+   722,
+   545,
+   895,
+   715
+  ],
+  "fig": "27.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   800,
+   630
+  ],
+  "stored": true
+ },
+ "ch27-fem-10": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch27-fem-15": {
+  "fig": "27.10",
+  "kind": "circle",
+  "point": [
+   965,
+   176
+  ]
+ },
+ "ch27-fem-2": {
+  "cover": [
+   [
+    764,
+    442,
+    822,
+    465
+   ]
+  ],
+  "crop": [
+   365,
+   115,
+   870,
+   495
+  ],
+  "fig": "27.14",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   564,
+   180
+  ],
+  "stored": true
+ },
+ "ch27-fem-3": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch27-fem-4": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch27-fem-5": {
+  "crop": [
+   125,
+   65,
+   416,
+   356
+  ],
+  "fig": "25.3",
+  "keep": [
+   [
+    135,
+    80,
+    330,
+    330
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   228,
+   172
+  ],
+  "stored": true
+ },
+ "ch27-fem-6": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch27-fem-8": {
+  "cover": [
+   [
+    764,
+    442,
+    822,
+    465
+   ]
+  ],
+  "crop": [
+   365,
+   115,
+   870,
+   495
+  ],
+  "fig": "27.14",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   677,
+   274
+  ],
+  "stored": true
+ },
+ "ch27-fem-9": {
+  "note": "hand point unreliable at this crop; needs closer review",
+  "skip": true
+ },
+ "ch27-male-1": {
+  "cover": [
+   [
+    395,
+    726,
+    440,
+    746
+   ]
+  ],
+  "crop": [
+   190,
+   500,
+   810,
+   1060
+  ],
+  "fig": "27.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   420,
+   992
+  ],
+  "stored": true
+ },
+ "ch27-male-11": {
+  "fig": "27.2",
+  "kind": "circle",
+  "point": [
+   676,
+   1004
+  ]
+ },
+ "ch27-male-12": {
+  "fig": "27.2",
+  "kind": "circle",
+  "point": [
+   695,
+   905
+  ]
+ },
+ "ch27-male-14": {
+  "cover": [
+   [
+    395,
+    726,
+    440,
+    746
+   ]
+  ],
+  "crop": [
+   190,
+   500,
+   810,
+   1060
+  ],
+  "fig": "27.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   252,
+   840
+  ],
+  "stored": true
+ },
+ "ch27-male-15": {
+  "fig": "27.7",
+  "point": [
+   930,
+   300
+  ]
+ },
+ "ch27-male-16": {
+  "fig": "27.7",
+  "point": [
+   1000,
+   462
+  ]
+ },
+ "ch27-male-2": {
+  "cover": [
+   [
+    395,
+    726,
+    440,
+    746
+   ]
+  ],
+  "crop": [
+   190,
+   500,
+   810,
+   1060
+  ],
+  "fig": "27.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   361,
+   933
+  ],
+  "stored": true
+ },
+ "ch27-male-6": {
+  "cover": [
+   [
+    395,
+    726,
+    440,
+    746
+   ]
+  ],
+  "crop": [
+   190,
+   500,
+   810,
+   1060
+  ],
+  "fig": "27.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   395,
+   958
+  ],
+  "stored": true
+ },
+ "ch27-male-7": {
+  "cover": [
+   [
+    395,
+    726,
+    440,
+    746
+   ]
+  ],
+  "crop": [
+   190,
+   500,
+   810,
+   1060
+  ],
+  "fig": "27.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   420,
+   618
+  ],
+  "stored": true
+ },
+ "ch4-ct-19": {
+  "crop": [
+   380,
+   470,
+   650,
+   989
+  ],
+  "fig": "4.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   510,
+   658
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-ct-21": {
+  "cover": [
+   [
+    679,
+    606,
+    820,
+    676
+   ],
+   [
+    885,
+    606,
+    1035,
+    636
+   ],
+   [
+    795,
+    454,
+    908,
+    479
+   ],
+   [
+    838,
+    734,
+    1090,
+    762
+   ],
+   [
+    185,
+    558,
+    292,
+    585
+   ],
+   [
+    168,
+    454,
+    300,
+    479
+   ],
+   [
+    376,
+    454,
+    470,
+    479
+   ],
+   [
+    565,
+    454,
+    655,
+    479
+   ],
+   [
+    150,
+    696,
+    680,
+    722
+   ]
+  ],
+  "crop": [
+   150,
+   470,
+   680,
+   730
+  ],
+  "fig": "18.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   233,
+   660
+  ],
+  "stored": true
+ },
+ "ch4-ct-24": {
+  "crop": [
+   380,
+   470,
+   650,
+   989
+  ],
+  "fig": "4.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   502,
+   868
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-ct-4": {
+  "crop": [
+   166,
+   10,
+   586,
+   380
+  ],
+  "fig": "4.12",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   489,
+   321
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-11": {
+  "crop": [
+   122,
+   41,
+   398,
+   248
+  ],
+  "fig": "4.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   260,
+   185
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-14": {
+  "crop": [
+   80,
+   82,
+   320,
+   175
+  ],
+  "fig": "4.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   200,
+   108
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-15": {
+  "crop": [
+   122,
+   280,
+   398,
+   495
+  ],
+  "fig": "4.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   260,
+   419
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-16": {
+  "crop": [
+   122,
+   524,
+   398,
+   734
+  ],
+  "fig": "4.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   260,
+   616
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-17": {
+  "crop": [
+   675,
+   524,
+   950,
+   734
+  ],
+  "fig": "4.6",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   816,
+   623
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-18": {
+  "crop": [
+   80,
+   762,
+   320,
+   880
+  ],
+  "fig": "4.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   200,
+   810
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-19": {
+  "crop": [
+   80,
+   1298,
+   320,
+   1455
+  ],
+  "fig": "4.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   200,
+   1365
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-23": {
+  "crop": [
+   150,
+   15,
+   530,
+   262
+  ],
+  "fig": "4.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   437,
+   69
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-24": {
+  "crop": [
+   150,
+   295,
+   530,
+   512
+  ],
+  "fig": "4.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   444,
+   334
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-25": {
+  "crop": [
+   150,
+   535,
+   545,
+   750
+  ],
+  "fig": "4.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   450,
+   612
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-5": {
+  "cover": [
+   [
+    160,
+    28,
+    276,
+    52
+   ],
+   [
+    654,
+    28,
+    761,
+    52
+   ],
+   [
+    521,
+    222,
+    602,
+    241
+   ],
+   [
+    521,
+    68,
+    586,
+    105
+   ],
+   [
+    37,
+    121,
+    121,
+    142
+   ]
+  ],
+  "crop": [
+   26,
+   25,
+   411,
+   382
+  ],
+  "fig": "4.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   238,
+   189
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch4-epi-7": {
+  "cover": [
+   [
+    160,
+    28,
+    276,
+    52
+   ],
+   [
+    654,
+    28,
+    761,
+    52
+   ],
+   [
+    521,
+    222,
+    602,
+    241
+   ],
+   [
+    521,
+    68,
+    586,
+    105
+   ],
+   [
+    37,
+    121,
+    121,
+    142
+   ]
+  ],
+  "crop": [
+   513,
+   25,
+   899,
+   382
+  ],
+  "fig": "4.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   691,
+   230
+  ],
+  "stored": true,
+  "wipe": true
+ },
+ "ch5-acc-0": {
+  "crop": [
+   171,
+   0,
+   771,
+   714
+  ],
+  "fig": "5.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   240,
+   480
+  ],
+  "stored": true
+ },
+ "ch5-acc-12": {
+  "crop": [
+   115,
+   90,
+   310,
+   350
+  ],
+  "fig": "5.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   212,
+   231
+  ],
+  "stored": true
+ },
+ "ch5-acc-13": {
+  "crop": [
+   115,
+   90,
+   310,
+   350
+  ],
+  "fig": "5.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   218,
+   212
+  ],
+  "stored": true
+ },
+ "ch5-acc-14": {
+  "crop": [
+   20,
+   20,
+   465,
+   610
+  ],
+  "fig": "5.14",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   400,
+   400
+  ],
+  "stored": true
+ },
+ "ch5-acc-2": {
+  "crop": [
+   171,
+   0,
+   771,
+   714
+  ],
+  "fig": "5.2",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   257,
+   560
+  ],
+  "stored": true
+ },
+ "ch5-acc-9": {
+  "crop": [
+   115,
+   90,
+   310,
+   350
+  ],
+  "fig": "5.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   211,
+   155
+  ],
+  "stored": true
+ },
+ "ch5-lay-7": {
+  "crop": [
+   268,
+   14,
+   714,
+   725
+  ],
+  "fig": "5.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   632,
+   407
+  ],
+  "stored": true
+ },
+ "ch5-str-6": {
+  "crop": [
+   268,
+   14,
+   714,
+   725
+  ],
+  "fig": "5.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   371,
+   628
+  ],
+  "stored": true
+ },
+ "ch5-str-7": {
+  "crop": [
+   268,
+   14,
+   714,
+   725
+  ],
+  "fig": "5.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   600,
+   590
+  ],
+  "stored": true
+ },
+ "ch6-cell-0": {
+  "crop": [
+   0,
+   300,
+   740,
+   446
+  ],
+  "fig": "6.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   262,
+   381
+  ],
+  "stored": true
+ },
+ "ch6-cell-1": {
+  "crop": [
+   0,
+   300,
+   740,
+   446
+  ],
+  "fig": "6.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   62,
+   375
+  ],
+  "stored": true
+ },
+ "ch6-cell-10": {
+  "crop": [
+   130,
+   215,
+   415,
+   500
+  ],
+  "fig": "6.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   309,
+   329
+  ],
+  "stored": true
+ },
+ "ch6-cell-12": {
+  "crop": [
+   15,
+   15,
+   362,
+   318
+  ],
+  "fig": "6.16",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   325,
+   145
+  ],
+  "stored": true
+ },
+ "ch6-cell-2": {
+  "crop": [
+   0,
+   300,
+   740,
+   446
+  ],
+  "fig": "6.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   456,
+   406
+  ],
+  "stored": true
+ },
+ "ch6-cell-3": {
+  "crop": [
+   0,
+   300,
+   740,
+   446
+  ],
+  "fig": "6.11",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   647,
+   369
+  ],
+  "stored": true
+ },
+ "ch6-cell-4": {
+  "crop": [
+   460,
+   200,
+   720,
+   592
+  ],
+  "fig": "6.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   631,
+   288
+  ],
+  "stored": true
+ },
+ "ch6-cell-5": {
+  "crop": [
+   460,
+   200,
+   720,
+   592
+  ],
+  "fig": "6.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   657,
+   489
+  ],
+  "stored": true
+ },
+ "ch6-cell-9": {
+  "crop": [
+   460,
+   200,
+   720,
+   592
+  ],
+  "fig": "6.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   618,
+   534
+  ],
+  "stored": true
+ },
+ "ch6-str-10": {
+  "crop": [
+   15,
+   15,
+   205,
+   295
+  ],
+  "fig": "6.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   124,
+   51
+  ],
+  "stored": true
+ },
+ "ch6-str-16": {
+  "crop": [
+   462,
+   61,
+   917,
+   402
+  ],
+  "fig": "6.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   830,
+   129
+  ],
+  "stored": true
+ },
+ "ch6-str-17": {
+  "crop": [
+   20,
+   100,
+   360,
+   665
+  ],
+  "fig": "6.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   98,
+   615
+  ],
+  "stored": true
+ },
+ "ch6-str-18": {
+  "crop": [
+   20,
+   100,
+   360,
+   665
+  ],
+  "fig": "6.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   299,
+   351
+  ],
+  "stored": true
+ },
+ "ch6-str-2": {
+  "crop": [
+   120,
+   0,
+   400,
+   420
+  ],
+  "fig": "6.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   251,
+   152
+  ],
+  "stored": true
+ },
+ "ch6-str-4": {
+  "cover": [
+   [
+    440,
+    912,
+    600,
+    940
+   ],
+   [
+    325,
+    995,
+    405,
+    1040
+   ],
+   [
+    325,
+    1150,
+    425,
+    1200
+   ]
+  ],
+  "crop": [
+   320,
+   905,
+   650,
+   1430
+  ],
+  "fig": "6.17",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   520,
+   1082
+  ],
+  "stored": true
+ },
+ "ch6-str-6": {
+  "crop": [
+   120,
+   300,
+   400,
+   720
+  ],
+  "fig": "6.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   229,
+   546
+  ],
+  "stored": true
+ },
+ "ch6-str-7": {
+  "crop": [
+   120,
+   300,
+   400,
+   720
+  ],
+  "fig": "6.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   274,
+   468
+  ],
+  "stored": true
+ },
  "ch7-skull-19": {
   "fig": "7.7",
   "point": [
@@ -467,6 +5836,191 @@
    570,
    280
   ]
+ },
+ "ch7-skull-35": {
+  "crop": [
+   130,
+   110,
+   610,
+   500
+  ],
+  "fig": "7.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   503,
+   433
+  ],
+  "stored": true
+ },
+ "ch7-skull-36": {
+  "crop": [
+   130,
+   110,
+   610,
+   500
+  ],
+  "fig": "7.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   162,
+   233
+  ],
+  "stored": true
+ },
+ "ch7-skull-37": {
+  "crop": [
+   130,
+   110,
+   610,
+   500
+  ],
+  "fig": "7.15",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   441,
+   178
+  ],
+  "stored": true
+ },
+ "ch7-skull-38": {
+  "crop": [
+   300,
+   40,
+   720,
+   672
+  ],
+  "fig": "7.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   655,
+   345
+  ],
+  "stored": true
+ },
+ "ch7-skull-39": {
+  "crop": [
+   345,
+   0,
+   740,
+   485
+  ],
+  "fig": "7.16",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   565,
+   72
+  ],
+  "stored": true
+ },
+ "ch7-skull-40": {
+  "crop": [
+   345,
+   0,
+   740,
+   485
+  ],
+  "fig": "7.16",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   573,
+   359
+  ],
+  "stored": true
+ },
+ "ch7-skull-41": {
+  "crop": [
+   300,
+   40,
+   720,
+   672
+  ],
+  "fig": "7.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   410,
+   393
+  ],
+  "stored": true
+ },
+ "ch7-skull-42": {
+  "crop": [
+   300,
+   40,
+   720,
+   672
+  ],
+  "fig": "7.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   606,
+   370
+  ],
+  "stored": true
+ },
+ "ch7-skull-43": {
+  "crop": [
+   345,
+   0,
+   740,
+   485
+  ],
+  "fig": "7.16",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   636,
+   205
+  ],
+  "stored": true
+ },
+ "ch7-skull-44": {
+  "crop": [
+   205,
+   15,
+   680,
+   720
+  ],
+  "fig": "7.4",
+  "keep": [
+   [
+    230,
+    40,
+    650,
+    700
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   434,
+   362
+  ],
+  "stored": true,
+  "wipe": false
+ },
+ "ch7-skull-46": {
+  "crop": [
+   300,
+   770,
+   720,
+   1322
+  ],
+  "fig": "7.8",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   445,
+   1080
+  ],
+  "stored": true
  },
  "ch7-skull-5": {
   "fig": "7.9",
@@ -587,12 +6141,180 @@
    130
   ]
  },
+ "ch7-vert-26": {
+  "crop": [
+   262,
+   140,
+   540,
+   400
+  ],
+  "fig": "7.25",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   314,
+   265
+  ],
+  "stored": true
+ },
+ "ch7-vert-27": {
+  "crop": [
+   690,
+   75,
+   900,
+   400
+  ],
+  "fig": "7.25",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   787,
+   212
+  ],
+  "stored": true
+ },
+ "ch7-vert-28": {
+  "crop": [
+   690,
+   75,
+   900,
+   400
+  ],
+  "fig": "7.25",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   747,
+   340
+  ],
+  "stored": true
+ },
  "ch7-vert-3": {
   "fig": "7.28",
   "point": [
    610,
    230
   ]
+ },
+ "ch7-vert-30": {
+  "cover": [
+   [
+    465,
+    370,
+    540,
+    396
+   ],
+   [
+    838,
+    370,
+    905,
+    396
+   ]
+  ],
+  "crop": [
+   235,
+   55,
+   525,
+   430
+  ],
+  "fig": "7.29",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   337,
+   294
+  ],
+  "stored": true
+ },
+ "ch7-vert-31": {
+  "cover": [
+   [
+    465,
+    370,
+    540,
+    396
+   ],
+   [
+    838,
+    370,
+    905,
+    396
+   ]
+  ],
+  "crop": [
+   235,
+   55,
+   525,
+   430
+  ],
+  "fig": "7.29",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   376,
+   88
+  ],
+  "stored": true
+ },
+ "ch7-vert-32": {
+  "cover": [
+   [
+    465,
+    370,
+    540,
+    396
+   ],
+   [
+    838,
+    370,
+    905,
+    396
+   ]
+  ],
+  "crop": [
+   615,
+   55,
+   960,
+   430
+  ],
+  "fig": "7.29",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   752,
+   313
+  ],
+  "stored": true
+ },
+ "ch7-vert-33": {
+  "cover": [
+   [
+    465,
+    370,
+    540,
+    396
+   ],
+   [
+    838,
+    370,
+    905,
+    396
+   ]
+  ],
+  "crop": [
+   615,
+   55,
+   960,
+   430
+  ],
+  "fig": "7.29",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   885,
+   128
+  ],
+  "stored": true
  },
  "ch7-vert-4": {
   "fig": "7.29",
@@ -734,12 +6456,188 @@
    435
   ]
  },
+ "ch8-arm-25": {
+  "cover": [
+   [
+    410,
+    455,
+    460,
+    480
+   ]
+  ],
+  "crop": [
+   120,
+   300,
+   440,
+   675
+  ],
+  "fig": "8.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   284,
+   565
+  ],
+  "stored": true
+ },
+ "ch8-arm-26": {
+  "cover": [
+   [
+    410,
+    455,
+    460,
+    480
+   ]
+  ],
+  "crop": [
+   120,
+   300,
+   440,
+   675
+  ],
+  "fig": "8.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   303,
+   555
+  ],
+  "stored": true
+ },
+ "ch8-arm-27": {
+  "cover": [
+   [
+    410,
+    455,
+    460,
+    480
+   ]
+  ],
+  "crop": [
+   120,
+   300,
+   440,
+   675
+  ],
+  "fig": "8.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   209,
+   511
+  ],
+  "stored": true
+ },
+ "ch8-arm-28": {
+  "cover": [
+   [
+    410,
+    455,
+    460,
+    480
+   ]
+  ],
+  "crop": [
+   120,
+   300,
+   440,
+   675
+  ],
+  "fig": "8.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   237,
+   505
+  ],
+  "stored": true
+ },
+ "ch8-arm-29": {
+  "cover": [
+   [
+    410,
+    455,
+    460,
+    480
+   ]
+  ],
+  "crop": [
+   120,
+   300,
+   440,
+   675
+  ],
+  "fig": "8.7",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   271,
+   518
+  ],
+  "stored": true
+ },
  "ch8-arm-3": {
   "fig": "8.5",
   "point": [
    262,
    292
   ]
+ },
+ "ch8-arm-30": {
+  "crop": [
+   95,
+   185,
+   300,
+   470
+  ],
+  "fig": "8.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   231,
+   278
+  ],
+  "stored": true
+ },
+ "ch8-arm-31": {
+  "crop": [
+   95,
+   185,
+   300,
+   470
+  ],
+  "fig": "8.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   234,
+   219
+  ],
+  "stored": true
+ },
+ "ch8-arm-33": {
+  "cover": [
+   [
+    88,
+    540,
+    130,
+    570
+   ]
+  ],
+  "crop": [
+   95,
+   470,
+   300,
+   740
+  ],
+  "fig": "8.5",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   187,
+   647
+  ],
+  "stored": true
  },
  "ch8-arm-4": {
   "fig": "8.5",
@@ -867,6 +6765,22 @@
    285
   ]
  },
+ "ch8-pect-4": {
+  "crop": [
+   85,
+   200,
+   335,
+   512
+  ],
+  "fig": "8.4",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   132,
+   240
+  ],
+  "stored": true
+ },
  "ch8-pect-5": {
   "fig": "8.4",
   "point": [
@@ -902,6 +6816,70 @@
    348
   ]
  },
+ "ch8-pelv-15": {
+  "cover": [
+   [
+    50,
+    250,
+    95,
+    338
+   ]
+  ],
+  "crop": [
+   55,
+   128,
+   340,
+   540
+  ],
+  "fig": "8.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   103,
+   266
+  ],
+  "stored": true
+ },
+ "ch8-pelv-16": {
+  "crop": [
+   462,
+   61,
+   917,
+   402
+  ],
+  "fig": "6.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   830,
+   129
+  ],
+  "stored": true
+ },
+ "ch8-pelv-17": {
+  "cover": [
+   [
+    50,
+    250,
+    95,
+    338
+   ]
+  ],
+  "crop": [
+   55,
+   128,
+   340,
+   540
+  ],
+  "fig": "8.13",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   159,
+   408
+  ],
+  "stored": true
+ },
  "ch8-pelv-2": {
   "fig": "8.13",
   "point": [
@@ -930,525 +6908,277 @@
    298
   ]
  },
- "ch11-head-2": {
-  "fig": "11.5",
-  "point": [
-   428,
-   55
-  ]
- },
- "ch11-resp-8": {
-  "fig": "11.5",
-  "point": [
-   380,
-   1320
-  ],
-  "kind": "circle"
- },
- "ch11-head-16": {
-  "fig": "11.9",
-  "point": [
-   965,
-   72
-  ]
- },
- "ch11-head-17": {
-  "fig": "11.9",
-  "point": [
-   975,
-   470
-  ]
- },
- "ch11-head-18": {
-  "fig": "11.9",
-  "point": [
-   672,
-   235
-  ]
- },
- "ch11-head-19": {
-  "fig": "11.9",
-  "point": [
-   1118,
-   285
-  ]
- },
- "ch11-head-20": {
-  "fig": "11.9",
-  "point": [
-   772,
-   80
-  ],
-  "kind": "circle"
- },
- "ch11-head-21": {
-  "fig": "11.9",
-  "point": [
-   795,
-   478
-  ],
-  "kind": "circle"
- },
- "ch11-head-3": {
-  "fig": "11.11",
-  "point": [
-   1010,
-   302
-  ]
- },
- "ch11-head-13": {
-  "fig": "11.11",
-  "point": [
-   237,
-   352
-  ]
- },
- "ch12-cell-4": {
-  "fig": "12.26",
-  "point": [
-   432,
-   135
-  ],
-  "kind": "circle"
- },
- "ch12-cell-7": {
-  "fig": "12.13",
-  "point": [
-   1203,
-   170
-  ],
-  "kind": "circle"
- },
- "ch13-cn-0": {
-  "fig": "13.23",
-  "point": [
-   510,
-   120
-  ],
-  "kind": "circle"
- },
- "ch13-cn-2": {
-  "fig": "13.23",
-  "point": [
-   518,
-   342
-  ],
-  "kind": "circle"
- },
- "ch13-cn-3": {
-  "fig": "13.23",
-  "point": [
-   494,
-   350
-  ],
-  "kind": "circle"
- },
- "ch13-cn-4": {
-  "fig": "13.23",
-  "point": [
-   608,
-   408
-  ],
-  "kind": "circle"
- },
- "ch13-cn-5": {
-  "fig": "13.23",
-  "point": [
-   517,
-   447
-  ],
-  "kind": "circle"
- },
- "ch13-cn-6": {
-  "fig": "13.23",
-  "point": [
-   603,
-   461
-  ],
-  "kind": "circle"
- },
- "ch13-cn-7": {
-  "fig": "13.23",
-  "point": [
-   476,
-   474
-  ],
-  "kind": "circle"
- },
- "ch13-cn-8": {
-  "fig": "13.23",
-  "point": [
-   617,
-   509
-  ],
-  "kind": "circle"
- },
- "ch13-cn-9": {
-  "fig": "13.23",
-  "point": [
-   621,
-   535
-  ],
-  "kind": "circle"
- },
- "ch13-cn-10": {
-  "fig": "13.23",
-  "point": [
-   487,
-   594
-  ],
-  "kind": "circle"
- },
- "ch13-cn-11": {
-  "fig": "13.23",
-  "point": [
-   495,
-   528
-  ],
-  "kind": "circle"
- },
- "ch13-cns-5": {
-  "fig": "13.6",
-  "point": [
-   335,
-   242
-  ],
-  "kind": "circle"
- },
- "ch13-cns-7": {
-  "fig": "13.7",
-  "point": [
-   485,
-   210
-  ]
- },
- "ch13-cns-8": {
-  "fig": "13.7",
-  "point": [
-   407,
-   413
-  ]
- },
- "ch13-cns-9": {
-  "fig": "13.7",
-  "point": [
-   577,
-   373
-  ]
- },
- "ch13-pns-9": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch13-pns-14": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch14-spec-12": {
-  "fig": "14.15",
-  "point": [
-   775,
-   350
-  ],
-  "kind": "circle"
- },
- "ch14-spec-13": {
-  "fig": "14.15",
-  "point": [
-   742,
-   332
-  ]
- },
- "ch19-anat-13": {
-  "fig": "19.4",
-  "point": [
-   805,
-   242
-  ],
-  "kind": "circle"
- },
- "ch19-anat-2": {
-  "fig": "19.5",
-  "point": [
-   762,
-   445
-  ]
- },
- "ch20-str-5": {
-  "fig": "20.7",
-  "point": [
-   385,
-   141
-  ],
-  "kind": "circle"
- },
- "ch20-str-7": {
-  "fig": "20.7",
-  "point": [
-   385,
-   70
-  ]
- },
- "ch20-str-8": {
-  "fig": "20.3",
-  "point": [
-   180,
-   468
-  ],
-  "kind": "circle"
- },
- "ch20-vein-6": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch20-vein-7": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch20-vein-8": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch20-vein-13": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch22-anat-19": {
-  "fig": "22.11",
-  "point": [
-   268,
-   532
-  ],
-  "kind": "circle"
- },
- "ch22-anat-20": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch22-anat-21": {
-  "fig": "22.11",
-  "point": [
-   102,
-   500
-  ]
- },
- "ch23-acc-8": {
-  "fig": "23.24",
-  "point": [
-   452,
-   695
-  ],
-  "kind": "circle"
- },
- "ch23-int-10": {
-  "fig": "23.2",
-  "point": [
-   382,
-   1018
-  ],
-  "kind": "circle"
- },
- "ch23-int-15": {
-  "fig": "23.21",
-  "point": [
+ "ch9-sel-10": {
+  "crop": [
+   175,
+   462,
    400,
-   520
-  ]
- },
- "ch23-int-9": {
-  "fig": "23.21",
-  "point": [
-   320,
-   408
+   840
   ],
-  "kind": "circle"
- },
- "ch23-mouth-1": {
-  "fig": "23.12",
+  "fig": "9.19",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
   "point": [
-   335,
-   172
+   353,
+   680
   ],
-  "kind": "circle"
+  "stored": true
  },
- "ch23-mouth-2": {
-  "fig": "23.12",
-  "point": [
-   452,
-   162
+ "ch9-sel-12": {
+  "crop": [
+   733,
+   66,
+   1036,
+   386
   ],
-  "kind": "circle"
- },
- "ch23-mouth-3": {
-  "fig": "23.12",
+  "fig": "9.19",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
   "point": [
-   490,
-   204
+   808,
+   231
   ],
-  "kind": "circle"
+  "stored": true
  },
- "ch23-mouth-7": {
-  "fig": "23.2",
-  "point": [
-   520,
-   340
-  ]
- },
- "ch23-mouth-14": {
-  "fig": "23.10",
-  "point": [
-   270,
-   78
-  ]
- },
- "ch23-mouth-15": {
-  "fig": "23.10",
-  "point": [
-   372,
-   103
-  ]
- },
- "ch23-mouth-16": {
-  "fig": "23.10",
-  "point": [
-   432,
-   247
-  ]
- },
- "ch23-stom-5": {
-  "fig": "23.15",
-  "point": [
-   573,
-   543
-  ],
-  "kind": "circle"
- },
- "ch23-stom-7": {
-  "fig": "23.16",
-  "point": [
-   948,
-   106
-  ]
- },
- "ch23-stom-8": {
-  "fig": "23.16",
-  "point": [
-   942,
-   297
-  ],
-  "kind": "circle"
- },
- "ch25-anat-1": {
-  "fig": "25.8",
-  "point": [
-   632,
-   508
-  ],
-  "kind": "circle"
- },
- "ch25-anat-10": {
-  "fig": "25.8",
-  "point": [
-   545,
+ "ch9-sel-15": {
+  "crop": [
+   175,
+   25,
+   550,
    330
   ],
-  "kind": "circle"
- },
- "ch25-anat-4": {
-  "fig": "25.8",
+  "fig": "9.18",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
   "point": [
-   790,
-   343
-  ]
+   278,
+   110
+  ],
+  "stored": true
  },
- "ch25-anat-6": {
-  "fig": "25.8",
+ "ch9-sel-16": {
+  "crop": [
+   175,
+   462,
+   400,
+   840
+  ],
+  "fig": "9.19",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
   "point": [
-   667,
-   371
-  ]
+   296,
+   738
+  ],
+  "stored": true
  },
- "ch25-anat-7": {
-  "fig": "25.8",
+ "ch9-sel-3": {
+  "crop": [
+   170,
+   20,
+   585,
+   560
+  ],
+  "fig": "9.16",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
   "point": [
-   690,
-   184
-  ]
+   322,
+   250
+  ],
+  "stored": true
  },
- "ch25-anat-8": {
-  "fig": "25.8",
+ "ch9-sel-6": {
+  "crop": [
+   430,
+   470,
+   710,
+   720
+  ],
+  "fig": "9.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
   "point": [
-   680,
-   232
-  ]
+   612,
+   578
+  ],
+  "stored": true
  },
- "ch25-anat-9": {
-  "fig": "25.8",
+ "ch9-sel-7": {
+  "crop": [
+   112,
+   32,
+   400,
+   355
+  ],
+  "fig": "9.19",
+  "keep": [
+   [
+    150,
+    40,
+    330,
+    350
+   ]
+  ],
+  "kind": "circle",
+  "note": "4.4.0 hand point",
   "point": [
-   655,
+   256,
+   199
+  ],
+  "stored": true,
+  "wipe": false
+ },
+ "ch9-sel-8": {
+  "crop": [
+   733,
+   66,
+   1036,
+   386
+  ],
+  "fig": "9.19",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   852,
+   131
+  ],
+  "stored": true
+ },
+ "ch9-syn-10": {
+  "crop": [
+   895,
+   405,
+   1100,
+   750
+  ],
+  "fig": "9.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   990,
+   590
+  ],
+  "stored": true
+ },
+ "ch9-syn-11": {
+  "crop": [
+   60,
+   845,
+   435,
+   1130
+  ],
+  "fig": "9.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   250,
+   990
+  ],
+  "stored": true
+ },
+ "ch9-syn-2": {
+  "crop": [
+   170,
+   20,
+   585,
+   560
+  ],
+  "fig": "9.16",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   316,
+   366
+  ],
+  "stored": true
+ },
+ "ch9-syn-5": {
+  "cover": [
+   [
+    505,
+    452,
+    560,
+    500
+   ]
+  ],
+  "crop": [
+   175,
+   405,
+   550,
+   716
+  ],
+  "fig": "9.18",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   309,
+   561
+  ],
+  "stored": true
+ },
+ "ch9-syn-6": {
+  "crop": [
+   170,
+   20,
+   585,
+   560
+  ],
+  "fig": "9.16",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   441,
+   150
+  ],
+  "stored": true
+ },
+ "ch9-syn-7": {
+  "crop": [
+   170,
+   20,
+   585,
+   560
+  ],
+  "fig": "9.16",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
+  "point": [
+   522,
    272
-  ]
- },
- "ch25-neph-7": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch27-fem-3": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch27-fem-4": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch27-fem-6": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch27-fem-9": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch27-fem-10": {
-  "skip": true,
-  "note": "hand point unreliable at this crop; needs closer review"
- },
- "ch27-fem-15": {
-  "fig": "27.10",
-  "point": [
-   965,
-   176
   ],
-  "kind": "circle"
+  "stored": true
  },
- "ch27-male-11": {
-  "fig": "27.2",
-  "point": [
-   676,
-   1004
+ "ch9-syn-8": {
+  "crop": [
+   110,
+   85,
+   360,
+   282
   ],
-  "kind": "circle"
- },
- "ch27-male-12": {
-  "fig": "27.2",
+  "fig": "9.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
   "point": [
-   695,
-   905
+   195,
+   232
   ],
-  "kind": "circle"
+  "stored": true
  },
- "ch27-male-15": {
-  "fig": "27.7",
+ "ch9-syn-9": {
+  "crop": [
+   10,
+   395,
+   205,
+   690
+  ],
+  "fig": "9.10",
+  "kind": "circle",
+  "note": "4.4.0 hand point",
   "point": [
-   930,
-   300
-  ]
- },
- "ch27-male-16": {
-  "fig": "27.7",
-  "point": [
-   1000,
-   462
-  ]
+   100,
+   540
+  ],
+  "stored": true
  }
 }

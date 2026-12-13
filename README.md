@@ -4,7 +4,15 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.3.0
+Current version: 4.4.0
+
+## Pictures batch 1 (4.4.0)
+
+288 identification cards got pictures from the shipped OpenStax figures (figs/*.jpg), each with a
+hand-placed spot. The spots live in `tools/id-overrides.json` (`stored: true`, so a rebuild uses the
+shipped crop's pixels, not a PDF render), with `crop`, `cover` (white boxes), `keep` (areas where the
+label reader's hits are really drawing) and `wipe` (a looser second text pass). Rebuild with
+`python3 tools/idimg/build.py --decks <deck> --cards <ids> --no-register`.
 
 ## Content rework (4.1.0 pilot: Unit 7; 4.2.0: Units 1-3; 4.3.0: Units 4-28, every unit done)
 
