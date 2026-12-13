@@ -91,7 +91,7 @@ def test_worse_retake_never_lowers_best_and_checks_stay_out_of_deck_stats(page):
     run_check(page, SMALL)
     run_check(page, SMALL, misses=20)
     assert page.evaluate("Math.round(checkBest('ch15').credit / checkBest('ch15').total * 100)") == 100
-    assert page.evaluate("statsFor(r => r.unit === 'ch15').rounds") == 3   # only the 3 deck rounds
+    assert page.evaluate("statsFor(r => r.unit === 'ch15').rounds") == page.evaluate("unitDecks('ch15').length")   # deck rounds only
     assert page.evaluate("unitDecks('ch15').every(d => starsFor(d) === 2)")
 
 

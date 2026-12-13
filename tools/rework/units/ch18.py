@@ -24,7 +24,7 @@ Erythrocyte || Red blood cell. || No nucleus, so more room for hemoglobin. || co
 Biconcave disc || Dented-in red cell shape that adds surface area. || Lets it bend through tiny capillaries.
 Hemoglobin || Red cell protein that carries oxygen. || Each can carry four O2.
 Heme || Iron-holding part of hemoglobin. || Gives blood its red color. || conf: globin=Globin is the protein part.
-Globin || Protein chains of hemoglobin. || Four chains, each holding one heme. || conf: heme=Heme is the iron pigment.
+Globin || Four protein chains that each hold one heme. || The protein half of the oxygen carrier in red cells. || conf: heme=Heme is the iron pigment.
 Iron || Mineral in heme that grabs oxygen. || Iron deficiency is the most common cause of anemia.
 Oxyhemoglobin || Hemoglobin carrying oxygen. || Bright red. || conf: deoxyhemoglobin=Deoxyhemoglobin has released its oxygen.
 Deoxyhemoglobin || Hemoglobin without oxygen. || Dark red. || conf: oxyhemoglobin=Oxyhemoglobin carries oxygen.

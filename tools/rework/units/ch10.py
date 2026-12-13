@@ -100,7 +100,7 @@ Resistance training || Lifting that grows fast fibers. || Causes hypertrophy. ||
 Sarcopenia || Muscle loss with aging. || Resistance training slows it.
 Anabolic steroids || Testosterone-like drugs that build muscle. || Side effects include liver, heart and hormone damage.
 Oxygen debt || Extra oxygen breathed after exercise to recover. || Also called EPOC: refills creatine phosphate, clears lactate.
-Creatine || Supplement that tops up creatine phosphate stores. || Helps repeated short, intense efforts.
+Creatine || Supplement that tops up the muscle's phosphagen (quick ATP backup) stores. || Helps repeated short, intense efforts.
 Lactic acid || Byproduct of fast anaerobic glycolysis. || Builds up when oxygen supply can't keep up.
 Muscle fatigue || Force dropping during sustained work. || From low ATP, ion shifts and acid buildup.
 Delayed onset muscle soreness || Soreness 1 to 3 days after unfamiliar or eccentric exercise. || DOMS comes from small muscle damage and inflammation, not trapped lactic acid.

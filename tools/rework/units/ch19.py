@@ -90,7 +90,7 @@ APP = [
     dict(f="gym", s="A marathoner's resting heart rate is 42 bpm. Why is this normal for them?", a="Training raised their stroke volume, so fewer beats move the same blood",
          w=["Their SA node is damaged", "Their heart is failing", "They have heart block"], ex="Athlete's heart: bigger stroke volume, same cardiac output at a lower rate."),
     dict(f="gym", s="At rest, heart rate is 60 bpm and stroke volume is 80 mL. What is the cardiac output?", a="4.8 L/min",
-         w=["140 mL/min", "0.75 L/min", "48 L/min"], ex="CO = HR × SV = 60 × 80 mL = 4,800 mL/min."),
+         w=["140 mL/min", "0.75 L/min", "14 L/min"], ex="CO = HR × SV = 60 × 80 mL = 4,800 mL/min."),
     dict(f="gym", s="During exercise more blood returns to the heart, stretching the ventricle so it squeezes harder. What is this called?", a="Frank-Starling mechanism",
          w=["Afterload", "Heart block", "Isovolumic relaxation"], ex="More preload stretch gives a stronger contraction."),
     dict(f="gym", s="A teammate collapses during practice with no pulse. Their heart is in ventricular fibrillation. What device should be used right away?", a="Defibrillator (AED)",

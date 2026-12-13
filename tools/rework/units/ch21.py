@@ -2,7 +2,7 @@
 from _kit import E
 
 E("ch21-lym", """
-Lymph || Fluid drained from tissues into lymph vessels. || Returns about 3 L a day to the blood.
+Lymph || Leftover tissue fluid carried back toward the blood in its own vessels. || Returns about 3 L a day to the blood.
 Lymphatic capillaries || Dead-end lymph vessels that soak up extra tissue fluid. || Overlapping cells act like one-way flaps.
 Lacteal || Lymph capillary in an intestinal villus that takes up fat. || Its milky lymph is called chyle.
 Thoracic duct || Main lymph duct, draining most of the body. || Empties into the left subclavian vein. || conf: rightlymphaticduct=The right lymphatic duct drains only the upper right body.

@@ -4,9 +4,9 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.2.0
+Current version: 4.3.0
 
-## Content rework (4.1.0 pilot: Unit 7; 4.2.0: Units 1-3)
+## Content rework (4.1.0 pilot: Unit 7; 4.2.0: Units 1-3; 4.3.0: Units 4-28, every unit done)
 
 Plan: claude.ai doc "101% Anatomy — Content Rework Plan v1.0.0". Unit 7 is the pilot. Extra card data
 (more ways to ask, why-lines, close answers, common wrong answers) lives in the `/*EX*/` block of

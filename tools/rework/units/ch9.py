@@ -23,7 +23,7 @@ Interosseous membrane || Broad sheet joining the forearm bones. || A type of syn
 Fontanelle || Baby's soft spot between skull bones. || Lets the skull flex during birth and grow after.
 Synostosis || Two bones fused into one. || Os = bone: the bones become one.
 Synchondrosis || Joint joined by hyaline cartilage, like a growth plate. || Chondro = cartilage. Usually temporary. || conf: symphysis=A symphysis uses fibrocartilage. A synchondrosis uses hyaline cartilage.
-Symphysis || Joint joined by a fibrocartilage pad, like the pubic symphysis. || Also the intervertebral discs. || conf: synchondrosis=A synchondrosis uses hyaline cartilage. A symphysis uses fibrocartilage.
+Symphysis || Joint joined by a fibrocartilage pad, like the one between the pubic bones. || Also the intervertebral discs. || conf: synchondrosis=A synchondrosis uses hyaline cartilage. A symphysis uses fibrocartilage.
 """)
 
 E("ch9-syn", """
