@@ -269,6 +269,15 @@ def main(argv=None):
     if args.cards:
         want = set(overrides) if args.cards == "overrides" else set(args.cards.split(","))
         cards = [c for c in cards if c["card"] in want]
+    # 3D pictures (whole structures and painted landmarks) are made by tools/anat3d; never overwrite them here
+    three_d = set()
+    for f in ("report3d.json", "report-landmarks.json"):
+        try:
+            r3 = json.load(open(os.path.join(REPO, "tools", "anat3d", f)))
+            three_d |= {k for k, v in r3.items() if v.get("status") == "ok"}
+        except (OSError, ValueError):
+            pass
+    cards = [c for c in cards if c["card"] not in three_d]
     if args.limit:
         cards = cards[:args.limit]
     print(f"{len(cards)} cards", flush=True)

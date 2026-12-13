@@ -1,0 +1,1480 @@
+{
+ "ch8-pect-3": {
+  "bones": [
+   "right scapula"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "seeds": [
+   [
+    530,
+    80,
+    14
+   ],
+   [
+    490,
+    105,
+    8
+   ]
+  ]
+ },
+ "ch8-pect-4": {
+  "bones": [
+   "right scapula"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "seeds": [
+   [
+    320,
+    125,
+    12
+   ]
+  ]
+ },
+ "ch8-pect-5": {
+  "bones": [
+   "right scapula"
+  ],
+  "view": [
+   100,
+   10
+  ],
+  "seeds": [
+   [
+    462,
+    215,
+    14
+   ]
+  ],
+  "angle": 55
+ },
+ "ch8-pect-6": {
+  "bones": [
+   "right scapula"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "seeds": [],
+  "paths": [
+   {
+    "pts": [
+     [
+      165,
+      238
+     ],
+     [
+      220,
+      232
+     ],
+     [
+      270,
+      215
+     ],
+     [
+      320,
+      190
+     ],
+     [
+      370,
+      160
+     ],
+     [
+      420,
+      128
+     ],
+     [
+      460,
+      105
+     ]
+    ],
+    "r": 6
+   }
+  ]
+ },
+ "ch8-pect-7": {
+  "bones": [
+   "right scapula"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "seeds": [
+   [
+    210,
+    150,
+    15
+   ],
+   [
+    250,
+    170,
+    14
+   ],
+   [
+    290,
+    168,
+    12
+   ],
+   [
+    325,
+    160,
+    9
+   ]
+  ],
+  "angle": 75
+ },
+ "ch8-pect-8": {
+  "bones": [
+   "right scapula"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "seeds": [
+   [
+    260,
+    350,
+    30
+   ],
+   [
+    250,
+    480,
+    25
+   ],
+   [
+    330,
+    300,
+    15
+   ]
+  ],
+  "angle": 60
+ },
+ "ch8-pect-9": {
+  "bones": [
+   "right scapula"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "seeds": [
+   [
+    450,
+    330,
+    35
+   ],
+   [
+    470,
+    480,
+    25
+   ]
+  ],
+  "angle": 60
+ },
+ "ch8-arm-3": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   400,
+   110
+  ],
+  "seeds": [
+   [
+    375,
+    345,
+    6
+   ]
+  ]
+ },
+ "ch8-arm-2": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   400,
+   110
+  ],
+  "seeds": [
+   [
+    275,
+    235,
+    9
+   ]
+  ]
+ },
+ "ch8-arm-1": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   400,
+   110
+  ],
+  "seeds": [
+   [
+    455,
+    250,
+    14
+   ]
+  ]
+ },
+ "ch8-arm-31": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   400,
+   110
+  ],
+  "paths": [
+   {
+    "pts": [
+     [
+      350,
+      322
+     ],
+     [
+      420,
+      340
+     ],
+     [
+      490,
+      345
+     ],
+     [
+      515,
+      362
+     ]
+    ],
+    "r": 3
+   }
+  ],
+  "seeds": []
+ },
+ "ch8-arm-30": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   400,
+   110
+  ],
+  "paths": [
+   {
+    "pts": [
+     [
+      248,
+      445
+     ],
+     [
+      330,
+      433
+     ],
+     [
+      420,
+      415
+     ]
+    ],
+    "r": 5
+   }
+  ],
+  "seeds": []
+ },
+ "ch8-arm-4": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "zoom": 1.8,
+  "focus": [
+   360,
+   280
+  ],
+  "seeds": [],
+  "near": [
+   {
+    "mesh": "acromial part of right deltoid",
+    "d": 2.5,
+    "lowest": 0.2,
+    "r": 10
+   }
+  ]
+ },
+ "ch8-arm-5": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   320,
+   610
+  ],
+  "seeds": [
+   [
+    540,
+    445,
+    8
+   ]
+  ]
+ },
+ "ch8-arm-6": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   320,
+   610
+  ],
+  "seeds": [
+   [
+    180,
+    420,
+    6
+   ]
+  ]
+ },
+ "ch8-arm-7": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   320,
+   610
+  ],
+  "seeds": [
+   [
+    420,
+    505,
+    8
+   ]
+  ]
+ },
+ "ch8-arm-8": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   320,
+   610
+  ],
+  "seeds": [
+   [
+    245,
+    455,
+    8
+   ]
+  ]
+ },
+ "ch8-arm-33": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   320,
+   610
+  ],
+  "seeds": [
+   [
+    375,
+    410,
+    5
+   ]
+  ],
+  "angle": 70
+ },
+ "ch8-arm-9": {
+  "bones": [
+   "right humerus"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   400,
+   610
+  ],
+  "seeds": [
+   [
+    355,
+    425,
+    8
+   ]
+  ],
+  "angle": 70
+ },
+ "ch8-arm-12": {
+  "bones": [
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 3,
+  "focus": [
+   330,
+   130
+  ],
+  "seeds": [
+   [
+    205,
+    160,
+    10
+   ]
+  ]
+ },
+ "ch8-arm-13": {
+  "bones": [
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 4,
+  "focus": [
+   390,
+   130
+  ],
+  "seeds": [
+   [
+    470,
+    265,
+    6
+   ]
+  ]
+ },
+ "ch8-arm-14": {
+  "bones": [
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 4,
+  "focus": [
+   390,
+   130
+  ],
+  "paths": [
+   {
+    "pts": [
+     [
+      545,
+      120
+     ],
+     [
+      545,
+      215
+     ]
+    ],
+    "r": 7
+   }
+  ],
+  "seeds": []
+ },
+ "ch8-arm-15": {
+  "bones": [
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 4,
+  "focus": [
+   390,
+   130
+  ],
+  "seeds": [
+   [
+    310,
+    245,
+    10
+   ]
+  ]
+ },
+ "ch8-arm-16": {
+  "bones": [
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   -90,
+   6
+  ],
+  "zoom": 4,
+  "focus": [
+   360,
+   130
+  ],
+  "seeds": [],
+  "near": [
+   {
+    "mesh": "long head of right biceps brachii",
+    "d": 2.5,
+    "r": 7
+   }
+  ]
+ },
+ "ch8-arm-17": {
+  "bones": [
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   300,
+   640
+  ],
+  "seeds": [
+   [
+    225,
+    485,
+    6
+   ]
+  ]
+ },
+ "ch8-arm-32": {
+  "bones": [
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   300,
+   640
+  ],
+  "seeds": [
+   [
+    590,
+    500,
+    4
+   ]
+  ]
+ },
+ "ch8-pelv-3": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "seeds": [
+   [
+    360,
+    190,
+    45
+   ]
+  ]
+ },
+ "ch8-pelv-4": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "seeds": [
+   [
+    262,
+    600,
+    28
+   ]
+  ]
+ },
+ "ch8-pelv-5": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "seeds": [
+   [
+    500,
+    560,
+    16
+   ],
+   [
+    540,
+    520,
+    16
+   ],
+   [
+    470,
+    545,
+    12
+   ]
+  ]
+ },
+ "ch8-pelv-6": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "seeds": [
+   [
+    410,
+    490,
+    32
+   ]
+  ]
+ },
+ "ch8-pelv-7": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "seeds": [],
+  "paths": [
+   {
+    "pts": [
+     [
+      150,
+      182
+     ],
+     [
+      200,
+      110
+     ],
+     [
+      255,
+      62
+     ],
+     [
+      330,
+      44
+     ],
+     [
+      400,
+      70
+     ],
+     [
+      470,
+      115
+     ],
+     [
+      530,
+      170
+     ],
+     [
+      570,
+      222
+     ]
+    ],
+    "r": 5
+   }
+  ]
+ },
+ "ch8-pelv-8": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "seeds": [
+   [
+    568,
+    248,
+    9
+   ]
+  ]
+ },
+ "ch8-pelv-9": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "seeds": [
+   [
+    255,
+    612,
+    14
+   ]
+  ]
+ },
+ "ch8-pelv-10": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "zoom": 2.2,
+  "focus": [
+   400,
+   560
+  ],
+  "seeds": [],
+  "paths": [
+   {
+    "pts": [
+     [
+      208,
+      440
+     ],
+     [
+      214,
+      400
+     ],
+     [
+      248,
+      356
+     ],
+     [
+      300,
+      318
+     ],
+     [
+      355,
+      286
+     ],
+     [
+      400,
+      268
+     ],
+     [
+      460,
+      278
+     ],
+     [
+      502,
+      284
+     ],
+     [
+      508,
+      330
+     ],
+     [
+      480,
+      390
+     ],
+     [
+      420,
+      432
+     ],
+     [
+      350,
+      456
+     ],
+     [
+      280,
+      473
+     ],
+     [
+      222,
+      479
+     ],
+     [
+      208,
+      440
+     ]
+    ],
+    "r": 5
+   }
+  ]
+ },
+ "ch8-pelv-11": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "zoom": 2.2,
+  "focus": [
+   270,
+   390
+  ],
+  "seeds": [],
+  "paths": [
+   {
+    "pts": [
+     [
+      330,
+      200
+     ],
+     [
+      405,
+      200
+     ],
+     [
+      455,
+      265
+     ],
+     [
+      450,
+      320
+     ],
+     [
+      410,
+      400
+     ],
+     [
+      380,
+      465
+     ]
+    ],
+    "r": 6
+   }
+  ]
+ },
+ "ch8-pelv-12": {
+  "bones": [
+   "right hip bone",
+   "left hip bone",
+   "sacrum"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "seeds": [],
+  "touch": [
+   {
+    "a": "right hip bone",
+    "b": "left hip bone",
+    "d": 14
+   }
+  ],
+  "zoom": 3,
+  "focus": [
+   360,
+   515
+  ]
+ },
+ "ch8-pelv-13": {
+  "bones": [
+   "right hip bone",
+   "left hip bone",
+   "sacrum"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "seeds": [],
+  "touch": [
+   {
+    "a": "right hip bone",
+    "b": "sacrum",
+    "d": 4
+   }
+  ],
+  "zoom": 2.2,
+  "focus": [
+   250,
+   260
+  ]
+ },
+ "ch8-pelv-15": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "seeds": [
+   [
+    148,
+    196,
+    9
+   ]
+  ]
+ },
+ "ch8-pelv-16": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   -90,
+   6
+  ],
+  "seeds": [
+   [
+    280,
+    200,
+    40
+   ]
+  ],
+  "angle": 60
+ },
+ "ch8-pelv-17": {
+  "bones": [
+   "right hip bone"
+  ],
+  "view": [
+   90,
+   6
+  ],
+  "zoom": 2.2,
+  "focus": [
+   270,
+   390
+  ],
+  "seeds": [
+   [
+    312,
+    535,
+    9
+   ]
+  ]
+ },
+ "ch8-pect-10": {
+  "bones": [
+   "right clavicle",
+   "manubrium"
+  ],
+  "ctx": [
+   "left clavicle",
+   "body of sternum"
+  ],
+  "view": [
+   0,
+   10
+  ],
+  "zoom": 2.2,
+  "focus": [
+   505,
+   320
+  ],
+  "seeds": [],
+  "touch": [
+   {
+    "a": "right clavicle",
+    "b": "manubrium",
+    "d": 4
+   }
+  ]
+ },
+ "ch8-pect-11": {
+  "bones": [
+   "right clavicle",
+   "right scapula"
+  ],
+  "view": [
+   0,
+   35
+  ],
+  "zoom": 2.6,
+  "focus": [
+   150,
+   150
+  ],
+  "seeds": [],
+  "touch": [
+   {
+    "a": "right clavicle",
+    "b": "right scapula",
+    "d": 4
+   }
+  ]
+ },
+ "ch8-leg-1": {
+  "bones": [
+   "right femur"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   340,
+   105
+  ],
+  "seeds": [
+   [
+    470,
+    235,
+    20
+   ]
+  ]
+ },
+ "ch8-leg-2": {
+  "bones": [
+   "right femur"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   340,
+   105
+  ],
+  "seeds": [
+   [
+    365,
+    320,
+    12
+   ]
+  ]
+ },
+ "ch8-leg-3": {
+  "bones": [
+   "right femur"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   340,
+   105
+  ],
+  "seeds": [
+   [
+    200,
+    330,
+    15
+   ]
+  ]
+ },
+ "ch8-leg-4": {
+  "bones": [
+   "right femur"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   340,
+   105
+  ],
+  "seeds": [
+   [
+    430,
+    580,
+    9
+   ]
+  ]
+ },
+ "ch8-leg-6": {
+  "bones": [
+   "right femur"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   340,
+   640
+  ],
+  "seeds": [
+   [
+    235,
+    420,
+    18
+   ],
+   [
+    465,
+    385,
+    16
+   ]
+  ]
+ },
+ "ch8-leg-11": {
+  "bones": [
+   "right tibia",
+   "right fibula"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   365,
+   100
+  ],
+  "seeds": [
+   [
+    345,
+    420,
+    10
+   ]
+  ]
+ },
+ "ch8-leg-22": {
+  "bones": [
+   "right tibia",
+   "right fibula"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   365,
+   100
+  ],
+  "seeds": [
+   [
+    140,
+    330,
+    12
+   ]
+  ]
+ },
+ "ch8-leg-23": {
+  "bones": [
+   "right tibia",
+   "right fibula"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   365,
+   100
+  ],
+  "seeds": [
+   [
+    480,
+    215,
+    16
+   ],
+   [
+    230,
+    215,
+    14
+   ]
+  ]
+ },
+ "ch8-leg-12": {
+  "bones": [
+   "right tibia",
+   "right fibula"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   365,
+   635
+  ],
+  "seeds": [
+   [
+    500,
+    385,
+    8
+   ]
+  ]
+ },
+ "ch8-leg-13": {
+  "bones": [
+   "right tibia",
+   "right fibula"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 3.5,
+  "focus": [
+   365,
+   635
+  ],
+  "seeds": [
+   [
+    205,
+    470,
+    9
+   ]
+  ]
+ },
+ "ch8-leg-5": {
+  "bones": [
+   "right femur"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 1.8,
+  "focus": [
+   370,
+   380
+  ],
+  "seeds": [],
+  "paths": [
+   {
+    "pts": [
+     [
+      400,
+      72
+     ],
+     [
+      378,
+      270
+     ],
+     [
+      351,
+      468
+     ],
+     [
+      328,
+      630
+     ]
+    ],
+    "r": 4
+   }
+  ]
+ },
+ "ch8-arm-25": {
+  "bones": [
+   "right scaphoid",
+   "right lunate",
+   "right triquetral",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate"
+  ],
+  "ctx": [
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 0.75,
+  "seeds": [],
+  "whole": [
+   "right lunate"
+  ]
+ },
+ "ch8-arm-26": {
+  "bones": [
+   "right scaphoid",
+   "right lunate",
+   "right triquetral",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate"
+  ],
+  "ctx": [
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 0.75,
+  "seeds": [],
+  "whole": [
+   "right triquetral"
+  ]
+ },
+ "ch8-arm-27": {
+  "bones": [
+   "right scaphoid",
+   "right lunate",
+   "right triquetral",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate"
+  ],
+  "ctx": [
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 0.75,
+  "seeds": [],
+  "whole": [
+   "right trapezium"
+  ]
+ },
+ "ch8-arm-28": {
+  "bones": [
+   "right scaphoid",
+   "right lunate",
+   "right triquetral",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate"
+  ],
+  "ctx": [
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 0.75,
+  "seeds": [],
+  "whole": [
+   "right trapezoid"
+  ]
+ },
+ "ch8-arm-29": {
+  "bones": [
+   "right scaphoid",
+   "right lunate",
+   "right triquetral",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate"
+  ],
+  "ctx": [
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "right radius",
+   "right ulna"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 0.75,
+  "seeds": [],
+  "whole": [
+   "right capitate"
+  ]
+ }
+}

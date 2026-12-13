@@ -4,7 +4,17 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.4.0
+Current version: 4.5.0
+
+## 3D landmarks (4.5.0)
+
+Bone features are painted on BodyParts3D meshes by `tools/anat3d/landmark3d.py` (v1.0.0) from the specs in
+`tools/anat3d/landmarks.json`: a view, then seeds (pixels in the 720 px pick render plus a radius in mm, grown
+over the surface), paths (strips along ridges and rims), `near` (where a muscle attaches), `touch` (both
+surfaces of a joint) or `whole` (a whole small bone). Make a grid render to choose seeds with `--pick <card>` or
+`--pickspec name='{...}'`, then build with `--cards`. Data: `git clone` the BodyParts3D repo
+(Kevin-Mattheus-Moerman/BodyParts3D, sparse checkout `assets/BodyParts3D_data/`). `tools/idimg/build.py` and
+`scan_pics.py` skip cards listed in `report-landmarks.json`.
 
 ## Pictures batch 1 (4.4.0)
 
