@@ -4,7 +4,19 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.5.0
+Current version: 4.6.0
+
+## Drawn diagrams and the last pictures (4.6.0)
+
+Every card in the picture decks now has a picture. The 260 that had none were split two ways:
+- 70 more painted 3D renders (`tools/anat3d/landmark3d.py` 1.1.0, specs in `landmarks.json`): body regions,
+  abdominal regions, planes and a dermatome on the BodyParts3D `skin` mesh (new `poly`, `slab`, `lines`, `rotate`),
+  ribs, spine, joints, arches, IT band, calcaneal tendon, carina, hilum, and the arm nerves as drawn curves over a 3D
+  arm (`strokes`). A `touch` neighbour can now be a part that is not drawn (`one_side`), used for the costal facets.
+- 190 drawn diagrams (`tools/diagrams`, v1.0.0): SVG scenes rasterised with `rsvg-convert`, each shape tagged with
+  region names; a card lists the regions to paint blue (`tools/diagrams/cards.py`). No text is drawn, so a picture
+  never gives the answer away. Build with `python3 tools/diagrams/build.py [--cards ids]`; it writes
+  `tools/diagrams/report.json`, which `tools/idimg/build.py` and `scan_pics.py` treat like the 3D reports.
 
 ## 3D landmarks (4.5.0)
 

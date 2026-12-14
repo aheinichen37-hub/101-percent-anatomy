@@ -1,4 +1,571 @@
 {
+ "ch1-abd-0": {
+  "frac": 0.0299,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-1": {
+  "frac": 0.0296,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-10": {
+  "frac": 0.0087,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-11": {
+  "frac": 0.0167,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-12": {
+  "frac": 0.0086,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-2": {
+  "frac": 0.0275,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-3": {
+  "frac": 0.0273,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-4": {
+  "frac": 0.0088,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-5": {
+  "frac": 0.019,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-6": {
+  "frac": 0.0086,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-7": {
+  "frac": 0.0108,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-8": {
+  "frac": 0.0238,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-abd-9": {
+  "frac": 0.0106,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-pl-1": {
+  "frac": 0.0025,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-pl-2": {
+  "frac": 0.0046,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-0": {
+  "frac": 0.1541,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-1": {
+  "frac": 0.0856,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   0
+  ]
+ },
+ "ch1-reg-13": {
+  "frac": 0.0152,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-15": {
+  "frac": 0.0945,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-16": {
+  "frac": 0.012,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-17": {
+  "frac": 0.02,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-2": {
+  "frac": 0.0856,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   0
+  ]
+ },
+ "ch1-reg-20": {
+  "frac": 0.0411,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-23": {
+  "frac": 0.0072,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-29": {
+  "frac": 0.0903,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-30": {
+  "frac": 0.0072,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-31": {
+  "frac": 0.0494,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-32": {
+  "frac": 0.009,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-33": {
+  "frac": 0.0533,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-34": {
+  "frac": 0.0186,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-38": {
+  "frac": 0.0112,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-39": {
+  "frac": 0.0098,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-40": {
+  "frac": 0.0445,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-41": {
+  "frac": 0.0448,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-42": {
+  "frac": 0.0449,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   20
+  ]
+ },
+ "ch1-reg-44": {
+  "frac": 0.0061,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-46": {
+  "frac": 0.0126,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   20
+  ]
+ },
+ "ch1-reg-48": {
+  "frac": 0.0148,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-49": {
+  "frac": 0.0185,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch1-reg-5": {
+  "frac": 0.016,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch10-str-4": {
+  "frac": 0.0229,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch11-hip-1": {
+  "frac": 0.0086,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch11-hip-9": {
+  "frac": 0.0278,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   95,
+   6
+  ]
+ },
+ "ch13-pns-15": {
+  "frac": 0.013,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch13-pns-16": {
+  "frac": 0.0019,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch13-pns-17": {
+  "frac": 0.0111,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch13-pns-18": {
+  "frac": 0.0123,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch13-pns-19": {
+  "frac": 0.0123,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch13-pns-20": {
+  "frac": 0.0121,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch22-anat-13": {
+  "frac": 0.0038,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch22-anat-25": {
+  "frac": 0.0403,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   -90,
+   0
+  ]
+ },
+ "ch5-lay-0": {
+  "frac": 0.1456,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   35,
+   6
+  ]
+ },
+ "ch6-str-13": {
+  "frac": 0.0044,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   20,
+   6
+  ]
+ },
+ "ch6-str-14": {
+  "frac": 0.0644,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   140,
+   20
+  ]
+ },
+ "ch7-thor-11": {
+  "frac": 0.1962,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch7-thor-12": {
+  "frac": 0.0093,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   -138,
+   -56
+  ]
+ },
+ "ch7-thor-13": {
+  "frac": 0.0075,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   -138,
+   -56
+  ]
+ },
+ "ch7-thor-14": {
+  "frac": 0.0258,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   -138,
+   -56
+  ]
+ },
+ "ch7-thor-15": {
+  "frac": 0.0113,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   -138,
+   -56
+  ]
+ },
+ "ch7-thor-16": {
+  "frac": 0.0348,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch7-vert-21": {
+  "frac": 0.0377,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   0
+  ]
+ },
+ "ch7-vert-22": {
+  "frac": 0.0246,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   0
+  ]
+ },
+ "ch7-vert-29": {
+  "frac": 0.0566,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   5
+  ]
+ },
  "ch8-arm-1": {
   "frac": 0.0361,
   "kind": "landmark",
@@ -278,6 +845,24 @@
    6
   ]
  },
+ "ch8-leg-24": {
+  "frac": 0.1552,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   -90,
+   0
+  ]
+ },
+ "ch8-leg-25": {
+  "frac": 0.0419,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   40
+  ]
+ },
  "ch8-leg-3": {
   "frac": 0.023,
   "kind": "landmark",
@@ -518,6 +1103,51 @@
   "status": "ok",
   "view": [
    90,
+   6
+  ]
+ },
+ "ch9-sel-0": {
+  "frac": 0.0205,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   10
+  ]
+ },
+ "ch9-sel-1": {
+  "frac": 0.0042,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   150,
+   -10
+  ]
+ },
+ "ch9-sel-14": {
+  "frac": 0.0023,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   20,
+   6
+  ]
+ },
+ "ch9-sel-2": {
+  "frac": 0.0098,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   0
+  ]
+ },
+ "ch9-sel-5": {
+  "frac": 0.0046,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
    6
   ]
  }

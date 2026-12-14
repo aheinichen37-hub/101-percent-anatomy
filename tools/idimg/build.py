@@ -251,6 +251,19 @@ def write_idimg(card_ids):
     return len(card_ids)
 
 
+def other_made():
+    """Cards whose pictures come from the 3D renders or the drawn diagrams (status ok in their reports)."""
+    out = set()
+    for path in (os.path.join(REPO, "tools", "anat3d", "report3d.json"),
+                 os.path.join(REPO, "tools", "anat3d", "report-landmarks.json"),
+                 os.path.join(REPO, "tools", "diagrams", "report.json")):
+        try:
+            out |= {k for k, v in json.load(open(path)).items() if v.get("status") == "ok"}
+        except (OSError, ValueError):
+            pass
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--decks", help="comma-separated deck ids")
@@ -269,14 +282,9 @@ def main(argv=None):
     if args.cards:
         want = set(overrides) if args.cards == "overrides" else set(args.cards.split(","))
         cards = [c for c in cards if c["card"] in want]
-    # 3D pictures (whole structures and painted landmarks) are made by tools/anat3d; never overwrite them here
-    three_d = set()
-    for f in ("report3d.json", "report-landmarks.json"):
-        try:
-            r3 = json.load(open(os.path.join(REPO, "tools", "anat3d", f)))
-            three_d |= {k for k, v in r3.items() if v.get("status") == "ok"}
-        except (OSError, ValueError):
-            pass
+    # 3D pictures (whole structures and painted landmarks, tools/anat3d) and drawn diagrams (tools/diagrams,
+    # 4.6.0) are made elsewhere; never overwrite them here
+    three_d = other_made()
     cards = [c for c in cards if c["card"] not in three_d]
     if args.limit:
         cards = cards[:args.limit]
@@ -305,7 +313,7 @@ def main(argv=None):
     with open(REPORT, "w") as fh:
         json.dump(report, fh, indent=1, sort_keys=True)
 
-    built = sorted(cid for cid, r in report.items() if r["status"] == "ok")
+    built = sorted({cid for cid, r in report.items() if r["status"] == "ok"} | three_d)
     if not args.no_register:
         write_idimg(built)
     fails = [(c, r["reason"]) for c, r in report.items() if r["status"] == "fail"]
