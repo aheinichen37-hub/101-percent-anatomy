@@ -120,8 +120,10 @@ def build_card(card, override=None):
         return row
 
     try:
+        if override.get("stored"):          # 4.4.0 hand points are in the shipped crop's pixels
+            raise KeyError("use the stored figure")
         img = figures.render_figure(card["fig"], scale=3.0)
-    except (KeyError, ValueError):
+    except (KeyError, ValueError, FileNotFoundError):   # no PDF here: use the shipped crop
         # 24 figures have no caption the text layer exposes, and a few never match
         # confidently. The crop the app already ships is the same framing at lower
         # resolution, which is still worth trying rather than dropping the card.
@@ -149,8 +151,23 @@ def build_card(card, override=None):
         bw, bh = box[2] - box[0], box[3] - box[1]
         if max(bw, bh) < MIN_LONG_SIDE or min(bw, bh) < MIN_SHORT_SIDE:
             box = window_box(img.size, point)
-    covered = labels_mod.cover_labels(img, found)
+    keep = override.get("keep") or []        # areas where a 'label' is really drawing
+    if keep:
+        def _inside(lb):
+            cx, cy = lb.center
+            return any(k[0] <= cx <= k[2] and k[1] <= cy <= k[3] for k in keep)
+        covered = labels_mod.cover_labels(img, [lb for lb in found if not _inside(lb)])
+    else:
+        covered = labels_mod.cover_labels(img, found)
+    if override.get("cover"):                 # hand boxes over text the reader missed
+        from PIL import ImageDraw as _D
+        covered = covered.copy()
+        _d = _D.Draw(covered)
+        for bx in override["cover"]:
+            _d.rectangle(tuple(bx), fill="white")
     pan = panel.crop(covered, box)
+    if override.get("wipe"):                  # second, looser text pass over the crop
+        pan = wipe_text(pan)
     local = (point[0] - box[0], point[1] - box[1])
     if not (0 <= local[0] < pan.width and 0 <= local[1] < pan.height):
         row.update(status="fail", reason="structure fell outside the crop")
@@ -193,6 +210,28 @@ def build_card(card, override=None):
     return row
 
 
+def wipe_text(pan):
+    """White out leftover words the label reader missed (two scales, looser confidence).
+    Only runs on hand-placed cards, where the crop was chosen by eye."""
+    import pytesseract
+    from PIL import ImageDraw as _D
+    out = pan.copy().convert("RGB")
+    d = _D.Draw(out)
+    for scale in (2, 3):
+        big = pan.convert("L").resize((pan.width * scale, pan.height * scale))
+        data = pytesseract.image_to_data(big, config="--psm 11", output_type=pytesseract.Output.DICT)
+        for i, w in enumerate(data["text"]):
+            w = (w or "").strip()
+            if len(re.sub(r"[^A-Za-z]", "", w)) < 3 or float(data["conf"][i]) < 45:
+                continue
+            x, y = data["left"][i] / scale, data["top"][i] / scale
+            ww, hh = data["width"][i] / scale, data["height"][i] / scale
+            if hh > 40 or ww > pan.width * 0.6:      # too big to be a label word
+                continue
+            d.rectangle((x - 3, y - 3, x + ww + 3, y + hh + 3), fill="white")
+    return out
+
+
 def set_idimg(html, card_ids):
     """The page source with its IDIMG set replaced by `card_ids`."""
     ids = ",".join(json.dumps(c) for c in sorted(card_ids))
@@ -230,6 +269,15 @@ def main(argv=None):
     if args.cards:
         want = set(overrides) if args.cards == "overrides" else set(args.cards.split(","))
         cards = [c for c in cards if c["card"] in want]
+    # 3D pictures (whole structures and painted landmarks) are made by tools/anat3d; never overwrite them here
+    three_d = set()
+    for f in ("report3d.json", "report-landmarks.json"):
+        try:
+            r3 = json.load(open(os.path.join(REPO, "tools", "anat3d", f)))
+            three_d |= {k for k, v in r3.items() if v.get("status") == "ok"}
+        except (OSError, ValueError):
+            pass
+    cards = [c for c in cards if c["card"] not in three_d]
     if args.limit:
         cards = cards[:args.limit]
     print(f"{len(cards)} cards", flush=True)

@@ -4,7 +4,28 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.3.0
+Current version: 4.5.0
+
+## 3D landmarks (4.5.0)
+
+Bone features are painted on BodyParts3D meshes by `tools/anat3d/landmark3d.py` (v1.0.0) from the specs in
+`tools/anat3d/landmarks.json`: a view, then seeds (pixels in the 720 px pick render plus a radius in mm, grown
+over the surface), paths (strips along ridges and rims), `near` (where a muscle attaches), `touch` (both
+surfaces of a joint) or `whole` (a whole small bone). Make a grid render to choose seeds with `--pick <card>` or
+`--pickspec name='{...}'`, then build with `--cards`. Data: `git clone` the BodyParts3D repo
+(Kevin-Mattheus-Moerman/BodyParts3D, sparse checkout `assets/BodyParts3D_data/`). `tools/idimg/build.py` and
+`scan_pics.py` skip cards listed in `report-landmarks.json`.
+
+## Pictures batch 1 (4.4.0)
+
+288 identification cards got pictures from the shipped OpenStax figures (figs/*.jpg), each with a
+hand-placed spot. The spots live in `tools/id-overrides.json` (`stored: true`, so a rebuild uses the
+shipped crop's pixels, not a PDF render), with `crop`, `cover` (white boxes), `keep` (areas where the
+label reader's hits are really drawing) and `wipe` (a looser second text pass). Rebuild with
+`python3 tools/idimg/build.py --decks <deck> --cards <ids> --no-register`.
+Still to do (Andrew chose option B, structures plus idea diagrams): about 260 cards, mostly idea
+cards (diagrams to draw) plus structures no shipped figure shows well (arm nerves, IT band, organ of
+Corti, cerebrum/brainstem, tissue types), to source from Wikimedia/Openverse per the image standard.
 
 ## Content rework (4.1.0 pilot: Unit 7; 4.2.0: Units 1-3; 4.3.0: Units 4-28, every unit done)
 

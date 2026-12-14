@@ -1,0 +1,524 @@
+{
+ "ch8-arm-1": {
+  "frac": 0.0361,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-12": {
+  "frac": 0.031,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch8-arm-13": {
+  "frac": 0.0149,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-14": {
+  "frac": 0.0425,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-15": {
+  "frac": 0.0388,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-16": {
+  "frac": 0.0248,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   -90,
+   6
+  ]
+ },
+ "ch8-arm-17": {
+  "frac": 0.0072,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-2": {
+  "frac": 0.0099,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-25": {
+  "frac": 0.0252,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-26": {
+  "frac": 0.0074,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-27": {
+  "frac": 0.0312,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-28": {
+  "frac": 0.0117,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-29": {
+  "frac": 0.0395,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-3": {
+  "frac": 0.0057,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-30": {
+  "frac": 0.0223,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-31": {
+  "frac": 0.0102,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-32": {
+  "frac": 0.0025,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-33": {
+  "frac": 0.0028,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-4": {
+  "frac": 0.0062,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-arm-5": {
+  "frac": 0.0092,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-6": {
+  "frac": 0.0033,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-7": {
+  "frac": 0.0105,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-8": {
+  "frac": 0.0128,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-arm-9": {
+  "frac": 0.0117,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch8-leg-1": {
+  "frac": 0.049,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-leg-11": {
+  "frac": 0.0199,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-leg-12": {
+  "frac": 0.0079,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-leg-13": {
+  "frac": 0.0104,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-leg-2": {
+  "frac": 0.0193,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-leg-22": {
+  "frac": 0.0189,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-leg-23": {
+  "frac": 0.0663,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-leg-3": {
+  "frac": 0.023,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-leg-4": {
+  "frac": 0.0049,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-leg-5": {
+  "frac": 0.0168,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch8-leg-6": {
+  "frac": 0.0628,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch8-pect-10": {
+  "frac": 0.012,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   10
+  ]
+ },
+ "ch8-pect-11": {
+  "frac": 0.0102,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   35
+  ]
+ },
+ "ch8-pect-3": {
+  "frac": 0.0121,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch8-pect-4": {
+  "frac": 0.0068,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-pect-5": {
+  "frac": 0.0147,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   100,
+   10
+  ]
+ },
+ "ch8-pect-6": {
+  "frac": 0.0223,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch8-pect-7": {
+  "frac": 0.0213,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch8-pect-8": {
+  "frac": 0.1047,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   180,
+   6
+  ]
+ },
+ "ch8-pect-9": {
+  "frac": 0.1383,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-pelv-10": {
+  "frac": 0.0542,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-11": {
+  "frac": 0.0353,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-12": {
+  "frac": 0.0173,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-pelv-13": {
+  "frac": 0.0204,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch8-pelv-15": {
+  "frac": 0.002,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-16": {
+  "frac": 0.0691,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   -90,
+   6
+  ]
+ },
+ "ch8-pelv-17": {
+  "frac": 0.0063,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-3": {
+  "frac": 0.0802,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-4": {
+  "frac": 0.0228,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-5": {
+  "frac": 0.0138,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-6": {
+  "frac": 0.0261,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-7": {
+  "frac": 0.0201,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-8": {
+  "frac": 0.0033,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ },
+ "ch8-pelv-9": {
+  "frac": 0.0088,
+  "kind": "landmark",
+  "status": "ok",
+  "view": [
+   90,
+   6
+  ]
+ }
+}

@@ -118,6 +118,13 @@
   "reason": "",
   "status": "ok"
  },
+ "ch1-cav-12": {
+  "deck": "ch1-cav",
+  "fig": "13.17",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch1-cav-2": {
   "deck": "ch1-cav",
   "fig": "1.15",
@@ -135,9 +142,9 @@
  "ch1-cav-4": {
   "deck": "ch1-cav",
   "fig": "1.15",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-cav-5": {
   "deck": "ch1-cav",
@@ -177,9 +184,9 @@
  "ch1-pl-0": {
   "deck": "ch1-pl",
   "fig": "1.14",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-pl-1": {
   "deck": "ch1-pl",
@@ -233,23 +240,23 @@
  "ch1-reg-10": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-11": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "crop is only 51x42",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-12": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "crop is only 89x43",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-13": {
   "deck": "ch1-reg",
@@ -261,9 +268,9 @@
  "ch1-reg-14": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-15": {
   "deck": "ch1-reg",
@@ -289,16 +296,16 @@
  "ch1-reg-18": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "crop is only 54x38",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-19": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-2": {
   "deck": "ch1-reg",
@@ -317,16 +324,16 @@
  "ch1-reg-21": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "crop is only 59x35",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-22": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-23": {
   "deck": "ch1-reg",
@@ -338,37 +345,37 @@
  "ch1-reg-24": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "crop is only 35x31",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-25": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-26": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "crop is only 75x76",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-27": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-28": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "crop is only 40x72",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-29": {
   "deck": "ch1-reg",
@@ -380,9 +387,9 @@
  "ch1-reg-3": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "crop is only 28x33",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-30": {
   "deck": "ch1-reg",
@@ -422,23 +429,23 @@
  "ch1-reg-35": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-36": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-37": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-38": {
   "deck": "ch1-reg",
@@ -457,9 +464,9 @@
  "ch1-reg-4": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-40": {
   "deck": "ch1-reg",
@@ -485,9 +492,9 @@
  "ch1-reg-43": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-44": {
   "deck": "ch1-reg",
@@ -499,9 +506,9 @@
  "ch1-reg-45": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-46": {
   "deck": "ch1-reg",
@@ -510,6 +517,13 @@
   "reason": "crop is only 47x42",
   "status": "fail"
  },
+ "ch1-reg-47": {
+  "deck": "ch1-reg",
+  "fig": "1.12",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch1-reg-5": {
   "deck": "ch1-reg",
   "fig": "1.12",
@@ -517,33 +531,40 @@
   "reason": "no label matched the answer",
   "status": "fail"
  },
+ "ch1-reg-50": {
+  "deck": "ch1-reg",
+  "fig": "1.12",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch1-reg-6": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "crop is only 79x44",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-7": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-8": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-reg-9": {
   "deck": "ch1-reg",
   "fig": "1.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-ser-0": {
   "deck": "ch1-ser",
@@ -558,6 +579,20 @@
   "kind": null,
   "reason": "no label matched the answer",
   "status": "fail"
+ },
+ "ch1-ser-10": {
+  "deck": "ch1-ser",
+  "fig": "1.17",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch1-ser-11": {
+  "deck": "ch1-ser",
+  "fig": "1.17",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch1-ser-2": {
   "deck": "ch1-ser",
@@ -611,9 +646,9 @@
  "ch10-str-0": {
   "deck": "ch10-str",
   "fig": "10.3",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-1": {
   "deck": "ch10-str",
@@ -631,17 +666,17 @@
  },
  "ch10-str-11": {
   "deck": "ch10-str",
-  "fig": "10.5",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "10.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-12": {
   "deck": "ch10-str",
-  "fig": "10.5",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "10.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-13": {
   "deck": "ch10-str",
@@ -652,38 +687,38 @@
  },
  "ch10-str-14": {
   "deck": "ch10-str",
-  "fig": "10.5",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "10.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-15": {
   "deck": "ch10-str",
-  "fig": "10.5",
-  "kind": null,
-  "reason": "crop is only 197x171",
-  "status": "fail"
+  "fig": "10.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-16": {
   "deck": "ch10-str",
-  "fig": "10.5",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "10.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-17": {
   "deck": "ch10-str",
-  "fig": "10.5",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "10.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-18": {
   "deck": "ch10-str",
   "fig": "10.6",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-19": {
   "deck": "ch10-str",
@@ -709,9 +744,9 @@
  "ch10-str-21": {
   "deck": "ch10-str",
   "fig": "10.7",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-22": {
   "deck": "ch10-str",
@@ -723,9 +758,9 @@
  "ch10-str-3": {
   "deck": "ch10-str",
   "fig": "10.3",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-4": {
   "deck": "ch10-str",
@@ -737,9 +772,9 @@
  "ch10-str-5": {
   "deck": "ch10-str",
   "fig": "10.4",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-6": {
   "deck": "ch10-str",
@@ -750,17 +785,17 @@
  },
  "ch10-str-7": {
   "deck": "ch10-str",
-  "fig": "10.4",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "10.6",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-8": {
   "deck": "ch10-str",
   "fig": "10.4",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch10-str-9": {
   "deck": "ch10-str",
@@ -920,6 +955,13 @@
   "deck": "ch11-back",
   "fig": "11.15",
   "kind": "blob",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch11-back-9": {
+  "deck": "ch11-back",
+  "fig": "11.14",
+  "kind": "circle",
   "reason": "",
   "status": "ok"
  },
@@ -1217,6 +1259,13 @@
   "reason": "",
   "status": "ok"
  },
+ "ch11-hip-8": {
+  "deck": "ch11-hip",
+  "fig": "11.29",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch11-leg-0": {
   "deck": "ch11-leg",
   "fig": "11.32",
@@ -1228,6 +1277,13 @@
   "deck": "ch11-leg",
   "fig": "11.32",
   "kind": "blob",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch11-leg-10": {
+  "deck": "ch11-leg",
+  "fig": "11.32",
+  "kind": "circle",
   "reason": "",
   "status": "ok"
  },
@@ -1263,6 +1319,27 @@
   "deck": "ch11-leg",
   "fig": "11.32",
   "kind": "blob",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch11-leg-7": {
+  "deck": "ch11-leg",
+  "fig": "11.32",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch11-leg-8": {
+  "deck": "ch11-leg",
+  "fig": "11.32",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch11-leg-9": {
+  "deck": "ch11-leg",
+  "fig": "11.32",
+  "kind": "circle",
   "reason": "",
   "status": "ok"
  },
@@ -1548,24 +1625,24 @@
  },
  "ch12-cell-1": {
   "deck": "ch12-cell",
-  "fig": "12.10",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "12.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch12-cell-10": {
   "deck": "ch12-cell",
   "fig": "12.9",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch12-cell-11": {
   "deck": "ch12-cell",
   "fig": "12.9",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch12-cell-12": {
   "deck": "ch12-cell",
@@ -1576,10 +1653,10 @@
  },
  "ch12-cell-13": {
   "deck": "ch12-cell",
-  "fig": "12.11",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "12.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch12-cell-14": {
   "deck": "ch12-cell",
@@ -1618,17 +1695,17 @@
  },
  "ch12-cell-2": {
   "deck": "ch12-cell",
-  "fig": "12.9",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "12.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch12-cell-3": {
   "deck": "ch12-cell",
-  "fig": "12.13",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "12.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch12-cell-4": {
   "deck": "ch12-cell",
@@ -1646,10 +1723,10 @@
  },
  "ch12-cell-6": {
   "deck": "ch12-cell",
-  "fig": "12.14",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "12.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch12-cell-7": {
   "deck": "ch12-cell",
@@ -1660,17 +1737,17 @@
  },
  "ch12-cell-8": {
   "deck": "ch12-cell",
-  "fig": "12.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "12.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch12-cell-9": {
   "deck": "ch12-cell",
-  "fig": "12.8",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "12.9",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-cn-0": {
   "deck": "ch13-cn",
@@ -1681,10 +1758,10 @@
  },
  "ch13-cn-1": {
   "deck": "ch13-cn",
-  "fig": "13.20",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "13.23",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-cn-10": {
   "deck": "ch13-cn",
@@ -1772,31 +1849,31 @@
  },
  "ch13-cns-1": {
   "deck": "ch13-cns",
-  "fig": "13.7",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "13.17",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-cns-10": {
   "deck": "ch13-cns",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "13.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-cns-11": {
   "deck": "ch13-cns",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "13.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-cns-12": {
   "deck": "ch13-cns",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "13.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-cns-13": {
   "deck": "ch13-cns",
@@ -1828,10 +1905,10 @@
  },
  "ch13-cns-17": {
   "deck": "ch13-cns",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "13.23",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-cns-18": {
   "deck": "ch13-cns",
@@ -1878,9 +1955,9 @@
  "ch13-cns-3": {
   "deck": "ch13-cns",
   "fig": "13.7",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-cns-4": {
   "deck": "ch13-cns",
@@ -1926,10 +2003,10 @@
  },
  "ch13-csf-0": {
   "deck": "ch13-csf",
-  "fig": "13.5",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "13.17",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-csf-1": {
   "deck": "ch13-csf",
@@ -1940,17 +2017,17 @@
  },
  "ch13-csf-10": {
   "deck": "ch13-csf",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "13.18",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-csf-11": {
   "deck": "ch13-csf",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "13.18",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-csf-12": {
   "deck": "ch13-csf",
@@ -1961,10 +2038,10 @@
  },
  "ch13-csf-13": {
   "deck": "ch13-csf",
-  "fig": "13.16",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "13.17",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-csf-14": {
   "deck": "ch13-csf",
@@ -2011,9 +2088,9 @@
  "ch13-csf-6": {
   "deck": "ch13-csf",
   "fig": "13.18",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-csf-7": {
   "deck": "ch13-csf",
@@ -2031,10 +2108,10 @@
  },
  "ch13-csf-9": {
   "deck": "ch13-csf",
-  "fig": "13.11",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "13.18",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-pns-0": {
   "deck": "ch13-pns",
@@ -2060,9 +2137,9 @@
  "ch13-pns-11": {
   "deck": "ch13-pns",
   "fig": "13.24",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-pns-12": {
   "deck": "ch13-pns",
@@ -2098,6 +2175,20 @@
   "kind": null,
   "reason": "no label matched the answer",
   "status": "fail"
+ },
+ "ch13-pns-21": {
+  "deck": "ch13-pns",
+  "fig": "13.24",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch13-pns-22": {
+  "deck": "ch13-pns",
+  "fig": "13.24",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch13-pns-3": {
   "deck": "ch13-pns",
@@ -2164,10 +2255,10 @@
  },
  "ch14-spec-10": {
   "deck": "ch14-spec",
-  "fig": "14.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "14.5",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch14-spec-11": {
   "deck": "ch14-spec",
@@ -2192,17 +2283,17 @@
  },
  "ch14-spec-14": {
   "deck": "ch14-spec",
-  "fig": "14.24",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "14.15",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch14-spec-15": {
   "deck": "ch14-spec",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "14.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch14-spec-16": {
   "deck": "ch14-spec",
@@ -2214,23 +2305,23 @@
  "ch14-spec-17": {
   "deck": "ch14-spec",
   "fig": "14.15",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch14-spec-18": {
   "deck": "ch14-spec",
   "fig": "14.15",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch14-spec-19": {
   "deck": "ch14-spec",
   "fig": "14.15",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch14-spec-2": {
   "deck": "ch14-spec",
@@ -2238,6 +2329,20 @@
   "kind": null,
   "reason": "card has no textbook figure",
   "status": "skip"
+ },
+ "ch14-spec-20": {
+  "deck": "ch14-spec",
+  "fig": "14.15",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch14-spec-21": {
+  "deck": "ch14-spec",
+  "fig": "14.5",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch14-spec-3": {
   "deck": "ch14-spec",
@@ -2249,9 +2354,9 @@
  "ch14-spec-4": {
   "deck": "ch14-spec",
   "fig": "14.4",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch14-spec-5": {
   "deck": "ch14-spec",
@@ -2277,9 +2382,9 @@
  "ch14-spec-8": {
   "deck": "ch14-spec",
   "fig": "14.5",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch14-spec-9": {
   "deck": "ch14-spec",
@@ -2319,16 +2424,16 @@
  "ch18-wbc-12": {
   "deck": "ch18-wbc",
   "fig": "18.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch18-wbc-13": {
   "deck": "ch18-wbc",
   "fig": "18.12",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch18-wbc-14": {
   "deck": "ch18-wbc",
@@ -2346,38 +2451,38 @@
  },
  "ch18-wbc-3": {
   "deck": "ch18-wbc",
-  "fig": "18.10",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "fig": "18.11",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch18-wbc-4": {
   "deck": "ch18-wbc",
-  "fig": "18.10",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "fig": "18.11",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch18-wbc-5": {
   "deck": "ch18-wbc",
   "fig": "18.11",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch18-wbc-6": {
   "deck": "ch18-wbc",
   "fig": "18.4",
-  "kind": null,
-  "reason": "crop is only 40x41",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch18-wbc-7": {
   "deck": "ch18-wbc",
   "fig": "18.10",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch18-wbc-8": {
   "deck": "ch18-wbc",
@@ -2402,24 +2507,24 @@
  },
  "ch19-anat-1": {
   "deck": "ch19-anat",
-  "fig": "19.6",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "19.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-10": {
   "deck": "ch19-anat",
-  "fig": "19.10",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "19.9",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-11": {
   "deck": "ch19-anat",
-  "fig": "19.11",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "19.9",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-12": {
   "deck": "ch19-anat",
@@ -2466,16 +2571,16 @@
  "ch19-anat-18": {
   "deck": "ch19-anat",
   "fig": "19.9",
-  "kind": null,
-  "reason": "crop is only 136x76",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-19": {
   "deck": "ch19-anat",
   "fig": "19.9",
-  "kind": null,
-  "reason": "crop is only 131x76",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-2": {
   "deck": "ch19-anat",
@@ -2493,17 +2598,17 @@
  },
  "ch19-anat-21": {
   "deck": "ch19-anat",
-  "fig": "19.16",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "19.6",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-22": {
   "deck": "ch19-anat",
-  "fig": "19.15",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "19.6",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-23": {
   "deck": "ch19-anat",
@@ -2514,10 +2619,10 @@
  },
  "ch19-anat-24": {
   "deck": "ch19-anat",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "19.9",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-3": {
   "deck": "ch19-anat",
@@ -2528,10 +2633,10 @@
  },
  "ch19-anat-4": {
   "deck": "ch19-anat",
-  "fig": "19.8",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "19.9",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-5": {
   "deck": "ch19-anat",
@@ -2556,31 +2661,31 @@
  },
  "ch19-anat-8": {
   "deck": "ch19-anat",
-  "fig": "19.13",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "19.9",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-anat-9": {
   "deck": "ch19-anat",
-  "fig": "19.13",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "19.9",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-cond-0": {
   "deck": "ch19-cond",
-  "fig": "19.20",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "19.18",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-cond-1": {
   "deck": "ch19-cond",
   "fig": "19.18",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-cond-10": {
   "deck": "ch19-cond",
@@ -2612,24 +2717,24 @@
  },
  "ch19-cond-2": {
   "deck": "ch19-cond",
-  "fig": "19.19",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "19.18",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-cond-3": {
   "deck": "ch19-cond",
   "fig": "19.18",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-cond-4": {
   "deck": "ch19-cond",
   "fig": "19.18",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-cond-5": {
   "deck": "ch19-cond",
@@ -2641,9 +2746,9 @@
  "ch19-cond-6": {
   "deck": "ch19-cond",
   "fig": "19.23",
-  "kind": null,
-  "reason": "crop is only 231x245",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-cond-7": {
   "deck": "ch19-cond",
@@ -2655,9 +2760,9 @@
  "ch19-cond-8": {
   "deck": "ch19-cond",
   "fig": "19.23",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch19-cond-9": {
   "deck": "ch19-cond",
@@ -2669,23 +2774,23 @@
  "ch20-art-0": {
   "deck": "ch20-art",
   "fig": "20.25",
-  "kind": null,
-  "reason": "crop is only 48x156",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-1": {
   "deck": "ch20-art",
   "fig": "20.25",
-  "kind": null,
-  "reason": "crop is only 47x138",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-10": {
   "deck": "ch20-art",
   "fig": "20.11",
-  "kind": null,
-  "reason": "crop is only 75x69",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-11": {
   "deck": "ch20-art",
@@ -2717,101 +2822,101 @@
  },
  "ch20-art-15": {
   "deck": "ch20-art",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "20.28",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-16": {
   "deck": "ch20-art",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "20.28",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-17": {
   "deck": "ch20-art",
-  "fig": "20.19",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.28",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-18": {
   "deck": "ch20-art",
-  "fig": "20.30",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.33",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-19": {
   "deck": "ch20-art",
   "fig": "20.33",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-2": {
   "deck": "ch20-art",
-  "fig": "20.23",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.25",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-20": {
   "deck": "ch20-art",
-  "fig": "20.41",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "20.33",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-21": {
   "deck": "ch20-art",
-  "fig": "20.34",
-  "kind": null,
-  "reason": "crop is only 28x31",
-  "status": "fail"
+  "fig": "20.33",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-3": {
   "deck": "ch20-art",
-  "fig": "20.26",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.11",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-4": {
   "deck": "ch20-art",
   "fig": "20.26",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-5": {
   "deck": "ch20-art",
   "fig": "20.26",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-6": {
   "deck": "ch20-art",
-  "fig": "20.26",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.25",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-7": {
   "deck": "ch20-art",
   "fig": "20.26",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-8": {
   "deck": "ch20-art",
-  "fig": "20.26",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.31",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-art-9": {
   "deck": "ch20-art",
@@ -2830,51 +2935,51 @@
  "ch20-str-1": {
   "deck": "ch20-str",
   "fig": "20.4",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-10": {
   "deck": "ch20-str",
   "fig": "20.4",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-11": {
   "deck": "ch20-str",
   "fig": "20.5",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-12": {
   "deck": "ch20-str",
   "fig": "20.5",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-13": {
   "deck": "ch20-str",
   "fig": "20.5",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-14": {
   "deck": "ch20-str",
   "fig": "20.6",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-15": {
   "deck": "ch20-str",
   "fig": "20.7",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-16": {
   "deck": "ch20-str",
@@ -2899,17 +3004,17 @@
  },
  "ch20-str-2": {
   "deck": "ch20-str",
-  "fig": "20.5",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.6",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-3": {
   "deck": "ch20-str",
-  "fig": "20.7",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "20.6",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-4": {
   "deck": "ch20-str",
@@ -2927,10 +3032,10 @@
  },
  "ch20-str-6": {
   "deck": "ch20-str",
-  "fig": "20.3",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "20.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-str-7": {
   "deck": "ch20-str",
@@ -2949,9 +3054,9 @@
  "ch20-str-9": {
   "deck": "ch20-str",
   "fig": "20.4",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-vein-0": {
   "deck": "ch20-vein",
@@ -2976,17 +3081,17 @@
  },
  "ch20-vein-11": {
   "deck": "ch20-vein",
-  "fig": "20.43",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.36",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-vein-12": {
   "deck": "ch20-vein",
-  "fig": "20.40",
-  "kind": null,
-  "reason": "crop is only 26x59",
-  "status": "fail"
+  "fig": "20.36",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-vein-13": {
   "deck": "ch20-vein",
@@ -2997,10 +3102,10 @@
  },
  "ch20-vein-14": {
   "deck": "ch20-vein",
-  "fig": "20.33",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "20.41",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-vein-15": {
   "deck": "ch20-vein",
@@ -3032,10 +3137,10 @@
  },
  "ch20-vein-2": {
   "deck": "ch20-vein",
-  "fig": "20.23",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-vein-3": {
   "deck": "ch20-vein",
@@ -3053,10 +3158,10 @@
  },
  "ch20-vein-5": {
   "deck": "ch20-vein",
-  "fig": "20.23",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "20.36",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch20-vein-6": {
   "deck": "ch20-vein",
@@ -3096,30 +3201,30 @@
  "ch21-lym-1": {
   "deck": "ch21-lym",
   "fig": "21.3",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch21-lym-10": {
   "deck": "ch21-lym",
   "fig": "21.9",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch21-lym-11": {
   "deck": "ch21-lym",
   "fig": "21.9",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch21-lym-12": {
   "deck": "ch21-lym",
-  "fig": "21.10",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "21.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch21-lym-13": {
   "deck": "ch21-lym",
@@ -3130,10 +3235,10 @@
  },
  "ch21-lym-14": {
   "deck": "ch21-lym",
-  "fig": "21.27",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "21.11",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch21-lym-15": {
   "deck": "ch21-lym",
@@ -3151,10 +3256,10 @@
  },
  "ch21-lym-2": {
   "deck": "ch21-lym",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "23.19",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch21-lym-3": {
   "deck": "ch21-lym",
@@ -3165,10 +3270,10 @@
  },
  "ch21-lym-4": {
   "deck": "ch21-lym",
-  "fig": "21.4",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "21.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch21-lym-5": {
   "deck": "ch21-lym",
@@ -3179,10 +3284,10 @@
  },
  "ch21-lym-6": {
   "deck": "ch21-lym",
-  "fig": "21.8",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "21.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch21-lym-7": {
   "deck": "ch21-lym",
@@ -3201,9 +3306,9 @@
  "ch21-lym-9": {
   "deck": "ch21-lym",
   "fig": "21.9",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-0": {
   "deck": "ch22-anat",
@@ -3229,9 +3334,9 @@
  "ch22-anat-11": {
   "deck": "ch22-anat",
   "fig": "22.8",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-12": {
   "deck": "ch22-anat",
@@ -3249,10 +3354,10 @@
  },
  "ch22-anat-14": {
   "deck": "ch22-anat",
-  "fig": "22.9",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "22.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-15": {
   "deck": "ch22-anat",
@@ -3263,17 +3368,17 @@
  },
  "ch22-anat-16": {
   "deck": "ch22-anat",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "22.10",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-17": {
   "deck": "ch22-anat",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "22.10",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-18": {
   "deck": "ch22-anat",
@@ -3319,10 +3424,10 @@
  },
  "ch22-anat-23": {
   "deck": "ch22-anat",
-  "fig": "22.22",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "22.11",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-24": {
   "deck": "ch22-anat",
@@ -3347,38 +3452,38 @@
  },
  "ch22-anat-4": {
   "deck": "ch22-anat",
-  "fig": "22.6",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "22.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-5": {
   "deck": "ch22-anat",
   "fig": "22.6",
-  "kind": null,
-  "reason": "crop is only 91x58",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-6": {
   "deck": "ch22-anat",
   "fig": "22.6",
-  "kind": null,
-  "reason": "crop is only 111x204",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-7": {
   "deck": "ch22-anat",
   "fig": "22.6",
-  "kind": null,
-  "reason": "crop is only 111x204",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-8": {
   "deck": "ch22-anat",
-  "fig": "22.7",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "22.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch22-anat-9": {
   "deck": "ch22-anat",
@@ -3389,10 +3494,10 @@
  },
  "ch23-acc-0": {
   "deck": "ch23-acc",
-  "fig": "23.25",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-acc-1": {
   "deck": "ch23-acc",
@@ -3403,10 +3508,10 @@
  },
  "ch23-acc-10": {
   "deck": "ch23-acc",
-  "fig": "23.26",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-acc-11": {
   "deck": "ch23-acc",
@@ -3487,10 +3592,10 @@
  },
  "ch23-acc-7": {
   "deck": "ch23-acc",
-  "fig": "23.27",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-acc-8": {
   "deck": "ch23-acc",
@@ -3550,10 +3655,10 @@
  },
  "ch23-int-14": {
   "deck": "ch23-int",
-  "fig": "23.21",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-int-15": {
   "deck": "ch23-int",
@@ -3565,16 +3670,16 @@
  "ch23-int-16": {
   "deck": "ch23-int",
   "fig": "23.23",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-int-17": {
   "deck": "ch23-int",
   "fig": "23.23",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-int-18": {
   "deck": "ch23-int",
@@ -3606,24 +3711,24 @@
  },
  "ch23-int-4": {
   "deck": "ch23-int",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "23.19",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-int-5": {
   "deck": "ch23-int",
   "fig": "23.19",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-int-6": {
   "deck": "ch23-int",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "23.19",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-int-7": {
   "deck": "ch23-int",
@@ -3634,10 +3739,10 @@
  },
  "ch23-int-8": {
   "deck": "ch23-int",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-int-9": {
   "deck": "ch23-int",
@@ -3648,10 +3753,10 @@
  },
  "ch23-mouth-0": {
   "deck": "ch23-mouth",
-  "fig": "23.7",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-mouth-1": {
   "deck": "ch23-mouth",
@@ -3718,10 +3823,10 @@
  },
  "ch23-mouth-18": {
   "deck": "ch23-mouth",
-  "fig": "23.13",
-  "kind": null,
-  "reason": "crop is only 44x130",
-  "status": "fail"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-mouth-19": {
   "deck": "ch23-mouth",
@@ -3753,24 +3858,24 @@
  },
  "ch23-mouth-4": {
   "deck": "ch23-mouth",
-  "fig": "23.8",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-mouth-5": {
   "deck": "ch23-mouth",
-  "fig": "23.9",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-mouth-6": {
   "deck": "ch23-mouth",
-  "fig": "23.9",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "23.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-mouth-7": {
   "deck": "ch23-mouth",
@@ -3879,10 +3984,10 @@
  },
  "ch23-stom-2": {
   "deck": "ch23-stom",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "23.15",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-stom-3": {
   "deck": "ch23-stom",
@@ -3893,10 +3998,10 @@
  },
  "ch23-stom-4": {
   "deck": "ch23-stom",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "23.15",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch23-stom-5": {
   "deck": "ch23-stom",
@@ -3956,17 +4061,17 @@
  },
  "ch25-anat-11": {
   "deck": "ch25-anat",
-  "fig": "25.6",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "25.3",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-anat-12": {
   "deck": "ch25-anat",
-  "fig": "25.4",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "25.3",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-anat-13": {
   "deck": "ch25-anat",
@@ -3977,31 +4082,31 @@
  },
  "ch25-anat-14": {
   "deck": "ch25-anat",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "25.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-anat-15": {
   "deck": "ch25-anat",
   "fig": "25.3",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-anat-16": {
   "deck": "ch25-anat",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "25.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-anat-17": {
   "deck": "ch25-anat",
-  "fig": "-",
-  "kind": null,
-  "reason": "card has no textbook figure",
-  "status": "skip"
+  "fig": "25.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-anat-18": {
   "deck": "ch25-anat",
@@ -4145,17 +4250,17 @@
  },
  "ch25-neph-16": {
   "deck": "ch25-neph",
-  "fig": "25.14",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "25.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-neph-17": {
   "deck": "ch25-neph",
-  "fig": "25.14",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "25.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-neph-18": {
   "deck": "ch25-neph",
@@ -4187,24 +4292,24 @@
  },
  "ch25-neph-4": {
   "deck": "ch25-neph",
-  "fig": "25.11",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "25.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-neph-5": {
   "deck": "ch25-neph",
-  "fig": "25.14",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "25.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-neph-6": {
   "deck": "ch25-neph",
-  "fig": "25.10",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "25.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch25-neph-7": {
   "deck": "ch25-neph",
@@ -4230,16 +4335,16 @@
  "ch27-fem-0": {
   "deck": "ch27-fem",
   "fig": "27.14",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-fem-1": {
   "deck": "ch27-fem",
   "fig": "27.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-fem-10": {
   "deck": "ch27-fem",
@@ -4307,9 +4412,9 @@
  "ch27-fem-2": {
   "deck": "ch27-fem",
   "fig": "27.14",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-fem-3": {
   "deck": "ch27-fem",
@@ -4327,10 +4432,10 @@
  },
  "ch27-fem-5": {
   "deck": "ch27-fem",
-  "fig": "27.14",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "25.3",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-fem-6": {
   "deck": "ch27-fem",
@@ -4348,10 +4453,10 @@
  },
  "ch27-fem-8": {
   "deck": "ch27-fem",
-  "fig": "27.15",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "27.14",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-fem-9": {
   "deck": "ch27-fem",
@@ -4369,10 +4474,10 @@
  },
  "ch27-male-1": {
   "deck": "ch27-male",
-  "fig": "27.3",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "27.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-male-10": {
   "deck": "ch27-male",
@@ -4404,10 +4509,10 @@
  },
  "ch27-male-14": {
   "deck": "ch27-male",
-  "fig": "27.7",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "27.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-male-15": {
   "deck": "ch27-male",
@@ -4432,10 +4537,10 @@
  },
  "ch27-male-2": {
   "deck": "ch27-male",
-  "fig": "27.3",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "fig": "27.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-male-3": {
   "deck": "ch27-male",
@@ -4460,17 +4565,17 @@
  },
  "ch27-male-6": {
   "deck": "ch27-male",
-  "fig": "27.4",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "27.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-male-7": {
   "deck": "ch27-male",
   "fig": "27.2",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch27-male-8": {
   "deck": "ch27-male",
@@ -4565,10 +4670,10 @@
  },
  "ch4-ct-19": {
   "deck": "ch4-ct",
-  "fig": "4.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "4.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-ct-2": {
   "deck": "ch4-ct",
@@ -4586,10 +4691,10 @@
  },
  "ch4-ct-21": {
   "deck": "ch4-ct",
-  "fig": "4.17",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "18.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-ct-22": {
   "deck": "ch4-ct",
@@ -4605,6 +4710,13 @@
   "reason": "no label matched the answer",
   "status": "fail"
  },
+ "ch4-ct-24": {
+  "deck": "ch4-ct",
+  "fig": "4.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch4-ct-3": {
   "deck": "ch4-ct",
   "fig": "4.13",
@@ -4615,9 +4727,9 @@
  "ch4-ct-4": {
   "deck": "ch4-ct",
   "fig": "4.12",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-ct-5": {
   "deck": "ch4-ct",
@@ -4677,10 +4789,10 @@
  },
  "ch4-epi-11": {
   "deck": "ch4-epi",
-  "fig": "4.8",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "4.6",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-12": {
   "deck": "ch4-epi",
@@ -4698,45 +4810,45 @@
  },
  "ch4-epi-14": {
   "deck": "ch4-epi",
-  "fig": "4.6",
-  "kind": null,
-  "reason": "crop is only 76x62",
-  "status": "fail"
+  "fig": "4.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-15": {
   "deck": "ch4-epi",
   "fig": "4.6",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-16": {
   "deck": "ch4-epi",
   "fig": "4.6",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-17": {
   "deck": "ch4-epi",
   "fig": "4.6",
-  "kind": null,
-  "reason": "crop is only 50x35",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-18": {
   "deck": "ch4-epi",
-  "fig": "4.6",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "fig": "4.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-19": {
   "deck": "ch4-epi",
-  "fig": "4.6",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "4.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-2": {
   "deck": "ch4-epi",
@@ -4769,23 +4881,23 @@
  "ch4-epi-23": {
   "deck": "ch4-epi",
   "fig": "4.10",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-24": {
   "deck": "ch4-epi",
   "fig": "4.10",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-25": {
   "deck": "ch4-epi",
-  "fig": "4.11",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "4.10",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-3": {
   "deck": "ch4-epi",
@@ -4804,9 +4916,9 @@
  "ch4-epi-5": {
   "deck": "ch4-epi",
   "fig": "4.5",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-6": {
   "deck": "ch4-epi",
@@ -4818,9 +4930,9 @@
  "ch4-epi-7": {
   "deck": "ch4-epi",
   "fig": "4.5",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch4-epi-8": {
   "deck": "ch4-epi",
@@ -4838,10 +4950,10 @@
  },
  "ch5-acc-0": {
   "deck": "ch5-acc",
-  "fig": "5.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "5.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch5-acc-1": {
   "deck": "ch5-acc",
@@ -4867,23 +4979,23 @@
  "ch5-acc-12": {
   "deck": "ch5-acc",
   "fig": "5.13",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch5-acc-13": {
   "deck": "ch5-acc",
   "fig": "5.13",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch5-acc-14": {
   "deck": "ch5-acc",
   "fig": "5.14",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch5-acc-15": {
   "deck": "ch5-acc",
@@ -4908,10 +5020,10 @@
  },
  "ch5-acc-2": {
   "deck": "ch5-acc",
-  "fig": "5.11",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "5.2",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch5-acc-3": {
   "deck": "ch5-acc",
@@ -4958,9 +5070,9 @@
  "ch5-acc-9": {
   "deck": "ch5-acc",
   "fig": "5.13",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch5-lay-0": {
   "deck": "ch5-lay",
@@ -5013,10 +5125,10 @@
  },
  "ch5-lay-7": {
   "deck": "ch5-lay",
-  "fig": "5.2",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "5.5",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch5-lay-8": {
   "deck": "ch5-lay",
@@ -5069,17 +5181,17 @@
  },
  "ch5-str-6": {
   "deck": "ch5-str",
-  "fig": "5.6",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "5.5",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch5-str-7": {
   "deck": "ch5-str",
-  "fig": "5.6",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "5.5",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch5-str-8": {
   "deck": "ch5-str",
@@ -5098,23 +5210,23 @@
  "ch6-cell-0": {
   "deck": "ch6-cell",
   "fig": "6.11",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-cell-1": {
   "deck": "ch6-cell",
   "fig": "6.11",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-cell-10": {
   "deck": "ch6-cell",
   "fig": "6.13",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-cell-11": {
   "deck": "ch6-cell",
@@ -5125,10 +5237,10 @@
  },
  "ch6-cell-12": {
   "deck": "ch6-cell",
-  "fig": "6.11",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "6.16",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-cell-13": {
   "deck": "ch6-cell",
@@ -5140,30 +5252,30 @@
  "ch6-cell-2": {
   "deck": "ch6-cell",
   "fig": "6.11",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-cell-3": {
   "deck": "ch6-cell",
   "fig": "6.11",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-cell-4": {
   "deck": "ch6-cell",
-  "fig": "6.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "6.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-cell-5": {
   "deck": "ch6-cell",
-  "fig": "6.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "6.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-cell-6": {
   "deck": "ch6-cell",
@@ -5188,10 +5300,10 @@
  },
  "ch6-cell-9": {
   "deck": "ch6-cell",
-  "fig": "6.12",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "6.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-str-0": {
   "deck": "ch6-str",
@@ -5209,10 +5321,10 @@
  },
  "ch6-str-10": {
   "deck": "ch6-str",
-  "fig": "6.9",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "6.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-str-11": {
   "deck": "ch6-str",
@@ -5252,30 +5364,30 @@
  "ch6-str-16": {
   "deck": "ch6-str",
   "fig": "6.10",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-str-17": {
   "deck": "ch6-str",
   "fig": "6.10",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-str-18": {
   "deck": "ch6-str",
   "fig": "6.10",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-str-2": {
   "deck": "ch6-str",
   "fig": "6.7",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-str-3": {
   "deck": "ch6-str",
@@ -5286,10 +5398,10 @@
  },
  "ch6-str-4": {
   "deck": "ch6-str",
-  "fig": "6.7",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "6.17",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-str-5": {
   "deck": "ch6-str",
@@ -5300,17 +5412,17 @@
  },
  "ch6-str-6": {
   "deck": "ch6-str",
-  "fig": "6.8",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "6.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-str-7": {
   "deck": "ch6-str",
-  "fig": "6.8",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "fig": "6.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch6-str-8": {
   "deck": "ch6-str",
@@ -5505,6 +5617,83 @@
   "deck": "ch7-skull",
   "fig": "7.14",
   "kind": "blob",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-35": {
+  "deck": "ch7-skull",
+  "fig": "7.15",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-36": {
+  "deck": "ch7-skull",
+  "fig": "7.15",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-37": {
+  "deck": "ch7-skull",
+  "fig": "7.15",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-38": {
+  "deck": "ch7-skull",
+  "fig": "7.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-39": {
+  "deck": "ch7-skull",
+  "fig": "7.16",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-40": {
+  "deck": "ch7-skull",
+  "fig": "7.16",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-41": {
+  "deck": "ch7-skull",
+  "fig": "7.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-42": {
+  "deck": "ch7-skull",
+  "fig": "7.8",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-43": {
+  "deck": "ch7-skull",
+  "fig": "7.16",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-44": {
+  "deck": "ch7-skull",
+  "fig": "7.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-skull-46": {
+  "deck": "ch7-skull",
+  "fig": "7.8",
+  "kind": "circle",
   "reason": "",
   "status": "ok"
  },
@@ -5760,10 +5949,59 @@
   "reason": "",
   "status": "ok"
  },
+ "ch7-vert-26": {
+  "deck": "ch7-vert",
+  "fig": "7.25",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-vert-27": {
+  "deck": "ch7-vert",
+  "fig": "7.25",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-vert-28": {
+  "deck": "ch7-vert",
+  "fig": "7.25",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch7-vert-3": {
   "deck": "ch7-vert",
   "fig": "7.28",
   "kind": "blob",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-vert-30": {
+  "deck": "ch7-vert",
+  "fig": "7.29",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-vert-31": {
+  "deck": "ch7-vert",
+  "fig": "7.29",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-vert-32": {
+  "deck": "ch7-vert",
+  "fig": "7.29",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch7-vert-33": {
+  "deck": "ch7-vert",
+  "fig": "7.29",
+  "kind": "circle",
   "reason": "",
   "status": "ok"
  },
@@ -5935,10 +6173,66 @@
   "reason": "",
   "status": "ok"
  },
+ "ch8-arm-25": {
+  "deck": "ch8-arm",
+  "fig": "8.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch8-arm-26": {
+  "deck": "ch8-arm",
+  "fig": "8.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch8-arm-27": {
+  "deck": "ch8-arm",
+  "fig": "8.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch8-arm-28": {
+  "deck": "ch8-arm",
+  "fig": "8.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch8-arm-29": {
+  "deck": "ch8-arm",
+  "fig": "8.7",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch8-arm-3": {
   "deck": "ch8-arm",
   "fig": "8.5",
   "kind": "blob",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch8-arm-30": {
+  "deck": "ch8-arm",
+  "fig": "8.5",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch8-arm-31": {
+  "deck": "ch8-arm",
+  "fig": "8.5",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch8-arm-33": {
+  "deck": "ch8-arm",
+  "fig": "8.5",
+  "kind": "circle",
   "reason": "",
   "status": "ok"
  },
@@ -6180,6 +6474,13 @@
   "reason": "",
   "status": "ok"
  },
+ "ch8-pect-4": {
+  "deck": "ch8-pect",
+  "fig": "8.4",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch8-pect-5": {
   "deck": "ch8-pect",
   "fig": "8.4",
@@ -6264,6 +6565,27 @@
   "reason": "leader line not found",
   "status": "fail"
  },
+ "ch8-pelv-15": {
+  "deck": "ch8-pelv",
+  "fig": "8.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch8-pelv-16": {
+  "deck": "ch8-pelv",
+  "fig": "6.10",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch8-pelv-17": {
+  "deck": "ch8-pelv",
+  "fig": "8.13",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch8-pelv-2": {
   "deck": "ch8-pelv",
   "fig": "8.13",
@@ -6337,9 +6659,9 @@
  "ch9-sel-10": {
   "deck": "ch9-sel",
   "fig": "9.19",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-sel-11": {
   "deck": "ch9-sel",
@@ -6351,9 +6673,9 @@
  "ch9-sel-12": {
   "deck": "ch9-sel",
   "fig": "9.19",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-sel-13": {
   "deck": "ch9-sel",
@@ -6369,6 +6691,20 @@
   "reason": "no label matched the answer",
   "status": "fail"
  },
+ "ch9-sel-15": {
+  "deck": "ch9-sel",
+  "fig": "9.18",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
+ "ch9-sel-16": {
+  "deck": "ch9-sel",
+  "fig": "9.19",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
+ },
  "ch9-sel-2": {
   "deck": "ch9-sel",
   "fig": "9.15",
@@ -6379,9 +6715,9 @@
  "ch9-sel-3": {
   "deck": "ch9-sel",
   "fig": "9.16",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-sel-4": {
   "deck": "ch9-sel",
@@ -6399,24 +6735,24 @@
  },
  "ch9-sel-6": {
   "deck": "ch9-sel",
-  "fig": "9.18",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "9.10",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-sel-7": {
   "deck": "ch9-sel",
   "fig": "9.19",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-sel-8": {
   "deck": "ch9-sel",
   "fig": "9.19",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-sel-9": {
   "deck": "ch9-sel",
@@ -6442,16 +6778,16 @@
  "ch9-syn-10": {
   "deck": "ch9-syn",
   "fig": "9.10",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-syn-11": {
   "deck": "ch9-syn",
   "fig": "9.10",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-syn-12": {
   "deck": "ch9-syn",
@@ -6483,10 +6819,10 @@
  },
  "ch9-syn-2": {
   "deck": "ch9-syn",
-  "fig": "9.8",
-  "kind": null,
-  "reason": "structure sits on the edge of the crop",
-  "status": "fail"
+  "fig": "9.16",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-syn-3": {
   "deck": "ch9-syn",
@@ -6504,37 +6840,37 @@
  },
  "ch9-syn-5": {
   "deck": "ch9-syn",
-  "fig": "9.8",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "9.18",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-syn-6": {
   "deck": "ch9-syn",
-  "fig": "9.9",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "9.16",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-syn-7": {
   "deck": "ch9-syn",
-  "fig": "9.9",
-  "kind": null,
-  "reason": "no label matched the answer",
-  "status": "fail"
+  "fig": "9.16",
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-syn-8": {
   "deck": "ch9-syn",
   "fig": "9.10",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  },
  "ch9-syn-9": {
   "deck": "ch9-syn",
   "fig": "9.10",
-  "kind": null,
-  "reason": "leader line not found",
-  "status": "fail"
+  "kind": "circle",
+  "reason": "",
+  "status": "ok"
  }
 }

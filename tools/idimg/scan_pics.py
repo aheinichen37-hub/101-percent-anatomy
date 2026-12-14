@@ -133,6 +133,9 @@ def main():
     a = ap.parse_args()
     ids = json.load(open(os.path.join(REPO, "tools", "card-ids.json"), encoding="utf-8"))["cards"]
     three_d = set(json.load(open(os.path.join(REPO, "tools", "anat3d", "report3d.json"), encoding="utf-8")))
+    lm = os.path.join(REPO, "tools", "anat3d", "report-landmarks.json")   # painted 3D landmarks (4.5.0)
+    if os.path.exists(lm):
+        three_d |= {k for k, v in json.load(open(lm, encoding="utf-8")).items() if v.get("status") == "ok"}
     built = sorted({f[:-6] for f in os.listdir(ID) if f.endswith("-q.jpg")})
     if a.cards:
         built = [c for c in built if c in a.cards.split(",")]
