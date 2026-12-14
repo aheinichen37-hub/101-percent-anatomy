@@ -1,0 +1,1142 @@
+{
+ "ch1-cav-0": {
+  "frac": 0.0352,
+  "kind": "diagram",
+  "scene": "cavities",
+  "status": "ok"
+ },
+ "ch1-cav-3": {
+  "frac": 0.1102,
+  "kind": "diagram",
+  "scene": "cavities",
+  "status": "ok"
+ },
+ "ch1-ser-0": {
+  "frac": 0.0672,
+  "kind": "diagram",
+  "scene": "serous",
+  "status": "ok"
+ },
+ "ch1-ser-1": {
+  "frac": 0.0444,
+  "kind": "diagram",
+  "scene": "serous",
+  "status": "ok"
+ },
+ "ch1-ser-12": {
+  "frac": 0.042,
+  "kind": "diagram",
+  "scene": "trunk",
+  "status": "ok"
+ },
+ "ch1-ser-2": {
+  "frac": 0.0229,
+  "kind": "diagram",
+  "scene": "serous",
+  "status": "ok"
+ },
+ "ch1-ser-3": {
+  "frac": 0.1273,
+  "kind": "diagram",
+  "scene": "serous",
+  "status": "ok"
+ },
+ "ch1-ser-4": {
+  "frac": 0.0325,
+  "kind": "diagram",
+  "scene": "trunk",
+  "status": "ok"
+ },
+ "ch1-ser-5": {
+  "frac": 0.0144,
+  "kind": "diagram",
+  "scene": "trunk",
+  "status": "ok"
+ },
+ "ch1-ser-6": {
+  "frac": 0.068,
+  "kind": "diagram",
+  "scene": "trunk",
+  "status": "ok"
+ },
+ "ch1-ser-7": {
+  "frac": 0.0248,
+  "kind": "diagram",
+  "scene": "trunk",
+  "status": "ok"
+ },
+ "ch1-ser-8": {
+  "frac": 0.026,
+  "kind": "diagram",
+  "scene": "trunk",
+  "status": "ok"
+ },
+ "ch1-ser-9": {
+  "frac": 0.0077,
+  "kind": "diagram",
+  "scene": "trunk",
+  "status": "ok"
+ },
+ "ch10-str-10": {
+  "frac": 0.2514,
+  "kind": "diagram",
+  "scene": "sarcomere",
+  "status": "ok"
+ },
+ "ch10-str-13": {
+  "frac": 0.1326,
+  "kind": "diagram",
+  "scene": "sarcomere",
+  "status": "ok"
+ },
+ "ch12-cell-0": {
+  "frac": 0.0933,
+  "kind": "diagram",
+  "scene": "neuron",
+  "status": "ok"
+ },
+ "ch12-cell-12": {
+  "frac": 0.0354,
+  "kind": "diagram",
+  "scene": "glia",
+  "status": "ok"
+ },
+ "ch12-cell-14": {
+  "frac": 0.0083,
+  "kind": "diagram",
+  "scene": "glia",
+  "status": "ok"
+ },
+ "ch12-cell-15": {
+  "frac": 0.1058,
+  "kind": "diagram",
+  "scene": "glia",
+  "status": "ok"
+ },
+ "ch12-cell-18": {
+  "frac": 0.0434,
+  "kind": "diagram",
+  "scene": "glia",
+  "status": "ok"
+ },
+ "ch12-cell-5": {
+  "frac": 0.0016,
+  "kind": "diagram",
+  "scene": "neuron",
+  "status": "ok"
+ },
+ "ch13-cn-12": {
+  "frac": 0.0595,
+  "kind": "diagram",
+  "scene": "cranial_nerves",
+  "status": "ok"
+ },
+ "ch13-cns-0": {
+  "frac": 0.3308,
+  "kind": "diagram",
+  "scene": "brain_side",
+  "status": "ok"
+ },
+ "ch13-cns-13": {
+  "frac": 0.0451,
+  "kind": "diagram",
+  "scene": "brain_coronal",
+  "status": "ok"
+ },
+ "ch13-cns-2": {
+  "frac": 0.0199,
+  "kind": "diagram",
+  "scene": "brain_side",
+  "status": "ok"
+ },
+ "ch13-cns-20": {
+  "frac": 0.0564,
+  "kind": "diagram",
+  "scene": "cord_section",
+  "status": "ok"
+ },
+ "ch13-cns-21": {
+  "frac": 0.0059,
+  "kind": "diagram",
+  "scene": "cord_section",
+  "status": "ok"
+ },
+ "ch13-cns-22": {
+  "frac": 0.0113,
+  "kind": "diagram",
+  "scene": "cord_section",
+  "status": "ok"
+ },
+ "ch13-cns-23": {
+  "frac": 0.0282,
+  "kind": "diagram",
+  "scene": "brain_side",
+  "status": "ok"
+ },
+ "ch13-cns-24": {
+  "frac": 0.0112,
+  "kind": "diagram",
+  "scene": "brain_side",
+  "status": "ok"
+ },
+ "ch13-csf-14": {
+  "frac": 0.0188,
+  "kind": "diagram",
+  "scene": "willis",
+  "status": "ok"
+ },
+ "ch13-csf-15": {
+  "frac": 0.0476,
+  "kind": "diagram",
+  "scene": "stroke_brain",
+  "status": "ok"
+ },
+ "ch13-csf-5": {
+  "frac": 0.0375,
+  "kind": "diagram",
+  "scene": "cord_section",
+  "status": "ok"
+ },
+ "ch13-pns-0": {
+  "frac": 0.0171,
+  "kind": "diagram",
+  "scene": "cord_section",
+  "status": "ok"
+ },
+ "ch13-pns-1": {
+  "frac": 0.2066,
+  "kind": "diagram",
+  "scene": "spine31",
+  "status": "ok"
+ },
+ "ch13-pns-2": {
+  "frac": 0.0076,
+  "kind": "diagram",
+  "scene": "cord_section",
+  "status": "ok"
+ },
+ "ch13-pns-3": {
+  "frac": 0.0097,
+  "kind": "diagram",
+  "scene": "cord_section",
+  "status": "ok"
+ },
+ "ch13-pns-4": {
+  "frac": 0.0101,
+  "kind": "diagram",
+  "scene": "cord_section",
+  "status": "ok"
+ },
+ "ch13-pns-5": {
+  "frac": 0.0619,
+  "kind": "diagram",
+  "scene": "nerve_section",
+  "status": "ok"
+ },
+ "ch13-pns-7": {
+  "frac": 0.1617,
+  "kind": "diagram",
+  "scene": "nerve_section",
+  "status": "ok"
+ },
+ "ch14-spec-0": {
+  "frac": 0.0223,
+  "kind": "diagram",
+  "scene": "taste_bud",
+  "status": "ok"
+ },
+ "ch14-spec-16": {
+  "frac": 0.0965,
+  "kind": "diagram",
+  "scene": "retina",
+  "status": "ok"
+ },
+ "ch14-spec-2": {
+  "frac": 0.0334,
+  "kind": "diagram",
+  "scene": "taste_foods",
+  "status": "ok"
+ },
+ "ch14-spec-3": {
+  "frac": 0.0074,
+  "kind": "diagram",
+  "scene": "olfactory",
+  "status": "ok"
+ },
+ "ch14-spec-6": {
+  "frac": 0.0072,
+  "kind": "diagram",
+  "scene": "cochlea_section",
+  "status": "ok"
+ },
+ "ch18-wbc-0": {
+  "frac": 0.0369,
+  "kind": "diagram",
+  "scene": "blood",
+  "status": "ok"
+ },
+ "ch18-wbc-1": {
+  "frac": 0.0223,
+  "kind": "diagram",
+  "scene": "blood",
+  "status": "ok"
+ },
+ "ch18-wbc-10": {
+  "frac": 0.1076,
+  "kind": "diagram",
+  "scene": "blood",
+  "status": "ok"
+ },
+ "ch18-wbc-11": {
+  "frac": 0.0436,
+  "kind": "diagram",
+  "scene": "diapedesis",
+  "status": "ok"
+ },
+ "ch18-wbc-14": {
+  "frac": 0.0031,
+  "kind": "diagram",
+  "scene": "tpo",
+  "status": "ok"
+ },
+ "ch18-wbc-2": {
+  "frac": 0.0146,
+  "kind": "diagram",
+  "scene": "blood",
+  "status": "ok"
+ },
+ "ch18-wbc-8": {
+  "frac": 0.09,
+  "kind": "diagram",
+  "scene": "blood",
+  "status": "ok"
+ },
+ "ch18-wbc-9": {
+  "frac": 0.0074,
+  "kind": "diagram",
+  "scene": "blood",
+  "status": "ok"
+ },
+ "ch19-anat-23": {
+  "frac": 0.0039,
+  "kind": "diagram",
+  "scene": "heart4",
+  "status": "ok"
+ },
+ "ch19-cond-10": {
+  "frac": 0.0975,
+  "kind": "diagram",
+  "scene": "ecg",
+  "status": "ok"
+ },
+ "ch19-cond-11": {
+  "frac": 0.0345,
+  "kind": "diagram",
+  "scene": "ecg",
+  "status": "ok"
+ },
+ "ch19-cond-12": {
+  "frac": 0.0125,
+  "kind": "diagram",
+  "scene": "ecg",
+  "status": "ok"
+ },
+ "ch19-cond-13": {
+  "frac": 0.0078,
+  "kind": "diagram",
+  "scene": "ecg",
+  "status": "ok"
+ },
+ "ch19-cond-5": {
+  "frac": 0.0437,
+  "kind": "diagram",
+  "scene": "ecg",
+  "status": "ok"
+ },
+ "ch19-cond-9": {
+  "frac": 0.0514,
+  "kind": "diagram",
+  "scene": "ecg",
+  "status": "ok"
+ },
+ "ch20-str-0": {
+  "frac": 0.1376,
+  "kind": "diagram",
+  "scene": "vessels",
+  "status": "ok"
+ },
+ "ch20-str-16": {
+  "frac": 0.3728,
+  "kind": "diagram",
+  "scene": "muscle_pump",
+  "status": "ok"
+ },
+ "ch20-str-17": {
+  "frac": 0.0512,
+  "kind": "diagram",
+  "scene": "varicose",
+  "status": "ok"
+ },
+ "ch20-str-4": {
+  "frac": 0.1362,
+  "kind": "diagram",
+  "scene": "vessels",
+  "status": "ok"
+ },
+ "ch20-vein-0": {
+  "frac": 0.0192,
+  "kind": "diagram",
+  "scene": "circulation",
+  "status": "ok"
+ },
+ "ch20-vein-1": {
+  "frac": 0.0252,
+  "kind": "diagram",
+  "scene": "circulation",
+  "status": "ok"
+ },
+ "ch21-lym-0": {
+  "frac": 0.0795,
+  "kind": "diagram",
+  "scene": "lymph_cap",
+  "status": "ok"
+ },
+ "ch21-lym-15": {
+  "frac": 0.0429,
+  "kind": "diagram",
+  "scene": "lymphoid_body",
+  "status": "ok"
+ },
+ "ch21-lym-16": {
+  "frac": 0.0088,
+  "kind": "diagram",
+  "scene": "lymphoid_body",
+  "status": "ok"
+ },
+ "ch21-lym-5": {
+  "frac": 0.0101,
+  "kind": "diagram",
+  "scene": "lymph_trunks",
+  "status": "ok"
+ },
+ "ch21-lym-8": {
+  "frac": 0.0368,
+  "kind": "diagram",
+  "scene": "lymphoid_body",
+  "status": "ok"
+ },
+ "ch22-anat-0": {
+  "frac": 0.0929,
+  "kind": "diagram",
+  "scene": "airway",
+  "status": "ok"
+ },
+ "ch22-anat-1": {
+  "frac": 0.0499,
+  "kind": "diagram",
+  "scene": "airway",
+  "status": "ok"
+ },
+ "ch22-anat-15": {
+  "frac": 0.0257,
+  "kind": "diagram",
+  "scene": "airway",
+  "status": "ok"
+ },
+ "ch22-anat-22": {
+  "frac": 0.0766,
+  "kind": "diagram",
+  "scene": "alveolus",
+  "status": "ok"
+ },
+ "ch23-acc-1": {
+  "frac": 0.1743,
+  "kind": "diagram",
+  "scene": "lobule",
+  "status": "ok"
+ },
+ "ch23-acc-11": {
+  "frac": 0.3048,
+  "kind": "diagram",
+  "scene": "acinus",
+  "status": "ok"
+ },
+ "ch23-acc-12": {
+  "frac": 0.0103,
+  "kind": "diagram",
+  "scene": "biliary",
+  "status": "ok"
+ },
+ "ch23-acc-13": {
+  "frac": 0.0095,
+  "kind": "diagram",
+  "scene": "biliary",
+  "status": "ok"
+ },
+ "ch23-acc-14": {
+  "frac": 0.0063,
+  "kind": "diagram",
+  "scene": "biliary",
+  "status": "ok"
+ },
+ "ch23-acc-15": {
+  "frac": 0.0738,
+  "kind": "diagram",
+  "scene": "cirrhosis",
+  "status": "ok"
+ },
+ "ch23-acc-16": {
+  "frac": 0.0049,
+  "kind": "diagram",
+  "scene": "biliary",
+  "status": "ok"
+ },
+ "ch23-acc-2": {
+  "frac": 0.4294,
+  "kind": "diagram",
+  "scene": "lobule",
+  "status": "ok"
+ },
+ "ch23-acc-3": {
+  "frac": 0.0803,
+  "kind": "diagram",
+  "scene": "lobule",
+  "status": "ok"
+ },
+ "ch23-acc-4": {
+  "frac": 0.0028,
+  "kind": "diagram",
+  "scene": "lobule",
+  "status": "ok"
+ },
+ "ch23-acc-5": {
+  "frac": 0.0328,
+  "kind": "diagram",
+  "scene": "biliary",
+  "status": "ok"
+ },
+ "ch23-acc-6": {
+  "frac": 0.0287,
+  "kind": "diagram",
+  "scene": "emulsify",
+  "status": "ok"
+ },
+ "ch23-acc-9": {
+  "frac": 0.0014,
+  "kind": "diagram",
+  "scene": "biliary",
+  "status": "ok"
+ },
+ "ch23-int-18": {
+  "frac": 0.0064,
+  "kind": "diagram",
+  "scene": "colon",
+  "status": "ok"
+ },
+ "ch23-int-19": {
+  "frac": 0.0153,
+  "kind": "diagram",
+  "scene": "colon",
+  "status": "ok"
+ },
+ "ch23-int-2": {
+  "frac": 0.0189,
+  "kind": "diagram",
+  "scene": "colon",
+  "status": "ok"
+ },
+ "ch23-int-7": {
+  "frac": 0.0015,
+  "kind": "diagram",
+  "scene": "colon",
+  "status": "ok"
+ },
+ "ch23-mouth-10": {
+  "frac": 0.002,
+  "kind": "diagram",
+  "scene": "mouth",
+  "status": "ok"
+ },
+ "ch23-mouth-11": {
+  "frac": 0.0074,
+  "kind": "diagram",
+  "scene": "mouth",
+  "status": "ok"
+ },
+ "ch23-mouth-12": {
+  "frac": 0.0255,
+  "kind": "diagram",
+  "scene": "mouth",
+  "status": "ok"
+ },
+ "ch23-mouth-13": {
+  "frac": 0.0476,
+  "kind": "diagram",
+  "scene": "mouth",
+  "status": "ok"
+ },
+ "ch23-mouth-20": {
+  "frac": 0.0119,
+  "kind": "diagram",
+  "scene": "stomach",
+  "status": "ok"
+ },
+ "ch23-mouth-9": {
+  "frac": 0.0261,
+  "kind": "diagram",
+  "scene": "mouth",
+  "status": "ok"
+ },
+ "ch23-stom-10": {
+  "frac": 0.0133,
+  "kind": "diagram",
+  "scene": "gastric_gland",
+  "status": "ok"
+ },
+ "ch23-stom-11": {
+  "frac": 0.0772,
+  "kind": "diagram",
+  "scene": "gastric_gland",
+  "status": "ok"
+ },
+ "ch23-stom-12": {
+  "frac": 0.0999,
+  "kind": "diagram",
+  "scene": "gastric_gland",
+  "status": "ok"
+ },
+ "ch23-stom-13": {
+  "frac": 0.0782,
+  "kind": "diagram",
+  "scene": "gastric_gland",
+  "status": "ok"
+ },
+ "ch23-stom-14": {
+  "frac": 0.0157,
+  "kind": "diagram",
+  "scene": "gastric_gland",
+  "status": "ok"
+ },
+ "ch23-stom-15": {
+  "frac": 0.0608,
+  "kind": "diagram",
+  "scene": "stomach",
+  "status": "ok"
+ },
+ "ch23-stom-16": {
+  "frac": 0.1966,
+  "kind": "diagram",
+  "scene": "phases",
+  "status": "ok"
+ },
+ "ch23-stom-17": {
+  "frac": 0.1966,
+  "kind": "diagram",
+  "scene": "phases",
+  "status": "ok"
+ },
+ "ch23-stom-18": {
+  "frac": 0.1966,
+  "kind": "diagram",
+  "scene": "phases",
+  "status": "ok"
+ },
+ "ch23-stom-19": {
+  "frac": 0.0063,
+  "kind": "diagram",
+  "scene": "stomach",
+  "status": "ok"
+ },
+ "ch23-stom-9": {
+  "frac": 0.0502,
+  "kind": "diagram",
+  "scene": "gastric_gland",
+  "status": "ok"
+ },
+ "ch25-anat-18": {
+  "frac": 0.18,
+  "kind": "diagram",
+  "scene": "micturition",
+  "status": "ok"
+ },
+ "ch25-anat-19": {
+  "frac": 0.1544,
+  "kind": "diagram",
+  "scene": "urine_bars",
+  "status": "ok"
+ },
+ "ch25-anat-20": {
+  "frac": 0.1544,
+  "kind": "diagram",
+  "scene": "urine_bars",
+  "status": "ok"
+ },
+ "ch25-anat-21": {
+  "frac": 0.1544,
+  "kind": "diagram",
+  "scene": "urine_bars",
+  "status": "ok"
+ },
+ "ch25-neph-0": {
+  "frac": 0.0696,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-1": {
+  "frac": 0.0201,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-10": {
+  "frac": 0.0299,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-11": {
+  "frac": 0.034,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-12": {
+  "frac": 0.0393,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-13": {
+  "frac": 0.0165,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-14": {
+  "frac": 0.0198,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-15": {
+  "frac": 0.0011,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-18": {
+  "frac": 0.0588,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-19": {
+  "frac": 0.0696,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-2": {
+  "frac": 0.0078,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-3": {
+  "frac": 0.0123,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-8": {
+  "frac": 0.0566,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch25-neph-9": {
+  "frac": 0.02,
+  "kind": "diagram",
+  "scene": "nephron",
+  "status": "ok"
+ },
+ "ch27-fem-12": {
+  "frac": 0.3347,
+  "kind": "diagram",
+  "scene": "vulva",
+  "status": "ok"
+ },
+ "ch27-fem-16": {
+  "frac": 0.0732,
+  "kind": "diagram",
+  "scene": "breast",
+  "status": "ok"
+ },
+ "ch27-fem-18": {
+  "frac": 0.0038,
+  "kind": "diagram",
+  "scene": "ectopic",
+  "status": "ok"
+ },
+ "ch27-male-0": {
+  "frac": 0.0752,
+  "kind": "diagram",
+  "scene": "gonads",
+  "status": "ok"
+ },
+ "ch27-male-13": {
+  "frac": 0.0118,
+  "kind": "diagram",
+  "scene": "male_tract",
+  "status": "ok"
+ },
+ "ch27-male-17": {
+  "frac": 0.0042,
+  "kind": "diagram",
+  "scene": "male_tract",
+  "status": "ok"
+ },
+ "ch27-male-3": {
+  "frac": 0.0924,
+  "kind": "diagram",
+  "scene": "testis",
+  "status": "ok"
+ },
+ "ch27-male-5": {
+  "frac": 0.0165,
+  "kind": "diagram",
+  "scene": "tubule_section",
+  "status": "ok"
+ },
+ "ch27-male-8": {
+  "frac": 0.0151,
+  "kind": "diagram",
+  "scene": "male_tract",
+  "status": "ok"
+ },
+ "ch4-ct-0": {
+  "frac": 0.3591,
+  "kind": "diagram",
+  "scene": "areolar",
+  "status": "ok"
+ },
+ "ch4-ct-1": {
+  "frac": 0.2968,
+  "kind": "diagram",
+  "scene": "areolar",
+  "status": "ok"
+ },
+ "ch4-ct-10": {
+  "frac": 0.0947,
+  "kind": "diagram",
+  "scene": "ct_grid",
+  "status": "ok"
+ },
+ "ch4-ct-11": {
+  "frac": 0.0947,
+  "kind": "diagram",
+  "scene": "ct_grid",
+  "status": "ok"
+ },
+ "ch4-ct-12": {
+  "frac": 0.0947,
+  "kind": "diagram",
+  "scene": "ct_grid",
+  "status": "ok"
+ },
+ "ch4-ct-13": {
+  "frac": 0.0947,
+  "kind": "diagram",
+  "scene": "ct_grid",
+  "status": "ok"
+ },
+ "ch4-ct-15": {
+  "frac": 0.0947,
+  "kind": "diagram",
+  "scene": "ct_grid",
+  "status": "ok"
+ },
+ "ch4-ct-17": {
+  "frac": 0.0464,
+  "kind": "diagram",
+  "scene": "cartilage",
+  "status": "ok"
+ },
+ "ch4-ct-18": {
+  "frac": 0.0461,
+  "kind": "diagram",
+  "scene": "cartilage",
+  "status": "ok"
+ },
+ "ch4-ct-20": {
+  "frac": 0.0947,
+  "kind": "diagram",
+  "scene": "ct_grid",
+  "status": "ok"
+ },
+ "ch4-ct-22": {
+  "frac": 0.0369,
+  "kind": "diagram",
+  "scene": "blood",
+  "status": "ok"
+ },
+ "ch4-ct-23": {
+  "frac": 0.0947,
+  "kind": "diagram",
+  "scene": "ct_grid",
+  "status": "ok"
+ },
+ "ch4-ct-25": {
+  "frac": 0.0205,
+  "kind": "diagram",
+  "scene": "joint",
+  "status": "ok"
+ },
+ "ch4-ct-26": {
+  "frac": 0.2706,
+  "kind": "diagram",
+  "scene": "blood",
+  "status": "ok"
+ },
+ "ch4-ct-5": {
+  "frac": 0.0176,
+  "kind": "diagram",
+  "scene": "areolar",
+  "status": "ok"
+ },
+ "ch4-ct-9": {
+  "frac": 0.0947,
+  "kind": "diagram",
+  "scene": "ct_grid",
+  "status": "ok"
+ },
+ "ch4-epi-0": {
+  "frac": 0.2405,
+  "kind": "diagram",
+  "scene": "epithelium",
+  "status": "ok"
+ },
+ "ch4-epi-1": {
+  "frac": 0.0251,
+  "kind": "diagram",
+  "scene": "epithelium",
+  "status": "ok"
+ },
+ "ch4-epi-10": {
+  "frac": 0.1252,
+  "kind": "diagram",
+  "scene": "epi_types",
+  "status": "ok"
+ },
+ "ch4-epi-12": {
+  "frac": 0.1252,
+  "kind": "diagram",
+  "scene": "epi_types",
+  "status": "ok"
+ },
+ "ch4-epi-13": {
+  "frac": 0.1252,
+  "kind": "diagram",
+  "scene": "epi_types",
+  "status": "ok"
+ },
+ "ch4-epi-2": {
+  "frac": 0.0087,
+  "kind": "diagram",
+  "scene": "epithelium",
+  "status": "ok"
+ },
+ "ch4-epi-20": {
+  "frac": 0.0201,
+  "kind": "diagram",
+  "scene": "epithelium",
+  "status": "ok"
+ },
+ "ch4-epi-21": {
+  "frac": 0.0804,
+  "kind": "diagram",
+  "scene": "glands",
+  "status": "ok"
+ },
+ "ch4-epi-22": {
+  "frac": 0.0852,
+  "kind": "diagram",
+  "scene": "glands",
+  "status": "ok"
+ },
+ "ch4-epi-26": {
+  "frac": 0.02,
+  "kind": "diagram",
+  "scene": "vessels",
+  "status": "ok"
+ },
+ "ch4-epi-27": {
+  "frac": 0.1149,
+  "kind": "diagram",
+  "scene": "trunk",
+  "status": "ok"
+ },
+ "ch4-epi-3": {
+  "frac": 0.0179,
+  "kind": "diagram",
+  "scene": "epithelium",
+  "status": "ok"
+ },
+ "ch4-epi-4": {
+  "frac": 0.0339,
+  "kind": "diagram",
+  "scene": "epithelium",
+  "status": "ok"
+ },
+ "ch4-epi-8": {
+  "frac": 0.3756,
+  "kind": "diagram",
+  "scene": "epi_types",
+  "status": "ok"
+ },
+ "ch5-acc-10": {
+  "frac": 0.0201,
+  "kind": "diagram",
+  "scene": "nail",
+  "status": "ok"
+ },
+ "ch5-acc-11": {
+  "frac": 0.0047,
+  "kind": "diagram",
+  "scene": "nail",
+  "status": "ok"
+ },
+ "ch5-acc-15": {
+  "frac": 0.0171,
+  "kind": "diagram",
+  "scene": "skin",
+  "status": "ok"
+ },
+ "ch5-acc-17": {
+  "frac": 0.0035,
+  "kind": "diagram",
+  "scene": "skin",
+  "status": "ok"
+ },
+ "ch5-acc-18": {
+  "frac": 0.0501,
+  "kind": "diagram",
+  "scene": "ear_canal",
+  "status": "ok"
+ },
+ "ch5-lay-1": {
+  "frac": 0.4103,
+  "kind": "diagram",
+  "scene": "skin",
+  "status": "ok"
+ },
+ "ch5-lay-5": {
+  "frac": 0.3724,
+  "kind": "diagram",
+  "scene": "thin_thick",
+  "status": "ok"
+ },
+ "ch5-lay-6": {
+  "frac": 0.3724,
+  "kind": "diagram",
+  "scene": "thin_thick",
+  "status": "ok"
+ },
+ "ch5-lay-8": {
+  "frac": 0.1561,
+  "kind": "diagram",
+  "scene": "epidermis",
+  "status": "ok"
+ },
+ "ch5-str-8": {
+  "frac": 0.0092,
+  "kind": "diagram",
+  "scene": "epidermis",
+  "status": "ok"
+ },
+ "ch5-str-9": {
+  "frac": 0.0062,
+  "kind": "diagram",
+  "scene": "epidermis",
+  "status": "ok"
+ },
+ "ch6-cell-11": {
+  "frac": 0.0666,
+  "kind": "diagram",
+  "scene": "bone_matrix",
+  "status": "ok"
+ },
+ "ch6-cell-13": {
+  "frac": 0.0829,
+  "kind": "diagram",
+  "scene": "resorption",
+  "status": "ok"
+ },
+ "ch6-str-11": {
+  "frac": 0.1399,
+  "kind": "diagram",
+  "scene": "flat_bone",
+  "status": "ok"
+ },
+ "ch7-skull-32": {
+  "frac": 0.0865,
+  "kind": "diagram",
+  "scene": "skull_sinuses",
+  "status": "ok"
+ },
+ "ch7-skull-45": {
+  "frac": 0.0279,
+  "kind": "diagram",
+  "scene": "fontanelles",
+  "status": "ok"
+ },
+ "ch8-pelv-14": {
+  "frac": 0.2956,
+  "kind": "diagram",
+  "scene": "pelvis_compare",
+  "status": "ok"
+ },
+ "ch9-sel-13": {
+  "frac": 0.0278,
+  "kind": "diagram",
+  "scene": "knee_triad",
+  "status": "ok"
+ },
+ "ch9-syn-14": {
+  "frac": 0.009,
+  "kind": "diagram",
+  "scene": "joint",
+  "status": "ok"
+ },
+ "ch9-syn-15": {
+  "frac": 0.0263,
+  "kind": "diagram",
+  "scene": "joint",
+  "status": "ok"
+ },
+ "ch9-syn-16": {
+  "frac": 0.0134,
+  "kind": "diagram",
+  "scene": "joint",
+  "status": "ok"
+ },
+ "ch9-syn-17": {
+  "frac": 0.0206,
+  "kind": "diagram",
+  "scene": "joint",
+  "status": "ok"
+ },
+ "ch9-syn-18": {
+  "frac": 0.1039,
+  "kind": "diagram",
+  "scene": "joint",
+  "status": "ok"
+ },
+ "ch9-syn-3": {
+  "frac": 0.0442,
+  "kind": "diagram",
+  "scene": "joint",
+  "status": "ok"
+ }
+}

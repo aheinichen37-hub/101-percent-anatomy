@@ -1,4 +1,13 @@
-"""Landmark pictures from BodyParts3D, v1.0.0: paint part of a bone blue in the render.
+"""Landmark pictures from BodyParts3D, v1.1.0: paint part of a bone (or skin, organ, muscle) blue in the render.
+
+1.1.0 (2026-12-14) adds, for body regions, planes, organs and nerves:
+     "colors": {"skin": [r,g,b]}, "base": [r,g,b]   # surface colours (default bone)
+     "poly": [[[u,v],...], ...]           # paint the visible faces inside these picture polygons
+     "slab": [{"axis": "x", "lo": mm, "hi": mm}]   # paint faces in a band of body coordinates (x right-left,
+                                                   # y front-back, z up); "flo"/"fhi" = fractions of the framed bbox
+     "lines": [{"pts": [[u,v],...], "w": 3}]      # dark guide lines drawn on both pictures (region borders)
+     "strokes": [{"pts": [[u,v],...], "w": 6, "color": [r,g,b] | "hl"}]   # drawn curves (nerves); "hl" = the answer
+     "rotate": 90                         # turn the finished picture (prone / supine)
 
 Andrew (2026-12-13) wanted bone features shown on the 3D model instead of textbook line drawings: render the
 bone, then paint just the feature (a fossa, a tubercle, a joint surface) in the highlight blue.
@@ -12,6 +21,7 @@ A landmark spec (tools/anat3d/landmarks.json, keyed by card id):
      "near": [{"mesh": "right subscapularis", "d": 2, "r": 8}],   # optional: where a muscle attaches
      "whole": ["right lunate"],           # optional: paint a whole bone (listed in bones or ctx)
      "touch": [{"a": "right clavicle", "b": "right scapula", "d": 4}],   # optional: a joint's two surfaces
+                                          # (b may be a part that is not drawn; "one_side": true paints a only)
      "angle": 60,                         # optional: only faces whose normal is within this of the seed's
      "zoom": 1.0, "focus": [u, v]}        # optional framing: zoom in around pixel (u, v) of the unzoomed render
 The paint spreads over the surface from each seed (shortest path over the mesh), so a fossa stays a fossa and does
@@ -192,16 +202,38 @@ def paint(T, ntgt, frame, spec):
             starts.append((int(hit[np.argmin(np.linalg.norm(cen[hit] - mid, axis=1))]), nr["r"]))
         else:
             out[hit] = True
+    for poly in spec.get("poly", []):         # visible faces inside a picture polygon (body regions)
+        pm = np.zeros((SIZE, SIZE), np.uint8)
+        cv2.fillPoly(pm, [np.array(poly, np.int32)], 1)
+        ids = np.unique(idm[(pm > 0) & (idm > 0)]) - 1
+        ids = ids[ids < ntgt]
+        out[ids] = True
+    for sl in spec.get("slab", []):            # a band of body coordinates (a plane, a dermatome strip)
+        R = rot(*spec["view"])
+        orig = cen[:ntgt] @ R                  # back to BodyParts3D coordinates
+        ax = "xyz".index(sl["axis"])
+        lo, hi = sl.get("lo"), sl.get("hi")
+        if "flo" in sl:
+            a, b = orig[:, ax].min(), orig[:, ax].max()
+            lo, hi = a + (b - a) * sl["flo"], a + (b - a) * sl["fhi"]
+        out[:ntgt] |= (orig[:, ax] >= lo) & (orig[:, ax] <= hi)
     for n in spec.get("whole", []):            # a whole small bone (a carpal) among its neighbours
         a0, a1 = spec["_spans"][n]
         out[a0:a1] = True
     for tc in spec.get("touch", []):           # a joint: faces of each bone within d mm of the other bone
         from scipy.spatial import cKDTree
-        (a0, a1), (b0, b1) = spec["_spans"][tc["a"]], spec["_spans"][tc["b"]]
-        da, _ = cKDTree(cen[b0:b1]).query(cen[a0:a1])
-        db, _ = cKDTree(cen[a0:a1]).query(cen[b0:b1])
+        a0, a1 = spec["_spans"][tc["a"]]
+        if tc["b"] in spec["_spans"]:
+            b0, b1 = spec["_spans"][tc["b"]]
+            cb = cen[b0:b1]
+        else:                                  # a neighbour that is not drawn (a rib, to find its facets)
+            b0 = b1 = None
+            cb = (spec["_bones"].mesh(tc["b"]) @ rot(*spec["view"]).T).mean(1)
+        da, _ = cKDTree(cb).query(cen[a0:a1])
         out[a0:a1] |= da < tc.get("d", 4.0)
-        out[b0:b1] |= db < tc.get("d", 4.0)
+        if b0 is not None and not tc.get("one_side"):
+            db, _ = cKDTree(cen[a0:a1]).query(cen[b0:b1])
+            out[b0:b1] |= db < tc.get("d", 4.0)
     for f0, r in starts:
         n0 = nrm[f0]
         dist = {f0: 0.0}
@@ -226,7 +258,7 @@ def render(bones, cid, spec, name, out_dir):
     spec = dict(spec, _bones=bones)
     T, ntgt, frame = setup(bones, spec)
     sel = paint(T, ntgt, frame, spec)
-    cols = np.tile(np.array(BONE, np.float32), (len(T), 1))
+    cols = base_colors(T, spec)
     cols[sel] = HIGHLIGHT
     big = draw(T, frame, SIZE * 2, cols)
     img = cv2.resize(big, (SIZE, SIZE), interpolation=cv2.INTER_AREA)
@@ -234,6 +266,11 @@ def render(bones, cid, spec, name, out_dir):
     mask = np.zeros_like(idm, bool)
     vis = idm > 0
     mask[vis] = sel[idm[vis] - 1]
+    img, mask = overlay(img, mask, spec)
+    if spec.get("rotate"):
+        k = {90: cv2.ROTATE_90_CLOCKWISE, 180: cv2.ROTATE_180, 270: cv2.ROTATE_90_COUNTERCLOCKWISE}[spec["rotate"]]
+        img = cv2.rotate(img, k)
+        mask = cv2.rotate(mask.astype(np.uint8), k).astype(bool)
     frac = float(mask.mean())
     if frac < 0.001:
         return {"status": "fail", "reason": f"painted area not visible ({frac:.4f})"}
@@ -252,12 +289,65 @@ def render(bones, cid, spec, name, out_dir):
     return {"status": "ok", "kind": "landmark", "view": list(spec["view"]), "frac": round(frac, 4)}
 
 
+def base_colors(T, spec):
+    cols = np.tile(np.array(spec.get("base", BONE), np.float32), (len(T), 1))
+    for n, c in spec.get("colors", {}).items():
+        a0, a1 = spec["_spans"][n]
+        cols[a0:a1] = c
+    return cols
+
+
+def _smooth(pts, step=3.0):
+    """Catmull-Rom through the points, sampled about every `step` px."""
+    P = np.array(pts, np.float64)
+    if len(P) < 3:
+        return P
+    P = np.vstack([P[0], P, P[-1]])
+    out = []
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+        n = max(2, int(np.linalg.norm(p2 - p1) / step))
+        for t in np.linspace(0, 1, n, endpoint=False):
+            t2, t3 = t * t, t * t * t
+            out.append(0.5 * ((2 * p1) + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t2 + (-p0 + 3 * p1 - 3 * p2 + p3) * t3))
+    out.append(P[-2])
+    return np.array(out)
+
+
+def overlay(img, mask, spec):
+    """Guide lines and drawn curves on top of the render (4x supersampled strokes, antialiased)."""
+    if not spec.get("lines") and not spec.get("strokes"):
+        return img, mask
+    img = img.copy()
+    m8 = mask.astype(np.uint8) * 255
+    for ln in spec.get("lines", []):
+        pts = (_smooth(ln["pts"]) * 16).astype(np.int32)
+        cv2.polylines(img, [pts], False, tuple(ln.get("color", (60, 60, 70))), ln.get("w", 3), cv2.LINE_AA, 4)
+    for st in spec.get("strokes", []):
+        pts = (_smooth(st["pts"]) * 16).astype(np.int32)
+        hl = st.get("color") == "hl"
+        col = HIGHLIGHT if hl else tuple(st.get("color", (235, 200, 60)))
+        w = st.get("w", 6)
+        cv2.polylines(img, [pts], False, (40, 40, 40), w + 2, cv2.LINE_AA, 4)
+        cv2.polylines(img, [pts], False, tuple(int(c) for c in col), w, cv2.LINE_AA, 4)
+        if hl:
+            cv2.polylines(m8, [pts], False, 255, w + 2, cv2.LINE_AA, 4)
+    return img, m8 > 127
+
+
 def pick_sheet(bones, spec, out):
     """Plain render with a 50 px grid (in pick-render pixels) for choosing seeds."""
+    spec = dict(spec, _bones=bones)
     T, ntgt, frame = setup(bones, spec)
-    cols = np.tile(np.array(BONE, np.float32), (len(T), 1))
-    cols[ntgt:] = (200, 200, 205)
-    img = Image.fromarray(cv2.resize(draw(T, frame, SIZE * 2, cols), (SIZE, SIZE), interpolation=cv2.INTER_AREA))
+    cols = base_colors(T, spec)
+    if "colors" not in spec:
+        cols[ntgt:] = (200, 200, 205)
+    sel = paint(T, ntgt, frame, spec) if any(k in spec for k in ("seeds", "paths", "poly", "slab", "whole", "touch", "near")) else None
+    if sel is not None:
+        cols[sel] = HIGHLIGHT
+    im = cv2.resize(draw(T, frame, SIZE * 2, cols), (SIZE, SIZE), interpolation=cv2.INTER_AREA)
+    im, _ = overlay(im, np.zeros(im.shape[:2], bool), spec)
+    img = Image.fromarray(im)
     d = ImageDraw.Draw(img, "RGBA")
     f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 12)
     for x in range(0, SIZE, 50):

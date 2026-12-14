@@ -1,4 +1,4 @@
-"""Test build packer (v1.1.0: --checks picks the checklist).
+"""Test build packer (v1.2.0: --cards packs only the listed cards' pictures; 1.1.0: --checks picks the checklist).
 
 Packs index.html plus the chosen units' pictures (as data URIs) into one page that can be published
 as a private claude.ai artifact for phone testing. It opens on the first chosen unit with a checklist.
@@ -19,6 +19,15 @@ CHECKS_PICTURES = [
     ["Readable on your phone", "Spots and small structures (carpals, nerves, heart nodes) are big enough to see."],
 ]
 
+CHECKS_ALLPICS = [
+    ["Every picture card has one", "In picture decks, cards that showed only a clue now show a picture too."],
+    ["3D body", "Body regions, abdominal quadrants and regions, planes and the dermatome are painted on a 3D body."],
+    ["3D bones and joints", "Rib parts, costal facets, spinal curves, arches, IT band, calcaneal tendon and the joint cards in Unit 9."],
+    ["Arm nerves", "Unit 13 nerves: the asked nerve is blue, the other four yellow."],
+    ["Diagrams", "Idea cards (membranes, tissues, skin, nephron, stomach, liver, ECG, blood) show a drawing with the answer in blue."],
+    ["Right thing is blue", "Flag any card where the blue part is wrong or hard to see on your phone."],
+]
+
 CHECK = [
     ["Close answers", "Type part of a name (e.g. 'cranial' for Cranial cavity). You get a hint and one free retry per card."],
     ["Mixed-up answers", "Answer with another card's name. It tells you what that one is."],
@@ -32,21 +41,34 @@ CHECK = [
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--units", required=True, help="e.g. 1,2,3")
+    ap.add_argument("--units", required=True, help="e.g. 1,2,3 (with --cards: the units the cards are in)")
+    ap.add_argument("--cards", help="JSON file with a list of card ids: pack only these cards' pictures")
+    ap.add_argument("--jpeg-quality", type=int, help="re-encode JPEGs at this quality to fit the 32 MB artifact cap")
     ap.add_argument("--out", required=True)
     ap.add_argument("--title", default="Test build")
-    ap.add_argument("--checks", default="rework", choices=["rework", "pictures"])
+    ap.add_argument("--checks", default="rework", choices=["rework", "pictures", "allpics"])
     a = ap.parse_args()
     units = [u.strip() for u in a.units.split(",") if u.strip()]
     s = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
     files = []
-    for u in units:
-        files += glob.glob(os.path.join(ROOT, "figs", f"{u}.*")) + glob.glob(os.path.join(ROOT, "figs", "id", f"ch{u}-*"))
+    if a.cards:
+        for c in json.load(open(a.cards)):
+            files += glob.glob(os.path.join(ROOT, "figs", "id", f"{c}-[qma].*"))
+    else:
+        for u in units:
+            files += glob.glob(os.path.join(ROOT, "figs", f"{u}.*")) + glob.glob(os.path.join(ROOT, "figs", "id", f"ch{u}-*"))
     m = {}
     for f in sorted(set(files)):
         rel = os.path.relpath(f, ROOT).replace(os.sep, "/")
         mime = "image/png" if f.endswith(".png") else "image/jpeg"
-        m[rel] = f"data:{mime};base64," + base64.b64encode(open(f, "rb").read()).decode()
+        data = open(f, "rb").read()
+        if a.jpeg_quality and mime == "image/jpeg":
+            import io
+            from PIL import Image
+            buf = io.BytesIO()
+            Image.open(io.BytesIO(data)).convert("RGB").save(buf, "JPEG", quality=a.jpeg_quality)
+            data = buf.getvalue()
+        m[rel] = f"data:{mime};base64," + base64.b64encode(data).decode()
     shim = ("<script>/* TEST BUILD: pictures packed into this page */const TBF=" + json.dumps(m) + ";"
             "const tbFix=el=>{const a=el.getAttribute&&el.getAttribute('src');if(a&&TBF[a])el.setAttribute('src',TBF[a]);};"
             "new MutationObserver(ms=>{for(const m of ms){if(m.type==='attributes')tbFix(m.target);else m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;"
@@ -54,12 +76,13 @@ def main():
             ".observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src']});</script>")
     i = s.index("<script")
     s = s[:i] + shim + s[i:]
-    lst = "".join(f"<li><b>{t}</b>{d}</li>" for t, d in (CHECKS_PICTURES if a.checks == "pictures" else CHECK))
+    lst = "".join(f"<li><b>{t}</b>{d}</li>" for t, d in
+                  {"pictures": CHECKS_PICTURES, "allpics": CHECKS_ALLPICS}.get(a.checks, CHECK))
     units_txt = ", ".join(units)
     first = "ch" + units[0]
     tail = ("<script>/* TEST BUILD ONLY */setTimeout(()=>{try{view={page:'unit',unit:'" + first + "'};render();scrollTo(0,0);"
             "$('#modalSlot').innerHTML=`<div class=\"scrim\"><div class=\"modal\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"tb\">"
-            f"<h3 id=\"tb\">{a.title}: Units {units_txt}</h3><p>Only these units have pictures here. Your real progress isn't touched. "
+            f"<h3 id=\"tb\">{a.title}: Units {units_txt}</h3><p>{'Only the new pictures are packed here.' if a.cards else 'Only these units have pictures here.'} Your real progress isn't touched. "
             "Use the menu to switch units.</p>"
             f"<ul class=\"rules\">{lst}</ul><div class=\"btnrow\"><button class=\"btn primary\" id=\"tb-x\">Start testing</button></div></div></div>`;"
             "$('#tb-x').onclick=()=>{$('#modalSlot').innerHTML='';};}catch(e){console.error(e);}},500);</script>\n</body></html>")

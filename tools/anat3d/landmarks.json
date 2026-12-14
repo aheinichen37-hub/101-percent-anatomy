@@ -1476,5 +1476,5492 @@
   "whole": [
    "right capitate"
   ]
+ },
+ "ch1-reg-0": {
+  "bones": [
+   "skin"
+  ],
+  "whole": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ]
+ },
+ "ch1-reg-1": {
+  "bones": [
+   "skin"
+  ],
+  "whole": [
+   "skin"
+  ],
+  "view": [
+   90,
+   0
+  ],
+  "rotate": 90
+ },
+ "ch1-reg-2": {
+  "bones": [
+   "skin"
+  ],
+  "whole": [
+   "skin"
+  ],
+  "view": [
+   90,
+   0
+  ],
+  "rotate": 270
+ },
+ "ch1-reg-5": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     322,
+     98
+    ],
+    [
+     438,
+     98
+    ],
+    [
+     442,
+     122
+    ],
+    [
+     425,
+     170
+    ],
+    [
+     380,
+     193
+    ],
+    [
+     335,
+     170
+    ],
+    [
+     318,
+     122
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-15": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     256,
+     232
+    ],
+    [
+     504,
+     232
+    ],
+    [
+     500,
+     430
+    ],
+    [
+     258,
+     430
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-16": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     362,
+     238
+    ],
+    [
+     398,
+     238
+    ],
+    [
+     396,
+     412
+    ],
+    [
+     364,
+     412
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-17": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     336,
+     347
+    ],
+    [
+     335,
+     357
+    ],
+    [
+     331,
+     367
+    ],
+    [
+     324,
+     375
+    ],
+    [
+     316,
+     382
+    ],
+    [
+     306,
+     386
+    ],
+    [
+     296,
+     387
+    ],
+    [
+     286,
+     386
+    ],
+    [
+     276,
+     382
+    ],
+    [
+     268,
+     375
+    ],
+    [
+     261,
+     367
+    ],
+    [
+     257,
+     357
+    ],
+    [
+     256,
+     347
+    ],
+    [
+     257,
+     337
+    ],
+    [
+     261,
+     327
+    ],
+    [
+     268,
+     319
+    ],
+    [
+     276,
+     312
+    ],
+    [
+     286,
+     308
+    ],
+    [
+     296,
+     307
+    ],
+    [
+     306,
+     308
+    ],
+    [
+     316,
+     312
+    ],
+    [
+     324,
+     319
+    ],
+    [
+     331,
+     327
+    ],
+    [
+     335,
+     337
+    ]
+   ],
+   [
+    [
+     502,
+     347
+    ],
+    [
+     501,
+     357
+    ],
+    [
+     497,
+     367
+    ],
+    [
+     490,
+     375
+    ],
+    [
+     482,
+     382
+    ],
+    [
+     472,
+     386
+    ],
+    [
+     462,
+     387
+    ],
+    [
+     452,
+     386
+    ],
+    [
+     442,
+     382
+    ],
+    [
+     434,
+     375
+    ],
+    [
+     427,
+     367
+    ],
+    [
+     423,
+     357
+    ],
+    [
+     422,
+     347
+    ],
+    [
+     423,
+     337
+    ],
+    [
+     427,
+     327
+    ],
+    [
+     434,
+     319
+    ],
+    [
+     442,
+     312
+    ],
+    [
+     452,
+     308
+    ],
+    [
+     462,
+     307
+    ],
+    [
+     472,
+     308
+    ],
+    [
+     482,
+     312
+    ],
+    [
+     490,
+     319
+    ],
+    [
+     497,
+     327
+    ],
+    [
+     501,
+     337
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-29": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     262,
+     90
+    ],
+    [
+     498,
+     90
+    ],
+    [
+     500,
+     250
+    ],
+    [
+     440,
+     300
+    ],
+    [
+     380,
+     318
+    ],
+    [
+     320,
+     300
+    ],
+    [
+     260,
+     250
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-30": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     414,
+     203
+    ],
+    [
+     413,
+     212
+    ],
+    [
+     409,
+     220
+    ],
+    [
+     404,
+     227
+    ],
+    [
+     397,
+     232
+    ],
+    [
+     389,
+     236
+    ],
+    [
+     380,
+     237
+    ],
+    [
+     371,
+     236
+    ],
+    [
+     363,
+     232
+    ],
+    [
+     356,
+     227
+    ],
+    [
+     351,
+     220
+    ],
+    [
+     347,
+     212
+    ],
+    [
+     346,
+     203
+    ],
+    [
+     347,
+     194
+    ],
+    [
+     351,
+     186
+    ],
+    [
+     356,
+     179
+    ],
+    [
+     363,
+     174
+    ],
+    [
+     371,
+     170
+    ],
+    [
+     380,
+     169
+    ],
+    [
+     389,
+     170
+    ],
+    [
+     397,
+     174
+    ],
+    [
+     404,
+     179
+    ],
+    [
+     409,
+     186
+    ],
+    [
+     413,
+     194
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-34": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     246,
+     238
+    ],
+    [
+     302,
+     252
+    ],
+    [
+     298,
+     332
+    ],
+    [
+     246,
+     362
+    ]
+   ],
+   [
+    [
+     458,
+     252
+    ],
+    [
+     514,
+     238
+    ],
+    [
+     514,
+     362
+    ],
+    [
+     462,
+     332
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-38": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   520
+  ],
+  "poly": [
+   [
+    [
+     344,
+     345
+    ],
+    [
+     343,
+     353
+    ],
+    [
+     340,
+     360
+    ],
+    [
+     335,
+     366
+    ],
+    [
+     329,
+     371
+    ],
+    [
+     322,
+     374
+    ],
+    [
+     314,
+     375
+    ],
+    [
+     306,
+     374
+    ],
+    [
+     299,
+     371
+    ],
+    [
+     293,
+     366
+    ],
+    [
+     288,
+     360
+    ],
+    [
+     285,
+     353
+    ],
+    [
+     284,
+     345
+    ],
+    [
+     285,
+     337
+    ],
+    [
+     288,
+     330
+    ],
+    [
+     293,
+     324
+    ],
+    [
+     299,
+     319
+    ],
+    [
+     306,
+     316
+    ],
+    [
+     314,
+     315
+    ],
+    [
+     322,
+     316
+    ],
+    [
+     329,
+     319
+    ],
+    [
+     335,
+     324
+    ],
+    [
+     340,
+     330
+    ],
+    [
+     343,
+     337
+    ]
+   ],
+   [
+    [
+     482,
+     345
+    ],
+    [
+     481,
+     353
+    ],
+    [
+     478,
+     360
+    ],
+    [
+     473,
+     366
+    ],
+    [
+     467,
+     371
+    ],
+    [
+     460,
+     374
+    ],
+    [
+     452,
+     375
+    ],
+    [
+     444,
+     374
+    ],
+    [
+     437,
+     371
+    ],
+    [
+     431,
+     366
+    ],
+    [
+     426,
+     360
+    ],
+    [
+     423,
+     353
+    ],
+    [
+     422,
+     345
+    ],
+    [
+     423,
+     337
+    ],
+    [
+     426,
+     330
+    ],
+    [
+     431,
+     324
+    ],
+    [
+     437,
+     319
+    ],
+    [
+     444,
+     316
+    ],
+    [
+     452,
+     315
+    ],
+    [
+     460,
+     316
+    ],
+    [
+     467,
+     319
+    ],
+    [
+     473,
+     324
+    ],
+    [
+     478,
+     330
+    ],
+    [
+     481,
+     337
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-40": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   520
+  ],
+  "poly": [
+   [
+    [
+     282,
+     382
+    ],
+    [
+     352,
+     382
+    ],
+    [
+     346,
+     582
+    ],
+    [
+     302,
+     582
+    ]
+   ],
+   [
+    [
+     408,
+     382
+    ],
+    [
+     480,
+     382
+    ],
+    [
+     462,
+     582
+    ],
+    [
+     420,
+     582
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-48": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   520
+  ],
+  "poly": [
+   [
+    [
+     266,
+     392
+    ],
+    [
+     296,
+     392
+    ],
+    [
+     300,
+     590
+    ],
+    [
+     284,
+     590
+    ]
+   ],
+   [
+    [
+     468,
+     392
+    ],
+    [
+     498,
+     392
+    ],
+    [
+     481,
+     590
+    ],
+    [
+     466,
+     590
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-42": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   20
+  ],
+  "zoom": 4,
+  "focus": [
+   350,
+   662
+  ],
+  "poly": [
+   [
+    [
+     212,
+     200
+    ],
+    [
+     332,
+     200
+    ],
+    [
+     336,
+     300
+    ],
+    [
+     208,
+     300
+    ]
+   ],
+   [
+    [
+     462,
+     200
+    ],
+    [
+     588,
+     200
+    ],
+    [
+     592,
+     300
+    ],
+    [
+     458,
+     300
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-46": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   20
+  ],
+  "zoom": 4,
+  "focus": [
+   350,
+   662
+  ],
+  "poly": [
+   [
+    [
+     248,
+     368
+    ],
+    [
+     298,
+     368
+    ],
+    [
+     300,
+     445
+    ],
+    [
+     250,
+     445
+    ]
+   ],
+   [
+    [
+     512,
+     368
+    ],
+    [
+     560,
+     368
+    ],
+    [
+     560,
+     445
+    ],
+    [
+     512,
+     445
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-13": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     326,
+     52
+    ],
+    [
+     434,
+     52
+    ],
+    [
+     430,
+     118
+    ],
+    [
+     380,
+     134
+    ],
+    [
+     330,
+     118
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-20": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     262,
+     252
+    ],
+    [
+     352,
+     240
+    ],
+    [
+     356,
+     352
+    ],
+    [
+     302,
+     372
+    ],
+    [
+     264,
+     342
+    ]
+   ],
+   [
+    [
+     498,
+     252
+    ],
+    [
+     408,
+     240
+    ],
+    [
+     404,
+     352
+    ],
+    [
+     458,
+     372
+    ],
+    [
+     496,
+     342
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-49": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     368,
+     168
+    ],
+    [
+     392,
+     168
+    ],
+    [
+     391,
+     560
+    ],
+    [
+     369,
+     560
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-31": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     264,
+     440
+    ],
+    [
+     496,
+     440
+    ],
+    [
+     494,
+     552
+    ],
+    [
+     266,
+     552
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-32": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     346,
+     556
+    ],
+    [
+     414,
+     556
+    ],
+    [
+     400,
+     628
+    ],
+    [
+     380,
+     656
+    ],
+    [
+     360,
+     628
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-23": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   210
+  ],
+  "poly": [
+   [
+    [
+     238,
+     480
+    ],
+    [
+     237,
+     486
+    ],
+    [
+     235,
+     492
+    ],
+    [
+     231,
+     497
+    ],
+    [
+     226,
+     501
+    ],
+    [
+     220,
+     503
+    ],
+    [
+     214,
+     504
+    ],
+    [
+     208,
+     503
+    ],
+    [
+     202,
+     501
+    ],
+    [
+     197,
+     497
+    ],
+    [
+     193,
+     492
+    ],
+    [
+     191,
+     486
+    ],
+    [
+     190,
+     480
+    ],
+    [
+     191,
+     474
+    ],
+    [
+     193,
+     468
+    ],
+    [
+     197,
+     463
+    ],
+    [
+     202,
+     459
+    ],
+    [
+     208,
+     457
+    ],
+    [
+     214,
+     456
+    ],
+    [
+     220,
+     457
+    ],
+    [
+     226,
+     459
+    ],
+    [
+     231,
+     463
+    ],
+    [
+     235,
+     468
+    ],
+    [
+     237,
+     474
+    ]
+   ],
+   [
+    [
+     570,
+     480
+    ],
+    [
+     569,
+     486
+    ],
+    [
+     567,
+     492
+    ],
+    [
+     563,
+     497
+    ],
+    [
+     558,
+     501
+    ],
+    [
+     552,
+     503
+    ],
+    [
+     546,
+     504
+    ],
+    [
+     540,
+     503
+    ],
+    [
+     534,
+     501
+    ],
+    [
+     529,
+     497
+    ],
+    [
+     525,
+     492
+    ],
+    [
+     523,
+     486
+    ],
+    [
+     522,
+     480
+    ],
+    [
+     523,
+     474
+    ],
+    [
+     525,
+     468
+    ],
+    [
+     529,
+     463
+    ],
+    [
+     534,
+     459
+    ],
+    [
+     540,
+     457
+    ],
+    [
+     546,
+     456
+    ],
+    [
+     552,
+     457
+    ],
+    [
+     558,
+     459
+    ],
+    [
+     563,
+     463
+    ],
+    [
+     567,
+     468
+    ],
+    [
+     569,
+     474
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-33": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   520
+  ],
+  "poly": [
+   [
+    [
+     246,
+     0
+    ],
+    [
+     378,
+     0
+    ],
+    [
+     376,
+     104
+    ],
+    [
+     300,
+     112
+    ],
+    [
+     248,
+     96
+    ]
+   ],
+   [
+    [
+     382,
+     0
+    ],
+    [
+     514,
+     0
+    ],
+    [
+     512,
+     96
+    ],
+    [
+     460,
+     112
+    ],
+    [
+     384,
+     104
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-39": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   520
+  ],
+  "poly": [
+   [
+    [
+     346,
+     335
+    ],
+    [
+     345,
+     342
+    ],
+    [
+     342,
+     349
+    ],
+    [
+     338,
+     355
+    ],
+    [
+     332,
+     359
+    ],
+    [
+     325,
+     362
+    ],
+    [
+     318,
+     363
+    ],
+    [
+     311,
+     362
+    ],
+    [
+     304,
+     359
+    ],
+    [
+     298,
+     355
+    ],
+    [
+     294,
+     349
+    ],
+    [
+     291,
+     342
+    ],
+    [
+     290,
+     335
+    ],
+    [
+     291,
+     328
+    ],
+    [
+     294,
+     321
+    ],
+    [
+     298,
+     315
+    ],
+    [
+     304,
+     311
+    ],
+    [
+     311,
+     308
+    ],
+    [
+     318,
+     307
+    ],
+    [
+     325,
+     308
+    ],
+    [
+     332,
+     311
+    ],
+    [
+     338,
+     315
+    ],
+    [
+     342,
+     321
+    ],
+    [
+     345,
+     328
+    ]
+   ],
+   [
+    [
+     472,
+     335
+    ],
+    [
+     471,
+     342
+    ],
+    [
+     468,
+     349
+    ],
+    [
+     464,
+     355
+    ],
+    [
+     458,
+     359
+    ],
+    [
+     451,
+     362
+    ],
+    [
+     444,
+     363
+    ],
+    [
+     437,
+     362
+    ],
+    [
+     430,
+     359
+    ],
+    [
+     424,
+     355
+    ],
+    [
+     420,
+     349
+    ],
+    [
+     417,
+     342
+    ],
+    [
+     416,
+     335
+    ],
+    [
+     417,
+     328
+    ],
+    [
+     420,
+     321
+    ],
+    [
+     424,
+     315
+    ],
+    [
+     430,
+     311
+    ],
+    [
+     437,
+     308
+    ],
+    [
+     444,
+     307
+    ],
+    [
+     451,
+     308
+    ],
+    [
+     458,
+     311
+    ],
+    [
+     464,
+     315
+    ],
+    [
+     468,
+     321
+    ],
+    [
+     471,
+     328
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-41": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   520
+  ],
+  "poly": [
+   [
+    [
+     276,
+     362
+    ],
+    [
+     356,
+     362
+    ],
+    [
+     350,
+     520
+    ],
+    [
+     292,
+     520
+    ]
+   ],
+   [
+    [
+     402,
+     362
+    ],
+    [
+     490,
+     362
+    ],
+    [
+     478,
+     520
+    ],
+    [
+     412,
+     520
+    ]
+   ]
+  ]
+ },
+ "ch1-reg-44": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   180,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   520
+  ],
+  "poly": [
+   [
+    [
+     338,
+     660
+    ],
+    [
+     337,
+     666
+    ],
+    [
+     335,
+     671
+    ],
+    [
+     332,
+     676
+    ],
+    [
+     327,
+     679
+    ],
+    [
+     322,
+     681
+    ],
+    [
+     316,
+     682
+    ],
+    [
+     310,
+     681
+    ],
+    [
+     305,
+     679
+    ],
+    [
+     300,
+     676
+    ],
+    [
+     297,
+     671
+    ],
+    [
+     295,
+     666
+    ],
+    [
+     294,
+     660
+    ],
+    [
+     295,
+     654
+    ],
+    [
+     297,
+     649
+    ],
+    [
+     300,
+     644
+    ],
+    [
+     305,
+     641
+    ],
+    [
+     310,
+     639
+    ],
+    [
+     316,
+     638
+    ],
+    [
+     322,
+     639
+    ],
+    [
+     327,
+     641
+    ],
+    [
+     332,
+     644
+    ],
+    [
+     335,
+     649
+    ],
+    [
+     337,
+     654
+    ]
+   ],
+   [
+    [
+     466,
+     660
+    ],
+    [
+     465,
+     666
+    ],
+    [
+     463,
+     671
+    ],
+    [
+     460,
+     676
+    ],
+    [
+     455,
+     679
+    ],
+    [
+     450,
+     681
+    ],
+    [
+     444,
+     682
+    ],
+    [
+     438,
+     681
+    ],
+    [
+     433,
+     679
+    ],
+    [
+     428,
+     676
+    ],
+    [
+     425,
+     671
+    ],
+    [
+     423,
+     666
+    ],
+    [
+     422,
+     660
+    ],
+    [
+     423,
+     654
+    ],
+    [
+     425,
+     649
+    ],
+    [
+     428,
+     644
+    ],
+    [
+     433,
+     641
+    ],
+    [
+     438,
+     639
+    ],
+    [
+     444,
+     638
+    ],
+    [
+     450,
+     639
+    ],
+    [
+     455,
+     641
+    ],
+    [
+     460,
+     644
+    ],
+    [
+     463,
+     649
+    ],
+    [
+     465,
+     654
+    ]
+   ]
+  ]
+ },
+ "ch1-abd-4": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     258,
+     70
+    ],
+    [
+     320,
+     70
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     258,
+     150
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      320,
+      60
+     ],
+     [
+      320,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      440,
+      60
+     ],
+     [
+      440,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      150
+     ],
+     [
+      510,
+      150
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      250
+     ],
+     [
+      510,
+      250
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-5": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     320,
+     70
+    ],
+    [
+     440,
+     70
+    ],
+    [
+     440,
+     150
+    ],
+    [
+     320,
+     150
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      320,
+      60
+     ],
+     [
+      320,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      440,
+      60
+     ],
+     [
+      440,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      150
+     ],
+     [
+      510,
+      150
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      250
+     ],
+     [
+      510,
+      250
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-6": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     440,
+     70
+    ],
+    [
+     502,
+     70
+    ],
+    [
+     502,
+     150
+    ],
+    [
+     440,
+     150
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      320,
+      60
+     ],
+     [
+      320,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      440,
+      60
+     ],
+     [
+      440,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      150
+     ],
+     [
+      510,
+      150
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      250
+     ],
+     [
+      510,
+      250
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-7": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     258,
+     150
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     250
+    ],
+    [
+     258,
+     250
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      320,
+      60
+     ],
+     [
+      320,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      440,
+      60
+     ],
+     [
+      440,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      150
+     ],
+     [
+      510,
+      150
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      250
+     ],
+     [
+      510,
+      250
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-8": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     320,
+     150
+    ],
+    [
+     440,
+     150
+    ],
+    [
+     440,
+     250
+    ],
+    [
+     320,
+     250
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      320,
+      60
+     ],
+     [
+      320,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      440,
+      60
+     ],
+     [
+      440,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      150
+     ],
+     [
+      510,
+      150
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      250
+     ],
+     [
+      510,
+      250
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-9": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     440,
+     150
+    ],
+    [
+     502,
+     150
+    ],
+    [
+     502,
+     250
+    ],
+    [
+     440,
+     250
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      320,
+      60
+     ],
+     [
+      320,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      440,
+      60
+     ],
+     [
+      440,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      150
+     ],
+     [
+      510,
+      150
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      250
+     ],
+     [
+      510,
+      250
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-10": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     258,
+     250
+    ],
+    [
+     320,
+     250
+    ],
+    [
+     320,
+     320
+    ],
+    [
+     258,
+     320
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      320,
+      60
+     ],
+     [
+      320,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      440,
+      60
+     ],
+     [
+      440,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      150
+     ],
+     [
+      510,
+      150
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      250
+     ],
+     [
+      510,
+      250
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-11": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     320,
+     250
+    ],
+    [
+     440,
+     250
+    ],
+    [
+     440,
+     320
+    ],
+    [
+     320,
+     320
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      320,
+      60
+     ],
+     [
+      320,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      440,
+      60
+     ],
+     [
+      440,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      150
+     ],
+     [
+      510,
+      150
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      250
+     ],
+     [
+      510,
+      250
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-12": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     440,
+     250
+    ],
+    [
+     502,
+     250
+    ],
+    [
+     502,
+     320
+    ],
+    [
+     440,
+     320
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      320,
+      60
+     ],
+     [
+      320,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      440,
+      60
+     ],
+     [
+      440,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      150
+     ],
+     [
+      510,
+      150
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      250
+     ],
+     [
+      510,
+      250
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-0": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     258,
+     70
+    ],
+    [
+     380,
+     70
+    ],
+    [
+     380,
+     203
+    ],
+    [
+     258,
+     203
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      380,
+      60
+     ],
+     [
+      380,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      203
+     ],
+     [
+      510,
+      203
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-1": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     380,
+     70
+    ],
+    [
+     502,
+     70
+    ],
+    [
+     502,
+     203
+    ],
+    [
+     380,
+     203
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      380,
+      60
+     ],
+     [
+      380,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      203
+     ],
+     [
+      510,
+      203
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-2": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     258,
+     203
+    ],
+    [
+     380,
+     203
+    ],
+    [
+     380,
+     320
+    ],
+    [
+     258,
+     320
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      380,
+      60
+     ],
+     [
+      380,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      203
+     ],
+     [
+      510,
+      203
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-abd-3": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     380,
+     203
+    ],
+    [
+     502,
+     203
+    ],
+    [
+     502,
+     320
+    ],
+    [
+     380,
+     320
+    ]
+   ]
+  ],
+  "lines": [
+   {
+    "pts": [
+     [
+      380,
+      60
+     ],
+     [
+      380,
+      330
+     ]
+    ],
+    "w": 3
+   },
+   {
+    "pts": [
+     [
+      250,
+      203
+     ],
+     [
+      510,
+      203
+     ]
+    ],
+    "w": 3
+   }
+  ]
+ },
+ "ch1-pl-1": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "slab": [
+   {
+    "axis": "x",
+    "lo": -6,
+    "hi": 4
+   }
+  ]
+ },
+ "ch1-pl-2": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "slab": [
+   {
+    "axis": "x",
+    "lo": 60,
+    "hi": 70
+   }
+  ]
+ },
+ "ch7-thor-11": {
+  "bones": [
+   "right first rib",
+   "right second rib",
+   "right third rib",
+   "right fourth rib",
+   "right fifth rib",
+   "right sixth rib",
+   "right seventh rib",
+   "right eighth rib",
+   "right ninth rib",
+   "right tenth rib",
+   "right eleventh rib",
+   "right twelfth rib",
+   "left first rib",
+   "left second rib",
+   "left third rib",
+   "left fourth rib",
+   "left fifth rib",
+   "left sixth rib",
+   "left seventh rib",
+   "left eighth rib",
+   "left ninth rib",
+   "left tenth rib",
+   "left eleventh rib",
+   "left twelfth rib"
+  ],
+  "ctx": [
+   "right first costal cartilage",
+   "right second costal cartilage",
+   "right third costal cartilage",
+   "right fourth costal cartilage",
+   "right fifth costal cartilage",
+   "right sixth costal cartilage",
+   "right seventh costal cartilage",
+   "right costal cartilage",
+   "left first costal cartilage",
+   "left second costal cartilage",
+   "left third costal cartilage",
+   "left fourth costal cartilage",
+   "left fifth costal cartilage",
+   "left sixth costal cartilage",
+   "left seventh costal cartilage",
+   "left costal cartilage",
+   "manubrium",
+   "body of sternum",
+   "xiphoid process"
+  ],
+  "colors": {
+   "right first costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right second costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right third costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right fourth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right fifth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right sixth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right seventh costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left first costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left second costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left third costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left fourth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left fifth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left sixth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left seventh costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left costal cartilage": [
+    222,
+    214,
+    214
+   ]
+  },
+  "view": [
+   0,
+   6
+  ],
+  "whole": [
+   "right first rib",
+   "right second rib",
+   "right third rib",
+   "right fourth rib",
+   "right fifth rib",
+   "right sixth rib",
+   "right seventh rib",
+   "right eighth rib",
+   "right ninth rib",
+   "right tenth rib",
+   "right eleventh rib",
+   "right twelfth rib",
+   "left first rib",
+   "left second rib",
+   "left third rib",
+   "left fourth rib",
+   "left fifth rib",
+   "left sixth rib",
+   "left seventh rib",
+   "left eighth rib",
+   "left ninth rib",
+   "left tenth rib",
+   "left eleventh rib",
+   "left twelfth rib"
+  ]
+ },
+ "ch7-thor-16": {
+  "bones": [
+   "right first rib",
+   "right second rib",
+   "right third rib",
+   "right fourth rib",
+   "right fifth rib",
+   "right sixth rib",
+   "right seventh rib",
+   "right eighth rib",
+   "right ninth rib",
+   "right tenth rib",
+   "right eleventh rib",
+   "right twelfth rib",
+   "left first rib",
+   "left second rib",
+   "left third rib",
+   "left fourth rib",
+   "left fifth rib",
+   "left sixth rib",
+   "left seventh rib",
+   "left eighth rib",
+   "left ninth rib",
+   "left tenth rib",
+   "left eleventh rib",
+   "left twelfth rib"
+  ],
+  "ctx": [
+   "right first costal cartilage",
+   "right second costal cartilage",
+   "right third costal cartilage",
+   "right fourth costal cartilage",
+   "right fifth costal cartilage",
+   "right sixth costal cartilage",
+   "right seventh costal cartilage",
+   "right costal cartilage",
+   "left first costal cartilage",
+   "left second costal cartilage",
+   "left third costal cartilage",
+   "left fourth costal cartilage",
+   "left fifth costal cartilage",
+   "left sixth costal cartilage",
+   "left seventh costal cartilage",
+   "left costal cartilage",
+   "manubrium",
+   "body of sternum",
+   "xiphoid process"
+  ],
+  "colors": {
+   "right first costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right second costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right third costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right fourth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right fifth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right sixth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right seventh costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "right costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left first costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left second costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left third costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left fourth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left fifth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left sixth costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left seventh costal cartilage": [
+    222,
+    214,
+    214
+   ],
+   "left costal cartilage": [
+    222,
+    214,
+    214
+   ]
+  },
+  "view": [
+   0,
+   6
+  ],
+  "whole": [
+   "right eighth rib",
+   "right ninth rib",
+   "right tenth rib",
+   "left eighth rib",
+   "left ninth rib",
+   "left tenth rib"
+  ]
+ },
+ "ch7-thor-12": {
+  "bones": [
+   "right seventh rib"
+  ],
+  "view": [
+   -138,
+   -56
+  ],
+  "zoom": 2.4,
+  "focus": [
+   400,
+   130
+  ],
+  "seeds": [
+   [
+    105,
+    200,
+    8
+   ]
+  ]
+ },
+ "ch7-thor-13": {
+  "bones": [
+   "right seventh rib"
+  ],
+  "view": [
+   -138,
+   -56
+  ],
+  "zoom": 2.4,
+  "focus": [
+   400,
+   130
+  ],
+  "seeds": [
+   [
+    275,
+    228,
+    6
+   ]
+  ]
+ },
+ "ch7-thor-15": {
+  "bones": [
+   "right seventh rib"
+  ],
+  "view": [
+   -138,
+   -56
+  ],
+  "zoom": 2.4,
+  "focus": [
+   400,
+   130
+  ],
+  "seeds": [
+   [
+    560,
+    400,
+    9
+   ]
+  ]
+ },
+ "ch7-thor-14": {
+  "bones": [
+   "right seventh rib"
+  ],
+  "view": [
+   -138,
+   -56
+  ],
+  "zoom": 2.4,
+  "focus": [
+   400,
+   130
+  ],
+  "paths": [
+   {
+    "pts": [
+     [
+      320,
+      292
+     ],
+     [
+      410,
+      335
+     ],
+     [
+      490,
+      385
+     ],
+     [
+      545,
+      445
+     ],
+     [
+      578,
+      520
+     ],
+     [
+      592,
+      610
+     ]
+    ],
+    "r": 4
+   }
+  ]
+ },
+ "ch7-vert-21": {
+  "bones": [
+   "atlas",
+   "axis",
+   "third cervical vertebra",
+   "fourth cervical vertebra",
+   "fifth cervical vertebra",
+   "sixth cervical vertebra",
+   "seventh cervical vertebra",
+   "first thoracic vertebra",
+   "second thoracic vertebra",
+   "third thoracic vertebra",
+   "fourth thoracic vertebra",
+   "fifth thoracic vertebra",
+   "sixth thoracic vertebra",
+   "seventh thoracic vertebra",
+   "eighth thoracic vertebra",
+   "ninth thoracic vertebra",
+   "tenth thoracic vertebra",
+   "eleventh thoracic vertebra",
+   "twelfth thoracic vertebra",
+   "first lumbar vertebra",
+   "second lumbar vertebra",
+   "third lumbar vertebra",
+   "fourth lumbar vertebra",
+   "fifth lumbar vertebra",
+   "sacrum"
+  ],
+  "view": [
+   90,
+   0
+  ],
+  "whole": [
+   "first thoracic vertebra",
+   "second thoracic vertebra",
+   "third thoracic vertebra",
+   "fourth thoracic vertebra",
+   "fifth thoracic vertebra",
+   "sixth thoracic vertebra",
+   "seventh thoracic vertebra",
+   "eighth thoracic vertebra",
+   "ninth thoracic vertebra",
+   "tenth thoracic vertebra",
+   "eleventh thoracic vertebra",
+   "twelfth thoracic vertebra",
+   "sacrum"
+  ]
+ },
+ "ch7-vert-22": {
+  "bones": [
+   "atlas",
+   "axis",
+   "third cervical vertebra",
+   "fourth cervical vertebra",
+   "fifth cervical vertebra",
+   "sixth cervical vertebra",
+   "seventh cervical vertebra",
+   "first thoracic vertebra",
+   "second thoracic vertebra",
+   "third thoracic vertebra",
+   "fourth thoracic vertebra",
+   "fifth thoracic vertebra",
+   "sixth thoracic vertebra",
+   "seventh thoracic vertebra",
+   "eighth thoracic vertebra",
+   "ninth thoracic vertebra",
+   "tenth thoracic vertebra",
+   "eleventh thoracic vertebra",
+   "twelfth thoracic vertebra",
+   "first lumbar vertebra",
+   "second lumbar vertebra",
+   "third lumbar vertebra",
+   "fourth lumbar vertebra",
+   "fifth lumbar vertebra",
+   "sacrum"
+  ],
+  "view": [
+   90,
+   0
+  ],
+  "whole": [
+   "atlas",
+   "axis",
+   "third cervical vertebra",
+   "fourth cervical vertebra",
+   "fifth cervical vertebra",
+   "sixth cervical vertebra",
+   "seventh cervical vertebra",
+   "first lumbar vertebra",
+   "second lumbar vertebra",
+   "third lumbar vertebra",
+   "fourth lumbar vertebra",
+   "fifth lumbar vertebra"
+  ]
+ },
+ "ch7-vert-29": {
+  "bones": [
+   "sixth thoracic vertebra"
+  ],
+  "view": [
+   90,
+   5
+  ],
+  "touch": [
+   {
+    "a": "sixth thoracic vertebra",
+    "b": "right sixth rib",
+    "d": 4
+   },
+   {
+    "a": "sixth thoracic vertebra",
+    "b": "right seventh rib",
+    "d": 4
+   }
+  ]
+ },
+ "ch9-sel-0": {
+  "bones": [
+   "atlas",
+   "axis"
+  ],
+  "view": [
+   0,
+   10
+  ],
+  "touch": [
+   {
+    "a": "atlas",
+    "b": "axis",
+    "d": 3
+   }
+  ]
+ },
+ "ch9-sel-1": {
+  "bones": [
+   "occipital bone",
+   "atlas",
+   "axis"
+  ],
+  "view": [
+   150,
+   -10
+  ],
+  "touch": [
+   {
+    "a": "occipital bone",
+    "b": "atlas",
+    "d": 3,
+    "one_side": false
+   }
+  ],
+  "zoom": 1.6,
+  "focus": [
+   436,
+   522
+  ]
+ },
+ "ch9-sel-2": {
+  "bones": [
+   "right temporal bone",
+   "mandible"
+  ],
+  "view": [
+   90,
+   0
+  ],
+  "zoom": 1.4,
+  "focus": [
+   300,
+   330
+  ],
+  "touch": [
+   {
+    "a": "right temporal bone",
+    "b": "mandible",
+    "d": 4
+   }
+  ]
+ },
+ "ch9-sel-5": {
+  "bones": [
+   "right humerus",
+   "right ulna",
+   "right radius"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2.5,
+  "focus": [
+   360,
+   400
+  ],
+  "touch": [
+   {
+    "a": "right humerus",
+    "b": "right ulna",
+    "d": 7
+   },
+   {
+    "a": "right humerus",
+    "b": "right radius",
+    "d": 7
+   }
+  ]
+ },
+ "ch9-sel-14": {
+  "bones": [
+   "right tibia",
+   "right fibula",
+   "right talus",
+   "right calcaneus"
+  ],
+  "view": [
+   20,
+   6
+  ],
+  "zoom": 2.5,
+  "focus": [
+   360,
+   600
+  ],
+  "touch": [
+   {
+    "a": "right tibia",
+    "b": "right talus",
+    "d": 3
+   },
+   {
+    "a": "right fibula",
+    "b": "right talus",
+    "d": 3
+   }
+  ]
+ },
+ "ch6-str-13": {
+  "bones": [
+   "right femur",
+   "right tibia",
+   "right patella",
+   "right fibula"
+  ],
+  "view": [
+   20,
+   6
+  ],
+  "zoom": 4,
+  "focus": [
+   328,
+   387
+  ],
+  "touch": [
+   {
+    "a": "right femur",
+    "b": "right tibia",
+    "d": 7
+   },
+   {
+    "a": "right femur",
+    "b": "right patella",
+    "d": 6
+   }
+  ]
+ },
+ "ch6-str-14": {
+  "bones": [
+   "third lumbar vertebra"
+  ],
+  "view": [
+   140,
+   20
+  ],
+  "seeds": [
+   [
+    210,
+    520,
+    16
+   ],
+   [
+    110,
+    215,
+    12
+   ]
+  ]
+ },
+ "ch8-leg-24": {
+  "bones": [
+   "right talus",
+   "right calcaneus",
+   "navicular bone of right foot",
+   "right medial cuneiform bone",
+   "right intermediate cuneiform bone",
+   "right lateral cuneiform bone",
+   "right cuboid bone",
+   "right first metatarsal bone",
+   "right second metatarsal bone",
+   "right third metatarsal bone",
+   "right fourth metatarsal bone",
+   "right fifth metatarsal bone"
+  ],
+  "view": [
+   -90,
+   0
+  ],
+  "whole": [
+   "right talus",
+   "right calcaneus",
+   "navicular bone of right foot",
+   "right medial cuneiform bone",
+   "right first metatarsal bone"
+  ]
+ },
+ "ch8-leg-25": {
+  "bones": [
+   "right talus",
+   "right calcaneus",
+   "navicular bone of right foot",
+   "right medial cuneiform bone",
+   "right intermediate cuneiform bone",
+   "right lateral cuneiform bone",
+   "right cuboid bone",
+   "right first metatarsal bone",
+   "right second metatarsal bone",
+   "right third metatarsal bone",
+   "right fourth metatarsal bone",
+   "right fifth metatarsal bone"
+  ],
+  "view": [
+   0,
+   40
+  ],
+  "whole": [
+   "right medial cuneiform bone",
+   "right intermediate cuneiform bone",
+   "right lateral cuneiform bone",
+   "right cuboid bone"
+  ]
+ },
+ "ch10-str-4": {
+  "bones": [
+   "right tibia",
+   "right fibula",
+   "right talus",
+   "right calcaneus",
+   "right calcaneal tendon"
+  ],
+  "ctx": [
+   "lateral head of right gastrocnemius",
+   "medial head of right gastrocnemius",
+   "right soleus"
+  ],
+  "colors": {
+   "lateral head of right gastrocnemius": [
+    214,
+    140,
+    128
+   ],
+   "medial head of right gastrocnemius": [
+    214,
+    140,
+    128
+   ],
+   "right soleus": [
+    200,
+    120,
+    110
+   ],
+   "right calcaneal tendon": [
+    236,
+    228,
+    206
+   ]
+  },
+  "view": [
+   180,
+   6
+  ],
+  "whole": [
+   "right calcaneal tendon"
+  ]
+ },
+ "ch11-hip-9": {
+  "bones": [
+   "right hip bone",
+   "right femur",
+   "right tibia",
+   "right fibula",
+   "right patella",
+   "right iliotibial tract"
+  ],
+  "ctx": [
+   "right tensor fasciae latae",
+   "right gluteus maximus"
+  ],
+  "colors": {
+   "right tensor fasciae latae": [
+    214,
+    140,
+    128
+   ],
+   "right gluteus maximus": [
+    214,
+    140,
+    128
+   ],
+   "right iliotibial tract": [
+    236,
+    228,
+    206
+   ]
+  },
+  "view": [
+   95,
+   6
+  ],
+  "whole": [
+   "right iliotibial tract"
+  ]
+ },
+ "ch11-hip-1": {
+  "bones": [
+   "right psoas major",
+   "right hip bone",
+   "sacrum",
+   "left hip bone",
+   "first lumbar vertebra",
+   "second lumbar vertebra",
+   "third lumbar vertebra",
+   "fourth lumbar vertebra",
+   "fifth lumbar vertebra"
+  ],
+  "ctx": [
+   "right iliacus"
+  ],
+  "colors": {
+   "right psoas major": [
+    214,
+    140,
+    128
+   ],
+   "right iliacus": [
+    200,
+    120,
+    110
+   ]
+  },
+  "view": [
+   0,
+   6
+  ],
+  "paths": [
+   {
+    "pts": [
+     [
+      318,
+      80
+     ],
+     [
+      305,
+      150
+     ],
+     [
+      290,
+      220
+     ],
+     [
+      272,
+      290
+     ],
+     [
+      255,
+      360
+     ],
+     [
+      240,
+      420
+     ]
+    ],
+    "r": 5
+   }
+  ]
+ },
+ "ch13-pns-16": {
+  "bones": [
+   "right humerus",
+   "right ulna",
+   "right radius",
+   "right scapula",
+   "right clavicle",
+   "right scaphoid",
+   "right lunate",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate",
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "proximal phalanx of right thumb",
+   "proximal phalanx of right index finger",
+   "proximal phalanx of right middle finger",
+   "proximal phalanx of right ring finger",
+   "proximal phalanx of right little finger",
+   "middle phalanx of right index finger",
+   "middle phalanx of right middle finger",
+   "middle phalanx of right ring finger",
+   "middle phalanx of right little finger",
+   "distal phalanx of right thumb",
+   "distal phalanx of right index finger",
+   "distal phalanx of right middle finger",
+   "distal phalanx of right ring finger",
+   "distal phalanx of right little finger"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 1.12,
+  "focus": [
+   330,
+   345
+  ],
+  "strokes": [
+   {
+    "pts": [
+     [
+      410,
+      110
+     ],
+     [
+      392,
+      140
+     ],
+     [
+      372,
+      200
+     ],
+     [
+      360,
+      260
+     ],
+     [
+      345,
+      310
+     ],
+     [
+      325,
+      350
+     ],
+     [
+      305,
+      420
+     ],
+     [
+      285,
+      500
+     ],
+     [
+      270,
+      560
+     ],
+     [
+      265,
+      578
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      412,
+      112
+     ],
+     [
+      395,
+      150
+     ],
+     [
+      385,
+      200
+     ],
+     [
+      362,
+      240
+     ],
+     [
+      338,
+      280
+     ],
+     [
+      326,
+      318
+     ],
+     [
+      318,
+      360
+     ],
+     [
+      305,
+      430
+     ],
+     [
+      290,
+      500
+     ],
+     [
+      275,
+      560
+     ],
+     [
+      260,
+      600
+     ],
+     [
+      248,
+      630
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      415,
+      118
+     ],
+     [
+      402,
+      170
+     ],
+     [
+      392,
+      230
+     ],
+     [
+      375,
+      290
+     ],
+     [
+      360,
+      330
+     ],
+     [
+      345,
+      380
+     ],
+     [
+      330,
+      450
+     ],
+     [
+      315,
+      520
+     ],
+     [
+      305,
+      570
+     ],
+     [
+      300,
+      595
+     ],
+     [
+      285,
+      620
+     ],
+     [
+      270,
+      640
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      418,
+      120
+     ],
+     [
+      408,
+      180
+     ],
+     [
+      398,
+      240
+     ],
+     [
+      385,
+      300
+     ],
+     [
+      378,
+      328
+     ],
+     [
+      365,
+      380
+     ],
+     [
+      355,
+      450
+     ],
+     [
+      345,
+      520
+     ],
+     [
+      335,
+      575
+     ],
+     [
+      332,
+      610
+     ],
+     [
+      338,
+      650
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      415,
+      115
+     ],
+     [
+      398,
+      100
+     ],
+     [
+      378,
+      92
+     ],
+     [
+      360,
+      88
+     ],
+     [
+      346,
+      82
+     ]
+    ],
+    "w": 7,
+    "color": "hl"
+   }
+  ]
+ },
+ "ch22-anat-13": {
+  "bones": [
+   "trachea",
+   "bronchus"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2.2,
+  "focus": [
+   347,
+   290
+  ],
+  "seeds": [
+   [
+    388,
+    360,
+    7
+   ]
+  ]
+ },
+ "ch22-anat-25": {
+  "bones": [
+   "upper lobe of right lung",
+   "middle lobe of lung",
+   "lower lobe of right lung"
+  ],
+  "base": [
+   226,
+   170,
+   166
+  ],
+  "view": [
+   -90,
+   0
+  ],
+  "poly": [
+   [
+    [
+     365,
+     200
+    ],
+    [
+     455,
+     195
+    ],
+    [
+     470,
+     300
+    ],
+    [
+     455,
+     400
+    ],
+    [
+     380,
+     400
+    ],
+    [
+     350,
+     300
+    ]
+   ]
+  ]
+ },
+ "ch13-pns-15": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 2,
+  "focus": [
+   350,
+   380
+  ],
+  "poly": [
+   [
+    [
+     256,
+     190
+    ],
+    [
+     504,
+     190
+    ],
+    [
+     504,
+     218
+    ],
+    [
+     256,
+     218
+    ]
+   ]
+  ]
+ },
+ "ch5-lay-0": {
+  "bones": [
+   "skin"
+  ],
+  "view": [
+   35,
+   6
+  ],
+  "whole": [
+   "skin"
+  ]
+ },
+ "ch13-pns-17": {
+  "bones": [
+   "right humerus",
+   "right ulna",
+   "right radius",
+   "right scapula",
+   "right clavicle",
+   "right scaphoid",
+   "right lunate",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate",
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "proximal phalanx of right thumb",
+   "proximal phalanx of right index finger",
+   "proximal phalanx of right middle finger",
+   "proximal phalanx of right ring finger",
+   "proximal phalanx of right little finger",
+   "middle phalanx of right index finger",
+   "middle phalanx of right middle finger",
+   "middle phalanx of right ring finger",
+   "middle phalanx of right little finger",
+   "distal phalanx of right thumb",
+   "distal phalanx of right index finger",
+   "distal phalanx of right middle finger",
+   "distal phalanx of right ring finger",
+   "distal phalanx of right little finger"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 1.12,
+  "focus": [
+   330,
+   345
+  ],
+  "strokes": [
+   {
+    "pts": [
+     [
+      415,
+      115
+     ],
+     [
+      398,
+      100
+     ],
+     [
+      378,
+      92
+     ],
+     [
+      360,
+      88
+     ],
+     [
+      346,
+      82
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      412,
+      112
+     ],
+     [
+      395,
+      150
+     ],
+     [
+      385,
+      200
+     ],
+     [
+      362,
+      240
+     ],
+     [
+      338,
+      280
+     ],
+     [
+      326,
+      318
+     ],
+     [
+      318,
+      360
+     ],
+     [
+      305,
+      430
+     ],
+     [
+      290,
+      500
+     ],
+     [
+      275,
+      560
+     ],
+     [
+      260,
+      600
+     ],
+     [
+      248,
+      630
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      415,
+      118
+     ],
+     [
+      402,
+      170
+     ],
+     [
+      392,
+      230
+     ],
+     [
+      375,
+      290
+     ],
+     [
+      360,
+      330
+     ],
+     [
+      345,
+      380
+     ],
+     [
+      330,
+      450
+     ],
+     [
+      315,
+      520
+     ],
+     [
+      305,
+      570
+     ],
+     [
+      300,
+      595
+     ],
+     [
+      285,
+      620
+     ],
+     [
+      270,
+      640
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      418,
+      120
+     ],
+     [
+      408,
+      180
+     ],
+     [
+      398,
+      240
+     ],
+     [
+      385,
+      300
+     ],
+     [
+      378,
+      328
+     ],
+     [
+      365,
+      380
+     ],
+     [
+      355,
+      450
+     ],
+     [
+      345,
+      520
+     ],
+     [
+      335,
+      575
+     ],
+     [
+      332,
+      610
+     ],
+     [
+      338,
+      650
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      410,
+      110
+     ],
+     [
+      392,
+      140
+     ],
+     [
+      372,
+      200
+     ],
+     [
+      360,
+      260
+     ],
+     [
+      345,
+      310
+     ],
+     [
+      325,
+      350
+     ],
+     [
+      305,
+      420
+     ],
+     [
+      285,
+      500
+     ],
+     [
+      270,
+      560
+     ],
+     [
+      265,
+      578
+     ]
+    ],
+    "w": 7,
+    "color": "hl"
+   }
+  ]
+ },
+ "ch13-pns-18": {
+  "bones": [
+   "right humerus",
+   "right ulna",
+   "right radius",
+   "right scapula",
+   "right clavicle",
+   "right scaphoid",
+   "right lunate",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate",
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "proximal phalanx of right thumb",
+   "proximal phalanx of right index finger",
+   "proximal phalanx of right middle finger",
+   "proximal phalanx of right ring finger",
+   "proximal phalanx of right little finger",
+   "middle phalanx of right index finger",
+   "middle phalanx of right middle finger",
+   "middle phalanx of right ring finger",
+   "middle phalanx of right little finger",
+   "distal phalanx of right thumb",
+   "distal phalanx of right index finger",
+   "distal phalanx of right middle finger",
+   "distal phalanx of right ring finger",
+   "distal phalanx of right little finger"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 1.12,
+  "focus": [
+   330,
+   345
+  ],
+  "strokes": [
+   {
+    "pts": [
+     [
+      415,
+      115
+     ],
+     [
+      398,
+      100
+     ],
+     [
+      378,
+      92
+     ],
+     [
+      360,
+      88
+     ],
+     [
+      346,
+      82
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      410,
+      110
+     ],
+     [
+      392,
+      140
+     ],
+     [
+      372,
+      200
+     ],
+     [
+      360,
+      260
+     ],
+     [
+      345,
+      310
+     ],
+     [
+      325,
+      350
+     ],
+     [
+      305,
+      420
+     ],
+     [
+      285,
+      500
+     ],
+     [
+      270,
+      560
+     ],
+     [
+      265,
+      578
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      415,
+      118
+     ],
+     [
+      402,
+      170
+     ],
+     [
+      392,
+      230
+     ],
+     [
+      375,
+      290
+     ],
+     [
+      360,
+      330
+     ],
+     [
+      345,
+      380
+     ],
+     [
+      330,
+      450
+     ],
+     [
+      315,
+      520
+     ],
+     [
+      305,
+      570
+     ],
+     [
+      300,
+      595
+     ],
+     [
+      285,
+      620
+     ],
+     [
+      270,
+      640
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      418,
+      120
+     ],
+     [
+      408,
+      180
+     ],
+     [
+      398,
+      240
+     ],
+     [
+      385,
+      300
+     ],
+     [
+      378,
+      328
+     ],
+     [
+      365,
+      380
+     ],
+     [
+      355,
+      450
+     ],
+     [
+      345,
+      520
+     ],
+     [
+      335,
+      575
+     ],
+     [
+      332,
+      610
+     ],
+     [
+      338,
+      650
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      412,
+      112
+     ],
+     [
+      395,
+      150
+     ],
+     [
+      385,
+      200
+     ],
+     [
+      362,
+      240
+     ],
+     [
+      338,
+      280
+     ],
+     [
+      326,
+      318
+     ],
+     [
+      318,
+      360
+     ],
+     [
+      305,
+      430
+     ],
+     [
+      290,
+      500
+     ],
+     [
+      275,
+      560
+     ],
+     [
+      260,
+      600
+     ],
+     [
+      248,
+      630
+     ]
+    ],
+    "w": 7,
+    "color": "hl"
+   }
+  ]
+ },
+ "ch13-pns-19": {
+  "bones": [
+   "right humerus",
+   "right ulna",
+   "right radius",
+   "right scapula",
+   "right clavicle",
+   "right scaphoid",
+   "right lunate",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate",
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "proximal phalanx of right thumb",
+   "proximal phalanx of right index finger",
+   "proximal phalanx of right middle finger",
+   "proximal phalanx of right ring finger",
+   "proximal phalanx of right little finger",
+   "middle phalanx of right index finger",
+   "middle phalanx of right middle finger",
+   "middle phalanx of right ring finger",
+   "middle phalanx of right little finger",
+   "distal phalanx of right thumb",
+   "distal phalanx of right index finger",
+   "distal phalanx of right middle finger",
+   "distal phalanx of right ring finger",
+   "distal phalanx of right little finger"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 1.12,
+  "focus": [
+   330,
+   345
+  ],
+  "strokes": [
+   {
+    "pts": [
+     [
+      415,
+      115
+     ],
+     [
+      398,
+      100
+     ],
+     [
+      378,
+      92
+     ],
+     [
+      360,
+      88
+     ],
+     [
+      346,
+      82
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      410,
+      110
+     ],
+     [
+      392,
+      140
+     ],
+     [
+      372,
+      200
+     ],
+     [
+      360,
+      260
+     ],
+     [
+      345,
+      310
+     ],
+     [
+      325,
+      350
+     ],
+     [
+      305,
+      420
+     ],
+     [
+      285,
+      500
+     ],
+     [
+      270,
+      560
+     ],
+     [
+      265,
+      578
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      412,
+      112
+     ],
+     [
+      395,
+      150
+     ],
+     [
+      385,
+      200
+     ],
+     [
+      362,
+      240
+     ],
+     [
+      338,
+      280
+     ],
+     [
+      326,
+      318
+     ],
+     [
+      318,
+      360
+     ],
+     [
+      305,
+      430
+     ],
+     [
+      290,
+      500
+     ],
+     [
+      275,
+      560
+     ],
+     [
+      260,
+      600
+     ],
+     [
+      248,
+      630
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      418,
+      120
+     ],
+     [
+      408,
+      180
+     ],
+     [
+      398,
+      240
+     ],
+     [
+      385,
+      300
+     ],
+     [
+      378,
+      328
+     ],
+     [
+      365,
+      380
+     ],
+     [
+      355,
+      450
+     ],
+     [
+      345,
+      520
+     ],
+     [
+      335,
+      575
+     ],
+     [
+      332,
+      610
+     ],
+     [
+      338,
+      650
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      415,
+      118
+     ],
+     [
+      402,
+      170
+     ],
+     [
+      392,
+      230
+     ],
+     [
+      375,
+      290
+     ],
+     [
+      360,
+      330
+     ],
+     [
+      345,
+      380
+     ],
+     [
+      330,
+      450
+     ],
+     [
+      315,
+      520
+     ],
+     [
+      305,
+      570
+     ],
+     [
+      300,
+      595
+     ],
+     [
+      285,
+      620
+     ],
+     [
+      270,
+      640
+     ]
+    ],
+    "w": 7,
+    "color": "hl"
+   }
+  ]
+ },
+ "ch13-pns-20": {
+  "bones": [
+   "right humerus",
+   "right ulna",
+   "right radius",
+   "right scapula",
+   "right clavicle",
+   "right scaphoid",
+   "right lunate",
+   "right pisiform",
+   "right trapezium",
+   "right trapezoid",
+   "right capitate",
+   "right hamate",
+   "right first metacarpal bone",
+   "right second metacarpal bone",
+   "right third metacarpal bone",
+   "right fourth metacarpal bone",
+   "right fifth metacarpal bone",
+   "proximal phalanx of right thumb",
+   "proximal phalanx of right index finger",
+   "proximal phalanx of right middle finger",
+   "proximal phalanx of right ring finger",
+   "proximal phalanx of right little finger",
+   "middle phalanx of right index finger",
+   "middle phalanx of right middle finger",
+   "middle phalanx of right ring finger",
+   "middle phalanx of right little finger",
+   "distal phalanx of right thumb",
+   "distal phalanx of right index finger",
+   "distal phalanx of right middle finger",
+   "distal phalanx of right ring finger",
+   "distal phalanx of right little finger"
+  ],
+  "view": [
+   0,
+   6
+  ],
+  "zoom": 1.12,
+  "focus": [
+   330,
+   345
+  ],
+  "strokes": [
+   {
+    "pts": [
+     [
+      415,
+      115
+     ],
+     [
+      398,
+      100
+     ],
+     [
+      378,
+      92
+     ],
+     [
+      360,
+      88
+     ],
+     [
+      346,
+      82
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      410,
+      110
+     ],
+     [
+      392,
+      140
+     ],
+     [
+      372,
+      200
+     ],
+     [
+      360,
+      260
+     ],
+     [
+      345,
+      310
+     ],
+     [
+      325,
+      350
+     ],
+     [
+      305,
+      420
+     ],
+     [
+      285,
+      500
+     ],
+     [
+      270,
+      560
+     ],
+     [
+      265,
+      578
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      412,
+      112
+     ],
+     [
+      395,
+      150
+     ],
+     [
+      385,
+      200
+     ],
+     [
+      362,
+      240
+     ],
+     [
+      338,
+      280
+     ],
+     [
+      326,
+      318
+     ],
+     [
+      318,
+      360
+     ],
+     [
+      305,
+      430
+     ],
+     [
+      290,
+      500
+     ],
+     [
+      275,
+      560
+     ],
+     [
+      260,
+      600
+     ],
+     [
+      248,
+      630
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      415,
+      118
+     ],
+     [
+      402,
+      170
+     ],
+     [
+      392,
+      230
+     ],
+     [
+      375,
+      290
+     ],
+     [
+      360,
+      330
+     ],
+     [
+      345,
+      380
+     ],
+     [
+      330,
+      450
+     ],
+     [
+      315,
+      520
+     ],
+     [
+      305,
+      570
+     ],
+     [
+      300,
+      595
+     ],
+     [
+      285,
+      620
+     ],
+     [
+      270,
+      640
+     ]
+    ],
+    "w": 6,
+    "color": [
+     240,
+     205,
+     80
+    ]
+   },
+   {
+    "pts": [
+     [
+      418,
+      120
+     ],
+     [
+      408,
+      180
+     ],
+     [
+      398,
+      240
+     ],
+     [
+      385,
+      300
+     ],
+     [
+      378,
+      328
+     ],
+     [
+      365,
+      380
+     ],
+     [
+      355,
+      450
+     ],
+     [
+      345,
+      520
+     ],
+     [
+      335,
+      575
+     ],
+     [
+      332,
+      610
+     ],
+     [
+      338,
+      650
+     ]
+    ],
+    "w": 7,
+    "color": "hl"
+   }
+  ]
  }
 }
