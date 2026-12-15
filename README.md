@@ -4,7 +4,9 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.7.0
+Current version: 4.7.1
+
+4.7.1: every reading has its own icon (`tools/readings/icons.py` v2.0.0: 40 px grid, 2.25 px round strokes in the unit colour, one soft accent fill, small corner badges for change, injury or growth); Unit 1 icons redrawn to the same style.
 
 ## Readings (4.7.0)
 
@@ -17,7 +19,7 @@ A small icon beside each deck on the Path opens it, and the deck menu has a "Rea
 - Check: `python3 tools/readings/dump_cards.py index.html cards.json` then
   `python3 tools/readings/check_readings.py cards.json tools/readings/readings` (v1.2.0, must PASS).
 - Build: `python3 tools/readings/build.py index.html` (v1.0.0) writes the readings between the `/*RD*/` markers.
-- Icons: Unit 1 has hand-drawn icons (`tools/readings/icons.py`); other decks show a book until theirs are made.
+- Icons: one per reading in `tools/readings/icons.py` (v2.0.0).
 
 ## Drawn diagrams and the last pictures (4.6.0)
 
