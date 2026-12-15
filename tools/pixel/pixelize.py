@@ -235,7 +235,7 @@ def flatten_skin(lab):
     lab[(lab >= base) & (lab < base + 3)] = base + 1
 
 
-def drawn_lines(rgb, thresh=20, min_px=14, k=5):
+def drawn_lines(rgb, thresh=14, min_px=14, k=5):
     """The figure's own thin dark lines (region divisions, facial features, creases): pixels
     clearly darker than their 5x5 neighbourhood, in strokes of at least min_px pixels.
     Paper-side edges are skipped; the shape outline is added later anyway."""
@@ -394,9 +394,14 @@ def pixelize(img, factor=3, scale=3, leaders=True, inner=False, merge=5, flat_sk
     adapt_skin(rgb, lab)
     if flat_skin:
         flatten_skin(lab)
-    if lines:
-        lab[drawn_lines(rgb, k=line_k, min_px=14 * max(1, line_k // 5)) & (lab != LBG)] = LOUT
     small = downsample(lab, factor)
+    if lines:
+        # a drawn line takes its square if any of its pixels crosses it (style 1.2.0 fix A), so
+        # thin lines stay continuous even when a whole body is squeezed into 240 squares
+        lm = drawn_lines(rgb, k=line_k, min_px=14 * max(1, line_k // 5))
+        H2, W2 = small.shape
+        blk = lm[:H2 * factor, :W2 * factor].reshape(H2, factor, W2, factor).any((1, 3))
+        small[blk & (small != LBG)] = LOUT
     small = drop_thin_grey(small)
     small = despeckle(small)
     small = drop_islands(small)
