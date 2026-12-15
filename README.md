@@ -26,6 +26,11 @@ unit order, are listed in `tools/pixel/batches.json`.
   strips). They write `figs/readings/<deck>-pN.png`; a reading uses
   `![caption with credit](img/<deck>-pN.png)` (`tools/readings/readings/img` links to
   `figs/readings`). `tools/readings/build.py` 1.1.0 renders them as tap-to-enlarge pictures.
+- Style 1.2.0 (Andrew, 2026-12-15): people are flat-skinned with the figure's own lines kept
+  (region divisions, faces); body-region cards fill the whole region (`specs/regions.json`,
+  hand outlines in figure pixels snapped to the drawn lines); cards carry context labels for
+  nearby non-answer structures and direction cues (`specs/context.json`). Every picture starts
+  from the same label-free figure (`clean.py`, hand fixes in `specs/figures.json`).
 - Font: Silkscreen (SIL Open Font License), `tools/pixel/Silkscreen-Regular.ttf`.
 
 ## Readings (4.7.0)

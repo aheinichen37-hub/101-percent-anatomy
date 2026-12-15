@@ -1,0 +1,80 @@
+{
+ "_about": "Context on card pictures (style 1.2.0): nearby structures that are not answers in the card's deck, and direction cues. pt is in figure pixels; panels pick cues by the crop's centre x in figure pixels.",
+ "1.12": {
+  "panels": [
+   {
+    "x": [
+     0,
+     500
+    ],
+    "cues": {
+     "bl": "R",
+     "br": "L"
+    }
+   },
+   {
+    "x": [
+     500,
+     1018
+    ],
+    "cues": {
+     "bl": "L",
+     "br": "R"
+    }
+   }
+  ]
+ },
+ "1.15": {
+  "panels": [
+   {
+    "x": [
+     0,
+     360
+    ],
+    "cues": {
+     "bl": "POSTERIOR",
+     "tr": "ANTERIOR"
+    }
+   },
+   {
+    "x": [
+     360,
+     1018
+    ],
+    "cues": {
+     "bl": "R",
+     "br": "L"
+    }
+   }
+  ]
+ },
+ "13.17": {
+  "labels": [
+   {
+    "text": "skull",
+    "pt": [
+     600,
+     108
+    ]
+   },
+   {
+    "text": "brain",
+    "pt": [
+     560,
+     400
+    ]
+   }
+  ],
+  "panels": [
+   {
+    "x": [
+     0,
+     928
+    ],
+    "cues": {
+     "tl": "SUPERIOR"
+    }
+   }
+  ]
+ }
+}

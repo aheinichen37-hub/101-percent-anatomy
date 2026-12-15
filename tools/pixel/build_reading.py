@@ -31,6 +31,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import pixelize as px  # noqa: E402
+from clean import clean_figure  # noqa: E402
+from build_cards import PEOPLE  # noqa: E402
 
 F = 3
 FONT = ImageFont.truetype(os.path.join(HERE, "Silkscreen-Regular.ttf"), 8)
@@ -164,41 +166,15 @@ def build(pid, out_dir, report):
         fig = fig.crop(tuple(spec["crop"]))
     rgb = np.ascontiguousarray(np.asarray(fig))
     terms = list(spec["spots"])
-    labs = ocr_labels(fig)
-    keep = spec.get("keep_lines")
-    lmask = np.zeros(rgb.shape[:2], np.uint8) if keep else px.leaders_and_clean(rgb)[0]
-    # leaders proper: also the dark strokes the colour test kept, near label boxes
-    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-    thin = ((cv2.morphologyEx(gray, cv2.MORPH_BLACKHAT, np.ones((5, 5), np.uint8)) > 22)).astype(np.uint8) * 255
     ox, oy = (spec.get("crop") or [0, 0])[:2]
-    textmask = np.zeros(gray.shape, np.uint8)
-    for lb in labs:
-        x0, y0, x1, y1 = lb["box"]
-        cv2.rectangle(textmask, (x0 - 2, y0 - 2), (x1 + 2, y1 + 2), 255, -1)
-    leader_any = lmask.copy() if keep else cv2.bitwise_or(lmask, cv2.bitwise_and(thin, cv2.bitwise_not(textmask)))
     found = {t: {"term": t, "pt": (x - ox, y - oy), "ocr": "spec"} for t, (x, y) in spec["spots"].items()}
     missing = [t for t in terms if t not in found]
-
-    # wipe text and leaders, then pixelate the drawing
-    # label text: only the glyph strokes are painted out (inpainted from the pixels right next
-    # to them), so lines and organs under a label survive; leaders: inpainted whole
-    for x0, y0, x1, y1 in spec.get("wipe", []):                # hand boxes over text OCR missed
-        cv2.rectangle(textmask, (x0 - ox, y0 - oy), (x1 - ox, y1 - oy), 255, -1)
-    for x1, y1, x2, y2 in spec.get("erase_lines", []):         # hand-listed leaders to remove
-        cv2.line(leader_any, (x1 - ox, y1 - oy), (x2 - ox, y2 - oy), 255, 3)
-    box = cv2.dilate(textmask, np.ones((5, 5), np.uint8)) > 0
-    glyph = box & (gray < 165)
-    paper = box & (cv2.medianBlur(rgb, 21).min(-1) > 225)
-    clean = rgb.copy()
-    clean[paper] = 255
-    inp = (glyph & ~paper) | (cv2.dilate(leader_any, np.ones((3, 3), np.uint8)) > 0)
-    inp = cv2.dilate(inp.astype(np.uint8), np.ones((3, 3), np.uint8))
-    clean = cv2.inpaint(clean, inp * 255, 3, cv2.INPAINT_TELEA)
-    if not keep:
-        clean = px.remove_leaders(clean)
+    # the label-free figure (text, leaders and hand fixes in specs/figures.json): shared with cards
+    clean = clean_figure(spec["fig"], spec.get("crop"))
     k = spec.get("scale", 1.0)
     big = Image.fromarray(clean).resize((round(clean.shape[1] * k * F / F), round(clean.shape[0] * k)), Image.LANCZOS)
-    small, _ = px.pixelize(big, F, 1, leaders=False, merge=spec.get("merge", 10))
+    small, _ = px.pixelize(big, F, 1, leaders=False, merge=spec.get("merge", 10),
+                           flat_skin=spec["fig"] in PEOPLE)
     art = px.to_rgb(small)
     s = (art.shape[1] / rgb.shape[1], art.shape[0] / rgb.shape[0])     # fig px -> art px
 

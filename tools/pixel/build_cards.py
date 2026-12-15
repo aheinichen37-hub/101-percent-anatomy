@@ -30,6 +30,7 @@ REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import pixelize as px  # noqa: E402
 import restore as rs  # noqa: E402
+from clean import clean_figure  # noqa: E402
 
 F = 3
 # Silkscreen at 2x its 8-px grid: the card art is only 240 px wide, so 8 px text would show
@@ -44,6 +45,9 @@ INK = px.OUTLINE
 
 
 RESTORED = {}
+# figures of whole people (faces, bodies): flat skin, the drawing's lines carry the form (style 1.2.0)
+PEOPLE = {"1.12", "1.13", "1.14", "1.16", "11.11", "11.14", "11.15", "11.16", "11.29", "11.32"}
+PEOPLE_DECKS = {"ch1-reg", "ch1-pl", "ch1-cav", "ch1-abd", "ch1-dir"}
 _R = json.load(open(os.path.join(REPO, "tools/idimg/report.json")))
 FIGS = {k: v["fig"] for k, v in _R.items() if v.get("status") == "ok" and v.get("fig")}
 
@@ -72,6 +76,140 @@ def card_names():
             for it in d["items"]:
                 names[it["id"]] = it["name"]
     return names
+
+
+# decks whose answer is an area of the body: the whole area is filled, bounded by the drawing's
+# own region lines (style 1.2.0), like the painted 3D bones; hand cuts in specs/regions.json
+REGION_DECKS = {"ch1-reg"}
+REGIONS = os.path.join(HERE, "specs", "regions.json")
+REGION_LOG = {}
+CONTEXT_LOG = {}
+
+
+def region_mask(small, marker, cid, M=None, k=1.0):
+    """Flood the body area under the marker, stopped by outline pixels. None if it leaks."""
+    spec = (json.load(open(REGIONS)) if os.path.exists(REGIONS) else {}).get(cid, {})
+    if spec.get("poly") and M is not None:                # hand outline in figure pixels
+        pts = np.float32(spec["poly"])
+        q = (pts @ M[:, :2].T + M[:, 2]) / F
+        poly = np.zeros(small.shape, np.uint8)
+        if spec.get("ellipse"):                          # soft parts of the face read better round
+            (x0, y0), (x1, y1) = q.min(0), q.max(0)
+            cv2.ellipse(poly, (int((x0 + x1) / 2), int((y0 + y1) / 2)),
+                        (max(1, int((x1 - x0) / 2)), max(1, int((y1 - y0) / 2))), 0, 0, 360, 1, -1)
+        else:
+            cv2.fillPoly(poly, [np.round(q).astype(np.int32)], 1)
+        poly = poly.astype(bool)
+        body = small != px.LBG
+        # snap to the drawing: areas the figure's own lines close off are taken whole when the
+        # outline covers most of them, and dropped when it barely touches them
+        walls = (small == px.LOUT) | ~body
+        n, cc = cv2.connectedComponents((~walls).astype(np.uint8), connectivity=4)
+        reg = np.zeros(small.shape, bool)
+        for c in np.unique(cc[poly & ~walls]):
+            if c == 0:
+                continue
+            cell = cc == c
+            ov = (cell & poly).sum() / cell.sum()
+            if ov > 0.55 and cell.sum() < 4 * poly.sum():
+                reg |= cell
+            elif ov > 0.08 or cell.sum() >= 4 * poly.sum():
+                reg |= cell & poly
+        reg |= cv2.dilate(reg.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool) & (small == px.LOUT) & poly
+        if spec.get("whole"):                            # hair and all: the whole outlined area
+            reg = poly & body
+        while 0 < reg.sum() < 0.0015 * reg.size:      # too small to see (or to pass correctness)
+            reg = cv2.dilate(reg.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool) & body
+        REGION_LOG[cid] = {"status": "poly", "px": int(reg.sum())}
+        return reg if reg.sum() >= 6 else None
+    ys, xs = np.nonzero(marker)
+    if not len(xs):
+        return None
+    if spec.get("seed"):
+        sx, sy = spec["seed"]
+    else:
+        sx, sy = int(np.median(xs)), int(np.median(ys))
+    walls = (small == px.LOUT) | (small == px.LBG)
+    for x0, y0, x1, y1 in spec.get("cuts", []):             # close a region the drawing leaves open
+        cut = np.zeros(small.shape, np.uint8)
+        cv2.line(cut, (x0, y0), (x1, y1), 1, 1)
+        walls |= cut.astype(bool)
+    if walls[sy, sx]:                                       # seed on a line: nearest open pixel
+        free = np.argwhere(~walls)
+        d = ((free - [sy, sx]) ** 2).sum(1)
+        sy, sx = free[d.argmin()]
+    m = (~walls).astype(np.uint8)
+    n, cc = cv2.connectedComponents(m, connectivity=4)
+    reg = cc == cc[sy, sx]
+    body = (small != px.LBG).sum()
+    frac = reg.sum() / max(1, body)
+    REGION_LOG[cid] = {"frac": round(float(frac), 3), "seed": [int(sx), int(sy)]}
+    if frac > spec.get("max_frac", 0.3) or reg.sum() < 12:
+        REGION_LOG[cid]["status"] = "leak" if frac > 0.3 else "tiny"
+        return None
+    REGION_LOG[cid]["status"] = "ok"
+    # include the region's own outline pixels so the fill reaches its edges
+    edge = cv2.dilate(reg.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool) & (small == px.LOUT)
+    return reg | edge
+
+
+CONTEXT = os.path.join(HERE, "specs", "context.json")
+CUE_INK = (0x6d, 0x66, 0x70)
+
+
+def deck_answers(cid):
+    import re as _re
+    deck = cid.rsplit("-", 1)[0]
+    out = set()
+    for u in json.load(open("/tmp/_cards.json")):
+        for d in u["decks"]:
+            if d["id"] == deck:
+                for it in d["items"]:
+                    out.add(it["name"].lower())
+                    out |= {a.lower() for a in it.get("accept", [])}
+    return out
+
+
+def add_context(art, fig, M, cid):
+    """Grey context labels and direction cues, drawn on the pixel grid. A label is skipped if it
+    names any answer in the card's deck, so context never gives a question away."""
+    spec = (json.load(open(CONTEXT)) if os.path.exists(CONTEXT) else {}).get(fig)
+    if not spec or M is None:
+        return art, []
+    img = Image.fromarray(art)
+    d = ImageDraw.Draw(img)
+    d.fontmode = "1"
+    H, W = art.shape[:2]
+    answers = deck_answers(cid)
+    used = []
+    for lb in spec.get("labels", []):
+        t = lb["text"].lower()
+        if any(t in a or a in t for a in answers):
+            continue
+        x, y = (np.float32(lb["pt"]) @ M[:, :2].T + M[:, 2]) / F
+        if not (6 <= x < W - 6 and 6 <= y < H - 6):
+            continue
+        text = lb["text"].upper()
+        tw = int(FONT.getlength(text))
+        bx = int(min(max(2, x - tw / 2 - 3), W - tw - 8))
+        by = int(min(max(2, y - 7), H - 16))
+        d.rectangle((bx, by, bx + tw + 5, by + 13), fill=PLATE, outline=CUE_INK)
+        d.text((bx + 3, by + 2 - TOP), text, font=FONT, fill=CUE_INK)
+        used.append(text)
+    # direction cues for the panel this crop sits in
+    inv = cv2.invertAffineTransform(M)
+    cx = (inv @ np.float32([W * F / 2, H * F / 2, 1]))[0]
+    for pn in spec.get("panels", []):
+        if pn["x"][0] <= cx < pn["x"][1]:
+            for corner, text in pn["cues"].items():
+                tw = int(FONT.getlength(text))
+                x = 3 if corner[1] == "l" else W - tw - 3
+                y = 3 if corner[0] == "t" else H - 14
+                d.rectangle((x - 2, y - 2, x + tw + 1, y + 11), fill=PLATE)
+                d.text((x, y - TOP), text, font=FONT, fill=CUE_INK)
+                used.append(text)
+            break
+    return np.asarray(img), used
 
 
 def snap_mask(m_rgba):
@@ -172,17 +310,39 @@ def build(cid, names, rev, out):
         cid not in json.load(open(os.path.join(REPO, "tools/diagrams/report.json")))
     fig = FIGS.get(cid)
     if fig and os.path.exists(os.path.join(REPO, "figs", fig + ".jpg")):
-        qa, ok = rs.restore(np.asarray(q), np.asarray(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")))
-        RESTORED[cid] = ok
-        q = Image.fromarray(qa)
-    small, big = px.pixelize(q, F, F, leaders=leaders)
+        qa = np.asarray(q)
+        M = rs.locate(qa, np.asarray(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")))
+        if M is not None:      # redraw from the label-free figure, in exactly the shipped crop
+            cf = clean_figure(fig)
+            qa = cv2.warpAffine(cf, M, (qa.shape[1], qa.shape[0]), flags=cv2.INTER_LINEAR,
+                                borderValue=(255, 255, 255))
+            leaders = False
+        RESTORED[cid] = M is not None
+        if M is not None:
+            line_k = max(5, int(round(5 * float(np.hypot(*M[0, :2])))) | 1)
+        q = Image.fromarray(np.ascontiguousarray(qa))
+    line_k = locals().get("line_k", 5)
+    people = fig in PEOPLE if fig else cid.rsplit("-", 1)[0] in PEOPLE_DECKS
+    small, big = px.pixelize(q, F, F, leaders=leaders, flat_skin=people, line_k=line_k)
     q_art = px.to_rgb(small)
     mask, alpha = snap_mask(m)
     mask = mask[:q_art.shape[0], :q_art.shape[1]]
+    if cid.rsplit("-", 1)[0] in REGION_DECKS:
+        reg = region_mask(small, mask, cid, M=locals().get("M"))
+        if reg is not None:
+            mask = reg
     # marker overlay on the same grid
     mo = np.zeros(mask.shape + (4,), np.uint8)
-    mo[mask] = HILITE + (alpha,)
+    if cid.rsplit("-", 1)[0] in REGION_DECKS:          # painted area: see-through fill, solid rim
+        inner = cv2.erode(mask.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
+        mo[mask] = HILITE_DARK + (255,)
+        mo[inner] = HILITE + (165,)
+    else:
+        mo[mask] = HILITE + (alpha,)
     m_new = Image.fromarray(mo, "RGBA").resize((mask.shape[1] * F, mask.shape[0] * F), Image.NEAREST)
+    q_art, ctx = add_context(q_art, fig, locals().get("M"), cid)
+    CONTEXT_LOG[cid] = ctx
+    big = Image.fromarray(q_art).resize((q_art.shape[1] * F, q_art.shape[0] * F), Image.NEAREST)
     a_art = answer_art(q_art, mask, names.get(cid, cid))
     a_new = a_art.resize((a_art.width * F, a_art.height * F), Image.NEAREST)
     W, H = q.size
@@ -223,6 +383,8 @@ def main():
                            "restored": bool(RESTORED.get(cid)), "style": "pixel 1.1.0"}
         print("ok", cid)
     json.dump(report, open(REPORT, "w"), indent=1, sort_keys=True)
+    if REGION_LOG:
+        print("regions:", json.dumps(REGION_LOG))
 
 
 if __name__ == "__main__":

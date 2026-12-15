@@ -228,6 +228,42 @@ def adapt_skin(rgb, lab):
     lab[m] = base + np.abs(L[:, None] - newL[None]).argmin(1)
 
 
+def flatten_skin(lab):
+    """Skin is one flat shade (style 1.2.0): shading on bodies and faces read as smudges in
+    pixel art, so the drawing's own lines carry the form instead (see drawn_lines)."""
+    base = 2 + 3 * NAMES.index("skin")
+    lab[(lab >= base) & (lab < base + 3)] = base + 1
+
+
+def drawn_lines(rgb, thresh=20, min_px=14, k=5):
+    """The figure's own thin dark lines (region divisions, facial features, creases): pixels
+    clearly darker than their 5x5 neighbourhood, in strokes of at least min_px pixels.
+    Paper-side edges are skipped; the shape outline is added later anyway."""
+    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+    bh = cv2.morphologyEx(gray, cv2.MORPH_BLACKHAT, np.ones((k, k), np.uint8))
+    m = (bh > thresh).astype(np.uint8)
+    if k > 5:                                  # an enlarged drawing: thin its strokes back down
+        m = cv2.ximgproc.thinning(m * 255) // 255 if hasattr(cv2, "ximgproc") else m
+        m = cv2.dilate(m, np.ones((max(2, k // 3), max(2, k // 3)), np.uint8))
+    paper = cv2.dilate((rgb.min(-1) > 235).astype(np.uint8), np.ones((5, 5), np.uint8))
+    m[paper > 0] = 0
+    n, cc, st, _ = cv2.connectedComponentsWithStats(m, connectivity=8)
+    keep = np.zeros(n, bool)
+    for c in range(1, n):
+        if st[c, cv2.CC_STAT_AREA] < min_px:
+            continue
+        ys, xs = np.nonzero(cc[st[c, 1]:st[c, 1] + st[c, 3], st[c, 0]:st[c, 0] + st[c, 2]] == c)
+        pts = np.stack([xs, ys], 1).astype(np.float32)
+        pts -= pts.mean(0)
+        ev = np.linalg.eigvalsh(np.cov(pts.T)) if len(pts) > 2 else np.array([0, 0])
+        length = 4 * np.sqrt(max(ev[-1], 0))
+        straight = ev[-1] > 60 * max(ev[0], 0.05)       # long and thin, whatever the scale
+        if straight and length > 36:          # a long ruler-straight stroke: a leftover leader
+            continue
+        keep[c] = True
+    return keep[cc]
+
+
 def to_rgb(small):
     pal = np.array(CURRENT, np.uint8)
     return pal[small]
@@ -348,7 +384,7 @@ def fill_pinholes(small, max_area=40):
     return small
 
 
-def pixelize(img, factor=3, scale=3, leaders=True, inner=False, merge=5):
+def pixelize(img, factor=3, scale=3, leaders=True, inner=False, merge=5, flat_skin=True, lines=True, line_k=5):
     """PIL image in, (pixel art at art scale as label array, RGB image scaled by `scale`) out."""
     rgb = np.ascontiguousarray(np.asarray(img.convert("RGB")))
     rgb = fill_cover_boxes(rgb)
@@ -356,6 +392,10 @@ def pixelize(img, factor=3, scale=3, leaders=True, inner=False, merge=5):
         rgb = remove_leaders(rgb)
     lab = classify(rgb)
     adapt_skin(rgb, lab)
+    if flat_skin:
+        flatten_skin(lab)
+    if lines:
+        lab[drawn_lines(rgb, k=line_k, min_px=14 * max(1, line_k // 5)) & (lab != LBG)] = LOUT
     small = downsample(lab, factor)
     small = drop_thin_grey(small)
     small = despeckle(small)

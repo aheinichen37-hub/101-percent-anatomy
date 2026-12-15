@@ -1,0 +1,148 @@
+"""A label-free copy of an OpenStax figure, the shared start of every pixel picture. v1.0.0.
+
+What goes: the label text (found by OCR on the dark ink), the leader lines that start at a
+label (grey strokes connected to a label box, plus long ruler-straight grey strokes), and any
+hand-listed boxes or lines in tools/pixel/specs/figures.json. What stays: everything drawn,
+including the thin brown or dark lines that divide body regions and draw faces (style 1.2.0).
+
+Results are cached in tools/pixel/cache/ (not committed); delete a file there to rebuild it.
+
+    from clean import clean_figure; rgb = clean_figure("1.12")
+"""
+import json
+import os
+import re
+
+import cv2
+import numpy as np
+import pytesseract
+from PIL import Image
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(os.path.dirname(HERE))
+CACHE = os.path.join(HERE, "cache")
+FIGSPEC = os.path.join(HERE, "specs", "figures.json")
+
+
+def fig_opts(fig):
+    try:
+        return json.load(open(FIGSPEC)).get(fig, {})
+    except (OSError, ValueError):
+        return {}
+
+
+def ocr_boxes(img):
+    """Label text boxes: OCR on the dark ink only, at 3x."""
+    g = img.convert("L")
+    big = g.resize((g.width * 3, g.height * 3), Image.LANCZOS)
+    big = Image.fromarray(((np.asarray(big) > 110) * 255).astype(np.uint8))
+    d = pytesseract.image_to_data(big, config="--psm 11", output_type=pytesseract.Output.DICT)
+    out = []
+    for i, t in enumerate(d["text"]):
+        if t.strip() and float(d["conf"][i]) > 35 and re.search(r"[A-Za-z]{2}|\([A-Z]+\)", t):
+            x, y, w, h = (d[k][i] // 3 for k in ("left", "top", "width", "height"))
+            out.append((x, y, x + w, y + h))
+    return out
+
+
+def chroma(im):
+    lab = cv2.cvtColor(im, cv2.COLOR_RGB2LAB).astype(np.float32)
+    return np.hypot(lab[..., 1] - 128, lab[..., 2] - 128)
+
+
+def follow(out, thin, xs, ys, boxm, gap=7, reach=320):
+    """A leader crossing the drawing changes colour and drops out of the grey test; carry it on
+    straight from its far end while there is still a thin stroke under it."""
+    pts = np.stack([xs, ys], 1).astype(np.float32)
+    vx, vy, x0, y0 = cv2.fitLine(pts, cv2.DIST_L2, 0, 0.01, 0.01).ravel()
+    t = (pts[:, 0] - x0) * vx + (pts[:, 1] - y0) * vy
+    H, W = thin.shape
+    for end, sgn in ((t.max(), 1), (t.min(), -1)):
+        ex, ey = x0 + vx * end, y0 + vy * end
+        if 0 <= int(ey) < H and 0 <= int(ex) < W and boxm[int(ey), int(ex)]:
+            continue                                  # this end is at the label
+        miss, last = 0, (int(ex), int(ey))
+        for step in range(1, reach):
+            px_, py_ = ex + sgn * vx * step, ey + sgn * vy * step
+            ix, iy = int(round(px_)), int(round(py_))
+            if not (1 <= ix < W - 1 and 1 <= iy < H - 1):
+                break
+            if thin[iy - 1:iy + 2, ix - 1:ix + 2].any():
+                miss, last = 0, (ix, iy)
+            else:
+                miss += 1
+                if miss > gap:
+                    break
+        cv2.line(out, (int(ex), int(ey)), last, 255, 3)
+
+
+def leader_mask(rgb, boxes, keep_lines=False):
+    """Grey strokes that run into a label box, and long straight grey strokes anywhere."""
+    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+    k5 = np.ones((5, 5), np.uint8)
+    thin = (cv2.morphologyEx(gray, cv2.MORPH_BLACKHAT, k5) > 18) | (cv2.morphologyEx(gray, cv2.MORPH_TOPHAT, k5) > 26)
+    ch, cch = chroma(rgb), chroma(cv2.medianBlur(rgb, 7))
+    grey = (ch < 16) | (ch < 0.6 * cch)
+    cand = (thin & grey).astype(np.uint8)
+    cand = cv2.morphologyEx(cand, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
+    boxm = np.zeros(gray.shape, np.uint8)
+    for x0, y0, x1, y1 in boxes:
+        cv2.rectangle(boxm, (x0 - 8, y0 - 6), (x1 + 8, y1 + 6), 1, -1)
+    n, cc, st, _ = cv2.connectedComponentsWithStats(cand, connectivity=8)
+    out = np.zeros(gray.shape, np.uint8)
+    touch = set(np.unique(cc[boxm > 0])) - {0}
+    for c in range(1, n):
+        x, y, w, h, area = st[c]
+        if area < 10:
+            continue
+        sub = cc[y:y + h, x:x + w] == c
+        ys, xs = np.nonzero(sub)
+        pts = np.stack([xs, ys], 1).astype(np.float32)
+        pts -= pts.mean(0)
+        ev = np.linalg.eigvalsh(np.cov(pts.T)) if len(pts) > 2 else np.array([0, 0])
+        long_straight = 4 * np.sqrt(max(ev[-1], 0)) > 40 and ev[-1] > 60 * max(ev[0], 0.05)
+        if (c in touch and not keep_lines) or (long_straight and not keep_lines) or (c in touch and long_straight):
+            out[y:y + h, x:x + w][sub] = 255
+            if c in touch and len(xs) > 12:
+                follow(out, thin, xs + x, ys + y, boxm)
+    if not keep_lines:                                # long straight grey runs, even when they merge
+        lines = cv2.HoughLinesP(cand * 255, 1, np.pi / 360, 20, minLineLength=35, maxLineGap=3)
+        if lines is not None:
+            for x1, y1, x2, y2 in np.asarray(lines).reshape(-1, 4).tolist():
+                cv2.line(out, (x1, y1), (x2, y2), 255, 3)
+        out &= cv2.dilate(cand * 255, np.ones((3, 3), np.uint8))
+    return out
+
+
+def clean_figure(fig, crop=None, use_cache=True):
+    """RGB array of the figure (or a crop of it in figure pixels) with labels and leaders gone."""
+    opts = fig_opts(fig)
+    os.makedirs(CACHE, exist_ok=True)
+    path = os.path.join(CACHE, f"clean-{fig}.png")
+    if use_cache and os.path.exists(path) and os.path.getmtime(path) > os.path.getmtime(__file__) \
+            and (not os.path.exists(FIGSPEC) or os.path.getmtime(path) > os.path.getmtime(FIGSPEC)):
+        rgb = np.asarray(Image.open(path).convert("RGB"))
+    else:
+        img = Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")
+        rgb = np.ascontiguousarray(np.asarray(img))
+        boxes = ocr_boxes(img) + [tuple(b) for b in opts.get("wipe", [])]
+        gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+        leaders = leader_mask(rgb, boxes, opts.get("keep_lines", False))
+        for x1, y1, x2, y2 in opts.get("erase_lines", []):
+            cv2.line(leaders, (x1, y1), (x2, y2), 255, 3)
+        boxm = np.zeros(gray.shape, np.uint8)
+        for x0, y0, x1, y1 in boxes:
+            cv2.rectangle(boxm, (x0 - 2, y0 - 2), (x1 + 2, y1 + 2), 255, -1)
+        box = cv2.dilate(boxm, np.ones((5, 5), np.uint8)) > 0
+        paper = box & (cv2.medianBlur(rgb, 21).min(-1) > 225)
+        glyph = box & (gray < 165) & ~paper
+        out = rgb.copy()
+        out[paper] = 255
+        inp = glyph | (cv2.dilate(leaders, np.ones((3, 3), np.uint8)) > 0)
+        inp = cv2.dilate(inp.astype(np.uint8), np.ones((3, 3), np.uint8)) * 255
+        rgb = cv2.inpaint(out, inp, 3, cv2.INPAINT_TELEA)
+        Image.fromarray(rgb).save(path)
+    if crop:
+        x0, y0, x1, y1 = crop
+        rgb = rgb[y0:y1, x0:x1]
+    return np.ascontiguousarray(rgb)

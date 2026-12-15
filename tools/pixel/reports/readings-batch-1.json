@@ -1,6 +1,6 @@
 {
  "ch1-abd-p1": {
-  "file": "../../../../tmp/rd2/ch1-abd-p1.png",
+  "file": "figs/readings/ch1-abd-p1.png",
   "labels": 4,
   "missing": [],
   "ocr": {
@@ -33,7 +33,7 @@
   }
  },
  "ch1-abd-p2": {
-  "file": "../../../../tmp/rd2/ch1-abd-p2.png",
+  "file": "figs/readings/ch1-abd-p2.png",
   "labels": 9,
   "missing": [],
   "ocr": {
@@ -91,7 +91,7 @@
   }
  },
  "ch1-cav-p1": {
-  "file": "../../../../tmp/rd2/ch1-cav-p1.png",
+  "file": "figs/readings/ch1-cav-p1.png",
   "labels": 6,
   "missing": [],
   "ocr": {
@@ -134,7 +134,7 @@
   }
  },
  "ch1-dir-p1": {
-  "file": "../../../../tmp/rd2/ch1-dir-p1.png",
+  "file": "figs/readings/ch1-dir-p1.png",
   "labels": 8,
   "missing": [],
   "ocr": {
@@ -187,7 +187,7 @@
   }
  },
  "ch1-pl-p1": {
-  "file": "../../../../tmp/rd2/ch1-pl-p1.png",
+  "file": "figs/readings/ch1-pl-p1.png",
   "labels": 4,
   "missing": [],
   "ocr": {
@@ -220,7 +220,7 @@
   }
  },
  "ch1-reg-p1": {
-  "file": "../../../../tmp/rd2/ch1-reg-p1.png",
+  "file": "figs/readings/ch1-reg-p1.png",
   "labels": 37,
   "missing": [],
   "ocr": {
@@ -418,7 +418,7 @@
   }
  },
  "ch1-reg-p2": {
-  "file": "../../../../tmp/rd2/ch1-reg-p2.png",
+  "file": "figs/readings/ch1-reg-p2.png",
   "labels": 11,
   "missing": [],
   "ocr": {
