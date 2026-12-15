@@ -195,6 +195,14 @@ def levels_strip():
 
 
 BUILDERS = {"ch1-home-p1": home_loop, "ch1-lvl-p1": levels_strip}
+# more idea pictures live in tools/pixel/concepts/batch_N.py, each with its own BUILDERS dict;
+# they can use canvas, box, arrow, credit, icon and the fonts from this module
+for _f in sorted(__import__("glob").glob(os.path.join(HERE, "concepts", "batch_*.py"))):
+    import importlib.util as _u
+    _spec = _u.spec_from_file_location(os.path.basename(_f)[:-3], _f)
+    _mod = _u.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    BUILDERS.update(_mod.BUILDERS)
 
 
 def main():
