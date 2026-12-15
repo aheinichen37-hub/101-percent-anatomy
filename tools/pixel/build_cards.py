@@ -31,6 +31,7 @@ sys.path.insert(0, HERE)
 import pixelize as px  # noqa: E402
 import restore as rs  # noqa: E402
 from clean import clean_figure  # noqa: E402
+from pixel_cards import load_specs  # noqa: E402
 
 F = 3
 # Silkscreen at 2x its 8-px grid: the card art is only 240 px wide, so 8 px text would show
@@ -88,7 +89,7 @@ CONTEXT_LOG = {}
 
 def region_mask(small, marker, cid, M=None, k=1.0):
     """Flood the body area under the marker, stopped by outline pixels. None if it leaks."""
-    spec = (json.load(open(REGIONS)) if os.path.exists(REGIONS) else {}).get(cid, {})
+    spec = load_specs("regions").get(cid, {})
     if spec.get("poly") and M is not None:                # hand outline in figure pixels
         pts = np.float32(spec["poly"])
         q = (pts @ M[:, :2].T + M[:, 2]) / F
@@ -173,7 +174,7 @@ def deck_answers(cid):
 def add_context(art, fig, M, cid):
     """Grey context labels and direction cues, drawn on the pixel grid. A label is skipped if it
     names any answer in the card's deck, so context never gives a question away."""
-    spec = (json.load(open(CONTEXT)) if os.path.exists(CONTEXT) else {}).get(fig)
+    spec = load_specs("context").get(fig)
     if not spec or M is None:
         return art, []
     img = Image.fromarray(art)

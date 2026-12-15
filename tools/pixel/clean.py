@@ -25,10 +25,8 @@ FIGSPEC = os.path.join(HERE, "specs", "figures.json")
 
 
 def fig_opts(fig):
-    try:
-        return json.load(open(FIGSPEC)).get(fig, {})
-    except (OSError, ValueError):
-        return {}
+    from pixel_cards import load_specs
+    return load_specs("figures").get(fig, {})
 
 
 def ocr_boxes(img):
@@ -120,7 +118,8 @@ def clean_figure(fig, crop=None, use_cache=True):
     os.makedirs(CACHE, exist_ok=True)
     path = os.path.join(CACHE, f"clean-{fig}.png")
     if use_cache and os.path.exists(path) and os.path.getmtime(path) > os.path.getmtime(__file__) \
-            and (not os.path.exists(FIGSPEC) or os.path.getmtime(path) > os.path.getmtime(FIGSPEC)):
+            and all(os.path.getmtime(path) > os.path.getmtime(f)
+                    for f in __import__("glob").glob(os.path.join(HERE, "specs", "figures*.json"))):
         rgb = np.asarray(Image.open(path).convert("RGB"))
     else:
         img = Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")
