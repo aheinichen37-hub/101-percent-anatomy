@@ -1,8 +1,10 @@
-"""readings build 1.0.0: render tools/readings/readings/ch*.md into index.html.
+"""readings build 1.1.0: render tools/readings/readings/ch*.md into index.html.
 
 Writes one JSON object between the /*RD*/ and /*END RD*/ markers:
   { "<deck id>": {"i": "<svg icon>", "h": "<reading html>"} }
-Picture placeholders ([picture: ...]) are skipped until the art exists. Quick checks become
+Pictures (![caption](img/<file>)) become tap-to-enlarge figures served from figs/readings/
+(tools/readings/readings/img is a link to that folder). Picture placeholders ([picture: ...])
+are skipped until the art exists. Quick checks become
 tap-to-reveal boxes. Unit 1 decks use the hand-drawn icons in icons.py; the rest use a book.
 
     python3 tools/readings/build.py index.html
@@ -36,8 +38,17 @@ def render(lines):
     for l in lines:
         if not l.strip():
             flush(); continue
-        if l.startswith("[picture:") or l.startswith("!["):
+        if l.startswith("[picture:"):
             flush(); continue
+        m = re.match(r"^!\[(.*)\]\(img/([\w.-]+)\)\s*$", l)
+        if m:
+            flush()
+            cap, f = m.group(1), m.group(2)
+            alt = html.escape(cap.split(". ")[0], quote=True)
+            out.append(f'<figure class="rfig"><button type="button" class="rzoom" aria-label="Enlarge picture">'
+                       f'<img src="figs/readings/{f}" alt="{alt}" loading="lazy" decoding="async"></button>'
+                       f'<figcaption>{inline(cap)}</figcaption></figure>')
+            continue
         if l.startswith("? "):
             flush(); q, _, a = l[2:].partition("|")
             out.append(f'<div class="rchk"><small>Quick check</small><p>{inline(q.strip())}</p>'
@@ -86,7 +97,7 @@ def main():
     if n != 1:
         sys.exit("markers /*RD*/ ... /*END RD*/ not found exactly once")
     page.write_text(new, encoding="utf-8")
-    print(f"readings build 1.0.0: {len(json.loads(blob.replace('<\\/', '</')))} readings written")
+    print(f"readings build 1.1.0: {len(json.loads(blob.replace('<\\/', '</')))} readings written")
 
 
 if __name__ == "__main__":

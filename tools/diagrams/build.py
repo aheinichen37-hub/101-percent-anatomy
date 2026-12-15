@@ -62,6 +62,14 @@ def main():
     from idimg import build as ib
     names = {c["card"]: c["name"] for c in ib.read_cards()}
     want = a.cards.split(",") if a.cards else list(CARDS)
+    try:                                    # 4.8.0: cards redrawn as pixel art stay as they are
+        sys.path.insert(0, os.path.join(REPO, "tools", "pixel"))
+        from pixel_cards import pixel_cards
+        pixel = set(pixel_cards())
+    except (OSError, ValueError):
+        pixel = set()
+    if os.path.abspath(a.out) == os.path.abspath(os.path.join(REPO, "figs", "id")):
+        want = [c for c in want if c not in pixel]
     rep = {}
     for cid in want:
         try:

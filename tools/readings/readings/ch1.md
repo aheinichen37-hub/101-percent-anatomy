@@ -9,8 +9,8 @@ Every map needs a starting point. In anatomy it's **anatomical position**: stand
 
 Region names turn everyday body parts into Latin-based terms. Most end in "-al" or "-ic" and act like adjectives: brachial artery, femoral vein, gluteal muscles. Learn them by area.
 
-[picture: full body, front view, every front region labeled: cephalic, cranial, facial, frontal, orbital, otic, nasal, buccal, oral, mental, cervical, thoracic, sternal, mammary, axillary, abdominal, umbilical, pelvic, inguinal, pubic, coxal, acromial, brachial, antecubital, antebrachial, carpal, manual, palmar, digital, pollex, femoral, patellar, crural, fibular, tarsal, pedal, hallux]
-[picture: full body, back view, every back region labeled: occipital, scapular, vertebral, lumbar, sacral, gluteal, olecranal, popliteal, sural, calcaneal, plantar]
+![Body regions, front view. Adapted from OpenStax Anatomy and Physiology 2e, fig 1.12, CC BY 4.0.](img/ch1-reg-p1.png)
+![Body regions, back view. Adapted from OpenStax Anatomy and Physiology 2e, fig 1.12, CC BY 4.0.](img/ch1-reg-p2.png)
 
 Head and neck:
 - **Cephalic**: the whole head. **Cranial**: just the part around the brain.
@@ -44,7 +44,7 @@ icon: two arrows pointing away from a vertical midline, one up and one down
 sources: OpenStax A&P 2e 1.6; card clues
 Directional terms describe where one structure sits compared with another. They only make sense as pairs, and always from anatomical position.
 
-[picture: side and front body views with paired arrows labeled anterior/posterior, superior/inferior, medial/lateral, proximal/distal]
+![Directional terms, side and front views. Adapted from OpenStax Anatomy and Physiology 2e, fig 1.13, CC BY 4.0.](img/ch1-dir-p1.png)
 
 **Anterior** (also ventral) means toward the front; **posterior** (dorsal) means toward the back. The sternum is anterior to the heart. **Superior** (cranial) means above, toward the head; **inferior** (caudal) means below, toward the feet. The nose is superior to the mouth.
 
@@ -65,7 +65,7 @@ icon: a figure split by one vertical and one horizontal line
 sources: OpenStax A&P 2e 1.6; card clues
 A plane is an imaginary flat cut through the body. Planes let you describe sections, like the slices on a CT or MRI scan.
 
-[picture: standing body cut by three planes, labeled sagittal (with midsagittal at the midline), frontal (coronal) and transverse]
+![The body planes. Adapted from OpenStax Anatomy and Physiology 2e, fig 1.14, CC BY 4.0.](img/ch1-pl-p1.png)
 
 A **sagittal plane** runs vertically from front to back, dividing the body into right and left parts. If the cut runs exactly down the middle, making equal halves, it's the **midsagittal plane** (also called the median plane). Any sagittal cut off to one side is a **parasagittal plane**, which makes unequal left and right parts.
 
@@ -83,7 +83,7 @@ icon: side view of a torso and head with two nested hollow spaces
 sources: OpenStax A&P 2e 1.6; card clues
 The body has two large hollow spaces that hold and protect organs.
 
-[picture: side view of head and trunk showing the dorsal cavity (cranial cavity, vertebral canal) and ventral cavity (thoracic, abdominal, pelvic) with the diaphragm]
+![Dorsal and ventral body cavities, side view. Adapted from OpenStax Anatomy and Physiology 2e, fig 1.15, CC BY 4.0.](img/ch1-cav-p1.png)
 
 The **dorsal cavity** sits along the back. It has two connected parts: the **cranial cavity**, which houses the brain, and the **vertebral canal**, which encloses the spinal cord. Both are lined by the **meninges**, protective membranes around the brain and cord.
 
@@ -109,13 +109,13 @@ The simple system uses four quadrants, made by one vertical and one horizontal l
 - **Right lower quadrant** (RLQ): the appendix, which is why appendicitis pain often settles here.
 - **Left lower quadrant** (LLQ): the sigmoid colon.
 
-[picture: front of the abdomen with four quadrants labeled RUQ, LUQ, RLQ, LLQ on the patient's right and left]
+![The four abdominopelvic quadrants. Adapted from OpenStax Anatomy and Physiology 2e, fig 1.16, CC BY 4.0.](img/ch1-abd-p1.png)
 
 ? Which quadrant holds the appendix? | Right lower quadrant
 
 The more precise system uses nine regions, like a tic-tac-toe grid. The top row sits under the ribs: the **right hypochondriac region**, the **epigastric region** in the middle just below the sternum, and the **left hypochondriac region**. "Hypochondriac" here just means below the rib cartilage.
 
-[picture: front of the abdomen with a 3x3 grid, all nine regions labeled]
+![The nine abdominopelvic regions. Adapted from OpenStax Anatomy and Physiology 2e, fig 1.16, CC BY 4.0.](img/ch1-abd-p2.png)
 
 The middle row is the **right lumbar region**, the **umbilical region** around the navel, and the **left lumbar region**.
 
@@ -156,7 +156,7 @@ The body is built in levels, each made from the one below:
 - **Organ system**: organs working together, like the digestive system.
 - **Organism**: the whole living person.
 
-[picture: six steps in order with a small drawing each: chemical, cell, tissue, organ, organ system, organism]
+![Levels of organization, smallest to largest. Pictures adapted from OpenStax Anatomy and Physiology 2e, CC BY 4.0.](img/ch1-lvl-p1.png)
 
 ? Two or more tissue types working together as one structure? | Organ
 
@@ -178,7 +178,7 @@ A feedback loop starts with a **stimulus**, a change in the variable. Then three
 
 Most loops use **negative feedback**: the response reverses the change. **Thermoregulation**, keeping body temperature near its set point, is the classic example. The **hypothalamus** in the brain is the control center. When you overheat, **vasodilation** widens skin blood vessels so heat can leave, and sweat glands work harder. When you're cold, **vasoconstriction** narrows those vessels to keep warm blood in the core, and you shiver.
 
-[picture: loop diagram for body temperature: stimulus, sensor, control center (hypothalamus), effector, response, with "negative feedback" in the middle]
+![Negative feedback keeps body temperature steady. Based on OpenStax Anatomy and Physiology 2e, section 1.5.](img/ch1-home-p1.png)
 
 **Positive feedback** does the opposite: it strengthens the change until something ends it. In childbirth, the baby's head stretches the cervix, which triggers release of **oxytocin**. Oxytocin strengthens the contractions, which stretch the cervix more, until the baby is born. In **blood clotting**, activated platelets call in more platelets until a plug seals the wound.
 

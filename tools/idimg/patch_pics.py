@@ -139,6 +139,13 @@ def main():
     ensure_base()
     todo = a.cards.split(",") if a.cards else list(fixes)
     todo = [c for c in todo if fixes[c].get("cover") or fixes[c].get("spot")]   # a note alone changes nothing
+    try:                                    # 4.8.0: pixel-art cards are rebuilt by tools/pixel instead
+        sys.path.insert(0, os.path.join(TOOLS, "pixel"))
+        from pixel_cards import pixel_cards
+        pixel = set(pixel_cards())
+    except (OSError, ValueError):
+        pixel = set()
+    todo = [c for c in todo if c not in pixel]
     for cid in todo:
         patch(cid, fixes[cid], names[cid])
     print(f"patched {len(todo)} cards")

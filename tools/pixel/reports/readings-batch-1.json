@@ -1,0 +1,488 @@
+{
+ "ch1-abd-p1": {
+  "file": "../../../../tmp/rd2/ch1-abd-p1.png",
+  "labels": 4,
+  "missing": [],
+  "ocr": {
+   "left lower quadrant (LLQ)": "spec",
+   "left upper quadrant (LUQ)": "spec",
+   "right lower quadrant (RLQ)": "spec",
+   "right upper quadrant (RUQ)": "spec"
+  },
+  "size": [
+   1056,
+   579
+  ],
+  "spots": {
+   "left lower quadrant (LLQ)": [
+    184,
+    113
+   ],
+   "left upper quadrant (LUQ)": [
+    184,
+    85
+   ],
+   "right lower quadrant (RLQ)": [
+    143,
+    113
+   ],
+   "right upper quadrant (RUQ)": [
+    143,
+    85
+   ]
+  }
+ },
+ "ch1-abd-p2": {
+  "file": "../../../../tmp/rd2/ch1-abd-p2.png",
+  "labels": 9,
+  "missing": [],
+  "ocr": {
+   "epigastric": "spec",
+   "hypogastric": "spec",
+   "left hypochondriac": "spec",
+   "left iliac": "spec",
+   "left lumbar": "spec",
+   "right hypochondriac": "spec",
+   "right iliac": "spec",
+   "right lumbar": "spec",
+   "umbilical": "spec"
+  },
+  "size": [
+   1080,
+   579
+  ],
+  "spots": {
+   "epigastric": [
+    186,
+    60
+   ],
+   "hypogastric": [
+    186,
+    140
+   ],
+   "left hypochondriac": [
+    223,
+    60
+   ],
+   "left iliac": [
+    223,
+    140
+   ],
+   "left lumbar": [
+    223,
+    100
+   ],
+   "right hypochondriac": [
+    138,
+    60
+   ],
+   "right iliac": [
+    148,
+    140
+   ],
+   "right lumbar": [
+    148,
+    100
+   ],
+   "umbilical": [
+    186,
+    100
+   ]
+  }
+ },
+ "ch1-cav-p1": {
+  "file": "../../../../tmp/rd2/ch1-cav-p1.png",
+  "labels": 6,
+  "missing": [],
+  "ocr": {
+   "abdominal cavity (ventral)": "spec",
+   "cranial cavity (dorsal)": "spec",
+   "diaphragm": "spec",
+   "pelvic cavity (ventral)": "spec",
+   "thoracic cavity (ventral)": "spec",
+   "vertebral canal (dorsal)": "spec"
+  },
+  "size": [
+   969,
+   672
+  ],
+  "spots": {
+   "abdominal cavity (ventral)": [
+    196,
+    141
+   ],
+   "cranial cavity (dorsal)": [
+    182,
+    24
+   ],
+   "diaphragm": [
+    191,
+    105
+   ],
+   "pelvic cavity (ventral)": [
+    189,
+    168
+   ],
+   "thoracic cavity (ventral)": [
+    191,
+    83
+   ],
+   "vertebral canal (dorsal)": [
+    175,
+    118
+   ]
+  }
+ },
+ "ch1-dir-p1": {
+  "file": "../../../../tmp/rd2/ch1-dir-p1.png",
+  "labels": 8,
+  "missing": [],
+  "ocr": {
+   "anterior (ventral)": "spec",
+   "distal": "spec",
+   "inferior (caudal)": "spec",
+   "lateral": "spec",
+   "medial": "spec",
+   "posterior (dorsal)": "spec",
+   "proximal": "spec",
+   "superior (cranial)": "spec"
+  },
+  "size": [
+   1413,
+   900
+  ],
+  "spots": {
+   "anterior (ventral)": [
+    191,
+    82
+   ],
+   "distal": [
+    340,
+    159
+   ],
+   "inferior (caudal)": [
+    133,
+    134
+   ],
+   "lateral": [
+    244,
+    122
+   ],
+   "medial": [
+    298,
+    122
+   ],
+   "posterior (dorsal)": [
+    125,
+    82
+   ],
+   "proximal": [
+    327,
+    72
+   ],
+   "superior (cranial)": [
+    133,
+    34
+   ]
+  }
+ },
+ "ch1-pl-p1": {
+  "file": "../../../../tmp/rd2/ch1-pl-p1.png",
+  "labels": 4,
+  "missing": [],
+  "ocr": {
+   "frontal (coronal) plane": "spec",
+   "midsagittal (midline)": "spec",
+   "sagittal plane": "spec",
+   "transverse plane": "spec"
+  },
+  "size": [
+   1233,
+   723
+  ],
+  "spots": {
+   "frontal (coronal) plane": [
+    239,
+    26
+   ],
+   "midsagittal (midline)": [
+    193,
+    63
+   ],
+   "sagittal plane": [
+    158,
+    15
+   ],
+   "transverse plane": [
+    255,
+    91
+   ]
+  }
+ },
+ "ch1-reg-p1": {
+  "file": "../../../../tmp/rd2/ch1-reg-p1.png",
+  "labels": 37,
+  "missing": [],
+  "ocr": {
+   "abdominal": "spec",
+   "acromial": "spec",
+   "antebrachial": "spec",
+   "antecubital": "spec",
+   "axillary": "spec",
+   "brachial": "spec",
+   "buccal": "spec",
+   "carpal": "spec",
+   "cephalic": "spec",
+   "cervical": "spec",
+   "coxal": "spec",
+   "cranial": "spec",
+   "crural": "spec",
+   "digital": "spec",
+   "facial": "spec",
+   "femoral": "spec",
+   "fibular": "spec",
+   "frontal": "spec",
+   "hallux": "spec",
+   "inguinal": "spec",
+   "mammary": "spec",
+   "manual": "spec",
+   "mental": "spec",
+   "nasal": "spec",
+   "oral": "spec",
+   "orbital": "spec",
+   "otic": "spec",
+   "palmar": "spec",
+   "patellar": "spec",
+   "pedal": "spec",
+   "pelvic": "spec",
+   "pollex": "spec",
+   "pubic": "spec",
+   "sternal": "spec",
+   "tarsal": "spec",
+   "thoracic": "spec",
+   "umbilical": "spec"
+  },
+  "size": [
+   1002,
+   969
+  ],
+  "spots": {
+   "abdominal": [
+    170,
+    116
+   ],
+   "acromial": [
+    142,
+    68
+   ],
+   "antebrachial": [
+    130,
+    126
+   ],
+   "antecubital": [
+    132,
+    112
+   ],
+   "axillary": [
+    144,
+    87
+   ],
+   "brachial": [
+    132,
+    99
+   ],
+   "buccal": [
+    178,
+    44
+   ],
+   "carpal": [
+    128,
+    147
+   ],
+   "cephalic": [
+    168,
+    17
+   ],
+   "cervical": [
+    169,
+    59
+   ],
+   "coxal": [
+    189,
+    131
+   ],
+   "cranial": [
+    166,
+    24
+   ],
+   "crural": [
+    153,
+    225
+   ],
+   "digital": [
+    117,
+    174
+   ],
+   "facial": [
+    163,
+    42
+   ],
+   "femoral": [
+    187,
+    188
+   ],
+   "fibular": [
+    147,
+    238
+   ],
+   "frontal": [
+    168,
+    32
+   ],
+   "hallux": [
+    154,
+    281
+   ],
+   "inguinal": [
+    173,
+    143
+   ],
+   "mammary": [
+    183,
+    86
+   ],
+   "manual": [
+    223,
+    161
+   ],
+   "mental": [
+    169,
+    53
+   ],
+   "nasal": [
+    170,
+    44
+   ],
+   "oral": [
+    169,
+    48
+   ],
+   "orbital": [
+    175,
+    37
+   ],
+   "otic": [
+    186,
+    41
+   ],
+   "palmar": [
+    124,
+    161
+   ],
+   "patellar": [
+    152,
+    209
+   ],
+   "pedal": [
+    190,
+    275
+   ],
+   "pelvic": [
+    169,
+    135
+   ],
+   "pollex": [
+    112,
+    162
+   ],
+   "pubic": [
+    168,
+    150
+   ],
+   "sternal": [
+    169,
+    72
+   ],
+   "tarsal": [
+    152,
+    265
+   ],
+   "thoracic": [
+    161,
+    81
+   ],
+   "umbilical": [
+    170,
+    131
+   ]
+  }
+ },
+ "ch1-reg-p2": {
+  "file": "../../../../tmp/rd2/ch1-reg-p2.png",
+  "labels": 11,
+  "missing": [],
+  "ocr": {
+   "calcaneal": "spec",
+   "gluteal": "spec",
+   "lumbar": "spec",
+   "occipital": "spec",
+   "olecranal": "spec",
+   "plantar": "spec",
+   "popliteal": "spec",
+   "sacral": "spec",
+   "scapular": "spec",
+   "sural": "spec",
+   "vertebral": "spec"
+  },
+  "size": [
+   1020,
+   969
+  ],
+  "spots": {
+   "calcaneal": [
+    162,
+    263
+   ],
+   "gluteal": [
+    161,
+    152
+   ],
+   "lumbar": [
+    170,
+    124
+   ],
+   "occipital": [
+    176,
+    33
+   ],
+   "olecranal": [
+    143,
+    112
+   ],
+   "plantar": [
+    159,
+    270
+   ],
+   "popliteal": [
+    157,
+    206
+   ],
+   "sacral": [
+    176,
+    133
+   ],
+   "scapular": [
+    162,
+    87
+   ],
+   "sural": [
+    157,
+    228
+   ],
+   "vertebral": [
+    176,
+    103
+   ]
+  }
+ }
+}

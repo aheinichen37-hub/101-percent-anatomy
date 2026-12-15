@@ -1,0 +1,484 @@
+{
+ "ch1-reg-p1": {
+  "fig": "1.12",
+  "crop": [
+   0,
+   0,
+   500,
+   890
+  ],
+  "scale": 1.0,
+  "spots": {
+   "cephalic": [
+    255,
+    40
+   ],
+   "cranial": [
+    249,
+    61
+   ],
+   "frontal": [
+    255,
+    86
+   ],
+   "orbital": [
+    277,
+    100
+   ],
+   "otic": [
+    309,
+    113
+   ],
+   "nasal": [
+    261,
+    121
+   ],
+   "buccal": [
+    284,
+    122
+   ],
+   "facial": [
+    240,
+    115
+   ],
+   "oral": [
+    257,
+    135
+   ],
+   "mental": [
+    257,
+    149
+   ],
+   "cervical": [
+    257,
+    168
+   ],
+   "sternal": [
+    258,
+    205
+   ],
+   "thoracic": [
+    232,
+    232
+   ],
+   "mammary": [
+    300,
+    249
+   ],
+   "axillary": [
+    182,
+    252
+   ],
+   "abdominal": [
+    262,
+    337
+   ],
+   "umbilical": [
+    262,
+    382
+   ],
+   "coxal": [
+    318,
+    384
+   ],
+   "pelvic": [
+    258,
+    395
+   ],
+   "inguinal": [
+    270,
+    419
+   ],
+   "pubic": [
+    256,
+    440
+   ],
+   "acromial": [
+    175,
+    195
+   ],
+   "brachial": [
+    145,
+    288
+   ],
+   "antecubital": [
+    145,
+    327
+   ],
+   "antebrachial": [
+    141,
+    368
+   ],
+   "carpal": [
+    133,
+    431
+   ],
+   "manual": [
+    420,
+    475
+   ],
+   "palmar": [
+    121,
+    474
+   ],
+   "digital": [
+    102,
+    513
+   ],
+   "pollex": [
+    86,
+    478
+   ],
+   "femoral": [
+    313,
+    555
+   ],
+   "patellar": [
+    205,
+    617
+   ],
+   "crural": [
+    210,
+    665
+   ],
+   "fibular": [
+    192,
+    705
+   ],
+   "tarsal": [
+    207,
+    785
+   ],
+   "pedal": [
+    320,
+    815
+   ],
+   "hallux": [
+    212,
+    835
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 1.12, CC BY 4.0"
+ },
+ "ch1-reg-p2": {
+  "fig": "1.12",
+  "crop": [
+   500,
+   0,
+   1018,
+   890
+  ],
+  "scale": 1.0,
+  "spots": {
+   "occipital": [
+    780,
+    90
+   ],
+   "scapular": [
+    735,
+    250
+   ],
+   "vertebral": [
+    780,
+    300
+   ],
+   "olecranal": [
+    680,
+    325
+   ],
+   "lumbar": [
+    760,
+    362
+   ],
+   "sacral": [
+    780,
+    390
+   ],
+   "gluteal": [
+    733,
+    445
+   ],
+   "popliteal": [
+    722,
+    610
+   ],
+   "sural": [
+    722,
+    675
+   ],
+   "calcaneal": [
+    735,
+    780
+   ],
+   "plantar": [
+    727,
+    800
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 1.12, CC BY 4.0"
+ },
+ "ch1-dir-p1": {
+  "fig": "1.13",
+  "scale": 1.0,
+  "margin": 96,
+  "spots": {
+   "superior (cranial)": [
+    112,
+    92
+   ],
+   "inferior (caudal)": [
+    112,
+    392
+   ],
+   "posterior (dorsal)": [
+    88,
+    235
+   ],
+   "anterior (ventral)": [
+    288,
+    235
+   ],
+   "medial": [
+    607,
+    355
+   ],
+   "lateral": [
+    447,
+    355
+   ],
+   "proximal": [
+    695,
+    205
+   ],
+   "distal": [
+    733,
+    468
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 1.13, CC BY 4.0",
+  "keep_lines": true,
+  "wipe": [
+   [
+    750,
+    465,
+    835,
+    495
+   ],
+   [
+    455,
+    405,
+    545,
+    430
+   ]
+  ]
+ },
+ "ch1-pl-p1": {
+  "fig": "1.14",
+  "scale": 1.0,
+  "margin": 96,
+  "spots": {
+   "sagittal plane": [
+    188,
+    35
+   ],
+   "midsagittal (midline)": [
+    292,
+    180
+   ],
+   "frontal (coronal) plane": [
+    430,
+    68
+   ],
+   "transverse plane": [
+    480,
+    262
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 1.14, CC BY 4.0",
+  "keep_lines": true,
+  "erase_lines": [
+   [
+    100,
+    35,
+    190,
+    35
+   ],
+   [
+    430,
+    68,
+    532,
+    68
+   ],
+   [
+    478,
+    264,
+    532,
+    212
+   ],
+   [
+    363,
+    528,
+    457,
+    490
+   ]
+  ]
+ },
+ "ch1-cav-p1": {
+  "fig": "1.15",
+  "crop": [
+   0,
+   0,
+   345,
+   592
+  ],
+  "scale": 1.0,
+  "margin": 104,
+  "spots": {
+   "cranial cavity (dorsal)": [
+    235,
+    62
+   ],
+   "vertebral canal (dorsal)": [
+    215,
+    345
+   ],
+   "thoracic cavity (ventral)": [
+    262,
+    240
+   ],
+   "diaphragm": [
+    262,
+    305
+   ],
+   "abdominal cavity (ventral)": [
+    278,
+    413
+   ],
+   "pelvic cavity (ventral)": [
+    255,
+    495
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 1.15, CC BY 4.0"
+ },
+ "ch1-abd-p1": {
+  "fig": "1.16",
+  "crop": [
+   560,
+   0,
+   1018,
+   500
+  ],
+  "scale": 1.0,
+  "margin": 100,
+  "keep_lines": true,
+  "spots": {
+   "right upper quadrant (RUQ)": [
+    690,
+    245
+   ],
+   "left upper quadrant (LUQ)": [
+    815,
+    245
+   ],
+   "right lower quadrant (RLQ)": [
+    690,
+    330
+   ],
+   "left lower quadrant (LLQ)": [
+    815,
+    330
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 1.16, CC BY 4.0"
+ },
+ "ch1-abd-p2": {
+  "fig": "1.16",
+  "crop": [
+   0,
+   0,
+   480,
+   500
+  ],
+  "scale": 1.0,
+  "margin": 100,
+  "keep_lines": true,
+  "spots": {
+   "right hypochondriac": [
+    115,
+    170
+   ],
+   "epigastric": [
+    258,
+    170
+   ],
+   "left hypochondriac": [
+    370,
+    170
+   ],
+   "right lumbar": [
+    145,
+    290
+   ],
+   "umbilical": [
+    258,
+    292
+   ],
+   "left lumbar": [
+    370,
+    292
+   ],
+   "right iliac": [
+    145,
+    410
+   ],
+   "hypogastric": [
+    258,
+    410
+   ],
+   "left iliac": [
+    370,
+    410
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 1.16, CC BY 4.0",
+  "wipe": [
+   [
+    340,
+    380,
+    405,
+    440
+   ],
+   [
+    340,
+    265,
+    405,
+    325
+   ],
+   [
+    335,
+    140,
+    445,
+    200
+   ],
+   [
+    70,
+    140,
+    160,
+    200
+   ],
+   [
+    115,
+    265,
+    175,
+    325
+   ],
+   [
+    115,
+    380,
+    175,
+    440
+   ]
+  ]
+ }
+}

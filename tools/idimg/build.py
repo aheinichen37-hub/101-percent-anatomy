@@ -256,11 +256,15 @@ def other_made():
     out = set()
     for path in (os.path.join(REPO, "tools", "anat3d", "report3d.json"),
                  os.path.join(REPO, "tools", "anat3d", "report-landmarks.json"),
-                 os.path.join(REPO, "tools", "diagrams", "report.json")):
+                 os.path.join(REPO, "tools", "diagrams", "report.json"),
+                 ):
         try:
             out |= {k for k, v in json.load(open(path)).items() if v.get("status") == "ok"}
         except (OSError, ValueError):
             pass
+    sys.path.insert(0, os.path.join(REPO, "tools", "pixel"))
+    from pixel_cards import pixel_cards           # 4.8.0: pixel-art cards are built by tools/pixel
+    out |= set(pixel_cards())
     return out
 
 

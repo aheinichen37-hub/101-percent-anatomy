@@ -26,7 +26,13 @@ def test_patched_cards_keep_three_matching_files():
         assert len(sizes) == 1, c
 
 
-@pytest.mark.parametrize("cid", ["ch7-vert-8", "ch7-skull-29", "ch11-head-16", "ch1-cav-11"])
+import sys  # noqa: E402
+sys.path.insert(0, os.path.join(TOOLS, "pixel"))
+from pixel_cards import pixel_cards  # noqa: E402
+PIXEL = set(pixel_cards())   # 4.8.0: rebuilt as pixel art
+
+
+@pytest.mark.parametrize("cid", [c for c in ["ch7-vert-8", "ch7-skull-29", "ch11-head-16", "ch1-cav-11"] if c not in PIXEL])
 def test_patching_is_repeatable(cid, tmp_path):
     """Rebuilding from the 3.8.2 originals gives exactly the committed files."""
     patch_pics.ensure_base()

@@ -4,9 +4,29 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.7.1
+Current version: 4.8.0
+
+4.8.0: Unit 1 pictures redrawn as pixel art, and the Unit 1 readings get labeled pixel pictures (batch 1 of the pixel plan).
 
 4.7.1: every reading has its own icon (`tools/readings/icons.py` v2.0.0: 40 px grid, 2.25 px round strokes in the unit colour, one soft accent fill, small corner badges for change, injury or growth); Unit 1 icons redrawn to the same style.
+
+## Pixel-art pictures (4.8.0, batch 1: Unit 1)
+
+Pictures are being redrawn in the pixel style (claude.ai doc "101% Anatomy: pixel-art image style
+v1.1.0"; plan and per-image list: "pixel-art image plan v1.0.0"). Batches of about 50 images, in
+unit order, are listed in `tools/pixel/batches.json`.
+- Card pictures: `python3 tools/pixel/build_cards.py --batch N` (v1.0.0) rebuilds each card's
+  `-q`, `-m` and `-a` from the shipped picture in git (never from figs/id, so reruns are safe):
+  white label boxes are undone from the full figure (`restore.py`), leader lines are removed,
+  the drawing is pixelated (`pixelize.py` v1.0.0: 3x blocks, hue families with 3 shades, skin
+  shades taken from the figure itself, 1-px outline), the marker is snapped to the grid and the
+  answer goes on a Silkscreen name tag. Long side 720 px.
+- Reading pictures: `build_reading.py` (labeled figures; spots and labels in
+  `tools/pixel/specs/batch-N.json`, results in `tools/pixel/reports/readings-batch-N.json`) and `build_concept.py` (loops and
+  strips). They write `figs/readings/<deck>-pN.png`; a reading uses
+  `![caption with credit](img/<deck>-pN.png)` (`tools/readings/readings/img` links to
+  `figs/readings`). `tools/readings/build.py` 1.1.0 renders them as tap-to-enlarge pictures.
+- Font: Silkscreen (SIL Open Font License), `tools/pixel/Silkscreen-Regular.ttf`.
 
 ## Readings (4.7.0)
 
