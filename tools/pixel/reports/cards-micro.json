@@ -97,6 +97,13 @@
   "status": "ok",
   "style": "micro 1.0.0"
  },
+ "ch4-ct-15": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41140134544",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
  "ch4-ct-16": {
   "kind": "micrograph",
   "license": "cc0",
@@ -153,10 +160,24 @@
   "status": "ok",
   "style": "micro 1.0.0"
  },
+ "ch4-ct-23": {
+  "kind": "micrograph",
+  "license": "pd",
+  "source": "wm-mesenchyme",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
  "ch4-ct-3": {
   "kind": "micrograph",
   "license": "cc0",
   "source": "bcc-41066513194",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-4": {
+  "kind": "micrograph",
+  "license": "by",
+  "source": "wm-tingible-body-macrophage",
   "status": "ok",
   "style": "micro 1.0.0"
  },
@@ -297,6 +318,20 @@
   "kind": "micrograph",
   "license": "pd",
   "source": "wm-kilbad-epidermis-dermis-10x-cropped",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch6-cell-0": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-bone-hypercalcemia-cropped-very-high-mag",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch6-cell-1": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-bone-hypercalcemia-cropped-very-high-mag",
   "status": "ok",
   "style": "micro 1.0.0"
  }

@@ -448,6 +448,44 @@
    "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG",
    "download": "https://commons.wikimedia.org/w/thumb.php?f=Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG&w=1600",
    "note": "the -cropped version shows normal epidermis and papillary dermis only (no nevus)"
+  },
+  "wm-tingible-body-macrophage": {
+   "title": "Tingible body macrophage.jpg",
+   "creator": "Arnold, Michael A.; Kahwash, Samir B.",
+   "short_creator": "Arnold MA, Kahwash SB",
+   "license": "by",
+   "license_version": "3.0",
+   "licenses_listed": [
+    "CC BY 3.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3ATingible_body_macrophage.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tingible_body_macrophage.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Tingible_body_macrophage.jpg&w=1600"
+  },
+  "wm-mesenchyme": {
+   "title": "Mesenchyme.JPG",
+   "creator": "Jpogi at Wikipedia",
+   "short_creator": "Jpogi (Wikipedia)",
+   "license": "pd",
+   "license_version": "",
+   "licenses_listed": [
+    "Public domain"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3AMesenchyme.JPG",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Mesenchyme.JPG",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Mesenchyme.JPG&w=1600"
+  },
+  "bcc-41140134544": {
+   "title": "Connective Tissue: Fibrocartilage",
+   "creator": "Berkshire Community College Bioscience Image Library",
+   "short_creator": "Berkshire CC Bioscience Image Library",
+   "license": "cc0",
+   "license_version": "1.0",
+   "page": "https://www.flickr.com/photos/146824358@N03/41140134544/",
+   "download": "https://live.staticflickr.com/954/41140134544_3d4dff92e8_b.jpg",
+   "note": "cross section: fibrocartilage"
   }
  },
  "cards": {
@@ -1238,6 +1276,92 @@
      671
     ],
     "r": 140
+   }
+  },
+  "ch4-ct-15": {
+   "src": "bcc-41140134544",
+   "crop": [
+    0,
+    0,
+    1024,
+    577
+   ],
+   "ring": {
+    "c": [
+     500,
+     290
+    ],
+    "r": [
+     150,
+     110
+    ]
+   }
+  },
+  "ch4-ct-4": {
+   "src": "wm-tingible-body-macrophage",
+   "crop": [
+    250,
+    250,
+    1150,
+    950
+   ],
+   "ring": {
+    "c": [
+     672,
+     621
+    ],
+    "r": 190
+   }
+  },
+  "ch4-ct-23": {
+   "src": "wm-mesenchyme",
+   "crop": [
+    0,
+    150,
+    830,
+    780
+   ],
+   "ring": {
+    "c": [
+     400,
+     493
+    ],
+    "r": [
+     230,
+     110
+    ]
+   }
+  },
+  "ch6-cell-0": {
+   "src": "wm-bone-hypercalcemia-cropped-very-high-mag",
+   "crop": [
+    100,
+    100,
+    1100,
+    800
+   ],
+   "ring": {
+    "c": [
+     699,
+     378
+    ],
+    "r": 80
+   }
+  },
+  "ch6-cell-1": {
+   "src": "wm-bone-hypercalcemia-cropped-very-high-mag",
+   "crop": [
+    700,
+    0,
+    1600,
+    700
+   ],
+   "ring": {
+    "c": [
+     1320,
+     85
+    ],
+    "r": 55
    }
   }
  },

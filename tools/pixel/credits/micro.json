@@ -209,6 +209,21 @@
   "source_page": "https://www.flickr.com/photos/146824358@N03/26989336477/",
   "title": "Connective Tissue: Hyaline Cartilage"
  },
+ "ch4-ct-15": {
+  "attribution": "\"Connective Tissue: Fibrocartilage\" by Berkshire Community College Bioscience Image Library, CC0 1.0",
+  "creator": "Berkshire Community College Bioscience Image Library",
+  "download": "https://live.staticflickr.com/954/41140134544_3d4dff92e8_b.jpg",
+  "files": [
+   "figs/id/ch4-ct-15-q.jpg",
+   "figs/id/ch4-ct-15-m.png",
+   "figs/id/ch4-ct-15-a.jpg"
+  ],
+  "license": "CC0 1.0",
+  "license_code": "cc0",
+  "source_key": "bcc-41140134544",
+  "source_page": "https://www.flickr.com/photos/146824358@N03/41140134544/",
+  "title": "Connective Tissue: Fibrocartilage"
+ },
  "ch4-ct-16": {
   "attribution": "\"Connective Tissue: Elastic Cartilage\" by Berkshire Community College Bioscience Image Library, CC0 1.0",
   "creator": "Berkshire Community College Bioscience Image Library",
@@ -329,6 +344,21 @@
   "source_page": "https://www.flickr.com/photos/146824358@N03/41854907371/",
   "title": "Connective Tissue: Human Blood Leukocyte Survey"
  },
+ "ch4-ct-23": {
+  "attribution": "\"Mesenchyme.JPG\" by Jpogi at Wikipedia, Public domain",
+  "creator": "Jpogi at Wikipedia",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Mesenchyme.JPG&w=1600",
+  "files": [
+   "figs/id/ch4-ct-23-q.jpg",
+   "figs/id/ch4-ct-23-m.png",
+   "figs/id/ch4-ct-23-a.jpg"
+  ],
+  "license": "Public domain",
+  "license_code": "pd",
+  "source_key": "wm-mesenchyme",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3AMesenchyme.JPG",
+  "title": "Mesenchyme.JPG"
+ },
  "ch4-ct-3": {
   "attribution": "\"Connective Tissue: Adipose\" by Berkshire Community College Bioscience Image Library, CC0 1.0",
   "creator": "Berkshire Community College Bioscience Image Library",
@@ -343,6 +373,21 @@
   "source_key": "bcc-41066513194",
   "source_page": "https://www.flickr.com/photos/146824358@N03/41066513194/",
   "title": "Connective Tissue: Adipose"
+ },
+ "ch4-ct-4": {
+  "attribution": "\"Tingible body macrophage.jpg\" by Arnold, Michael A.; Kahwash, Samir B., CC BY 3.0, via Wikimedia Commons; cropped and framed",
+  "creator": "Arnold, Michael A.; Kahwash, Samir B.",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Tingible_body_macrophage.jpg&w=1600",
+  "files": [
+   "figs/id/ch4-ct-4-q.jpg",
+   "figs/id/ch4-ct-4-m.png",
+   "figs/id/ch4-ct-4-a.jpg"
+  ],
+  "license": "CC BY 3.0",
+  "license_code": "by",
+  "source_key": "wm-tingible-body-macrophage",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ATingible_body_macrophage.jpg",
+  "title": "Tingible body macrophage.jpg"
  },
  "ch4-ct-5": {
   "attribution": "\"Mastocyte.jpg\" by Makysm, CC0 1.0",
@@ -643,5 +688,35 @@
   "source_key": "wm-kilbad-epidermis-dermis-10x-cropped",
   "source_page": "https://commons.wikimedia.org/wiki/File%3ANormal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG",
   "title": "Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG"
+ },
+ "ch6-cell-0": {
+  "attribution": "\"Bone hypercalcemia - cropped - very high mag.jpg\" by Nephron, CC BY-SA 3.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Nephron",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Bone_hypercalcemia_-_cropped_-_very_high_mag.jpg&w=1600",
+  "files": [
+   "figs/id/ch6-cell-0-q.jpg",
+   "figs/id/ch6-cell-0-m.png",
+   "figs/id/ch6-cell-0-a.jpg"
+  ],
+  "license": "CC BY-SA 3.0",
+  "license_code": "by-sa",
+  "source_key": "wm-bone-hypercalcemia-cropped-very-high-mag",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ABone_hypercalcemia_-_cropped_-_very_high_mag.jpg",
+  "title": "Bone hypercalcemia - cropped - very high mag.jpg"
+ },
+ "ch6-cell-1": {
+  "attribution": "\"Bone hypercalcemia - cropped - very high mag.jpg\" by Nephron, CC BY-SA 3.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Nephron",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Bone_hypercalcemia_-_cropped_-_very_high_mag.jpg&w=1600",
+  "files": [
+   "figs/id/ch6-cell-1-q.jpg",
+   "figs/id/ch6-cell-1-m.png",
+   "figs/id/ch6-cell-1-a.jpg"
+  ],
+  "license": "CC BY-SA 3.0",
+  "license_code": "by-sa",
+  "source_key": "wm-bone-hypercalcemia-cropped-very-high-mag",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ABone_hypercalcemia_-_cropped_-_very_high_mag.jpg",
+  "title": "Bone hypercalcemia - cropped - very high mag.jpg"
  }
 }
