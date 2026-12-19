@@ -1,4 +1,34 @@
 {
+ "ch21-lym-13": {
+  "attribution": "\"Figure 21.11 Mucosa-associated Lymphoid Tissue (MALT) Nodule (LM x 40)\" by OpenStax, Anatomy and Physiology 2e (micrograph provided by the Regents of the University of Michigan Medical School, 2012), CC BY 4.0; cropped and framed",
+  "creator": "OpenStax, Anatomy and Physiology 2e (micrograph provided by the Regents of the University of Michigan Medical School, 2012)",
+  "download": "figs/21.11.jpg (in this repo)",
+  "files": [
+   "figs/id/ch21-lym-13-q.jpg",
+   "figs/id/ch21-lym-13-m.png",
+   "figs/id/ch21-lym-13-a.jpg"
+  ],
+  "license": "CC BY 4.0",
+  "license_code": "by",
+  "source_key": "openstax-21.11",
+  "source_page": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+  "title": "Figure 21.11 Mucosa-associated Lymphoid Tissue (MALT) Nodule (LM x 40)"
+ },
+ "ch21-lym-14": {
+  "attribution": "\"Figure 21.11 Mucosa-associated Lymphoid Tissue (MALT) Nodule (LM x 40)\" by OpenStax, Anatomy and Physiology 2e (micrograph provided by the Regents of the University of Michigan Medical School, 2012), CC BY 4.0; cropped and framed",
+  "creator": "OpenStax, Anatomy and Physiology 2e (micrograph provided by the Regents of the University of Michigan Medical School, 2012)",
+  "download": "figs/21.11.jpg (in this repo)",
+  "files": [
+   "figs/id/ch21-lym-14-q.jpg",
+   "figs/id/ch21-lym-14-m.png",
+   "figs/id/ch21-lym-14-a.jpg"
+  ],
+  "license": "CC BY 4.0",
+  "license_code": "by",
+  "source_key": "openstax-21.11",
+  "source_page": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+  "title": "Figure 21.11 Mucosa-associated Lymphoid Tissue (MALT) Nodule (LM x 40)"
+ },
  "ch4-ct-10": {
   "attribution": "\"Connective Tissues: Adipose\" by Berkshire Community College Bioscience Image Library, CC0 1.0",
   "creator": "Berkshire Community College Bioscience Image Library",

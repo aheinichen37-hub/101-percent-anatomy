@@ -223,6 +223,17 @@
    "page": "https://www.flickr.com/photos/146824358@N03/27854454278/",
    "download": "https://live.staticflickr.com/867/27854454278_e710b178ae_b.jpg",
    "note": "cross section: mammalian gut"
+  },
+  "openstax-21.11": {
+   "title": "Figure 21.11 Mucosa-associated Lymphoid Tissue (MALT) Nodule (LM x 40)",
+   "creator": "OpenStax, Anatomy and Physiology 2e (micrograph provided by the Regents of the University of Michigan Medical School, 2012)",
+   "short_creator": "OpenStax A+P 2e fig 21.11",
+   "license": "by",
+   "license_version": "4.0",
+   "page": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+   "download": "figs/21.11.jpg (in this repo)",
+   "local": true,
+   "note": "crop is below the figure's leader lines and labels, so no text or leader is in the picture"
   }
  },
  "cards": {
@@ -686,6 +697,52 @@
     "r": [
      55,
      60
+    ]
+   }
+  },
+  "ch21-lym-13": {
+   "src": "openstax-21.11",
+   "crop": [
+    200,
+    335,
+    720,
+    605
+   ],
+   "canvas": [
+    720,
+    405
+   ],
+   "ring": {
+    "c": [
+     398,
+     438
+    ],
+    "r": [
+     128,
+     56
+    ]
+   }
+  },
+  "ch21-lym-14": {
+   "src": "openstax-21.11",
+   "crop": [
+    200,
+    335,
+    720,
+    605
+   ],
+   "canvas": [
+    720,
+    405
+   ],
+   "ring": {
+    "c": [
+     402,
+     468
+    ],
+    "r": [
+     66,
+     40
     ]
    }
   }

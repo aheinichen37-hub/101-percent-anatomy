@@ -1,4 +1,18 @@
 {
+ "ch21-lym-13": {
+  "kind": "micrograph",
+  "license": "by",
+  "source": "openstax-21.11",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch21-lym-14": {
+  "kind": "micrograph",
+  "license": "by",
+  "source": "openstax-21.11",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
  "ch4-ct-10": {
   "kind": "micrograph",
   "license": "cc0",

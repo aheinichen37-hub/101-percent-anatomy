@@ -183,6 +183,56 @@ def _commons_pages(d):
     return out
 
 
+def commons_page(title):
+    """One file's licence, author and original from its Commons page (the HTML page answers when the
+    API is rate-limited). The licence is read from the page's machine-readable licence template."""
+    t = title if title.startswith("File:") else "File:" + title
+    url = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(t.replace(" ", "_"))
+    s = get(url, ua="Mozilla/5.0 " + UA).decode("utf8", "replace")
+    s = s.replace("&#95;", "_")
+    lic = [html.unescape(x).strip() for x in re.findall(r'class="licensetpl_short"[^>]*>(.*?)<', s)]
+    orig = re.search(r'href="(https://upload\.wikimedia\.org/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^"?]+)[^"]*utm_content=original', s) or \
+        re.search(r'href="(https://upload\.wikimedia\.org/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^"?]+)', s)
+    aut = re.search(r'>\s*Author\s*</td>\s*<td[^>]*>(.*?)</td>', s, re.S)
+    desc = re.search(r'>\s*Description\s*</td>\s*<td[^>]*>(.*?)</td>', s, re.S)
+    clean = lambda h: re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", " ", h or ""))).strip()
+    code = "other"
+    for L in lic:
+        l = L.lower()
+        if "cc0" in l: code = "cc0"
+        elif "by-sa" in l: code = "by-sa"
+        elif re.search(r"cc[ -]by\b", l) and "nc" not in l and "nd" not in l: code = "by"
+        elif "public domain" in l or l.startswith("pd"): code = "pd"
+        if code != "other":
+            break
+    return {"src": "commons", "title": t, "page": url, "licenses": lic, "license": code,
+            "license_version": lic[0] if lic else "", "url": html.unescape(orig.group(1)) if orig else None,
+            "creator": clean(aut.group(1)) if aut else "", "desc": clean(desc.group(1))[:300] if desc else ""}
+
+
+def commons_cat_html(cat):
+    """File titles in a Commons category, read from the category's HTML page."""
+    c = cat if cat.startswith("Category:") else "Category:" + cat
+    s = get("https://commons.wikimedia.org/wiki/" + urllib.parse.quote(c.replace(" ", "_")),
+            ua="Mozilla/5.0 " + UA).decode("utf8", "replace")
+    files = []
+    for m in re.finditer(r'<a href="/wiki/(File:[^"]+)" class="galleryfilename', s):
+        files.append(urllib.parse.unquote(html.unescape(m.group(1))).replace("_", " "))
+    if not files:
+        for m in re.finditer(r'href="/wiki/(File:[^"#?]+)"', s):
+            f = urllib.parse.unquote(html.unescape(m.group(1))).replace("_", " ")
+            if f not in files:
+                files.append(f)
+    thumbs = dict(re.findall(r'href="/wiki/(File:[^"]+)"[^>]*>\s*<img[^>]*src="([^"]+)"', s))
+    out = []
+    for f in files:
+        k = urllib.parse.quote(f.replace(" ", "_"), safe=":()',!")
+        th = next((v for kk, v in thumbs.items() if urllib.parse.unquote(kk).replace("_", " ") == f), None)
+        out.append({"src": "commons", "title": f, "license": "?", "page": "https://commons.wikimedia.org/wiki/" + k,
+                    "url": th, "thumb": th, "w": None, "h": None, "creator": ""})
+    return out
+
+
 def search_commons(q):
     p = {"action": "query", "list": "search", "srsearch": q, "srnamespace": "6", "srlimit": "40", "format": "json"}
     d = json.loads(get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)))
@@ -198,7 +248,7 @@ def cmd_search(a):
     for s in a.src.split(","):
         try:
             res += {"flickr": search_flickr, "commons": search_commons, "openverse": search_openverse,
-                    "cat": commons_cat}[s](a.q)
+                    "cat": commons_cat, "cathtml": commons_cat_html}[s](a.q)
         except Exception as e:                                  # noqa: BLE001
             print(f"[{s}] {e}", file=sys.stderr)
     res = [r for r in res if r["license"] in LICENSES_OK or a.all]
@@ -242,6 +292,8 @@ def cmd_fetch(a):
     for key, s in spec["sources"].items():
         assert s["license"] in LICENSES_OK, (key, s["license"])
         p = src_path(key)
+        if s.get("local"):                       # a file already in this repo (copied in by hand)
+            continue
         if os.path.exists(p) and not a.force:
             continue
         b = get(s["download"], ua="Mozilla/5.0 (X11; Linux x86_64) " + UA)
