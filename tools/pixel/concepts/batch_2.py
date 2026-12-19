@@ -576,4 +576,172 @@ def translation():
     return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, fig 3.28, CC BY 4.0")
 
 
-BUILDERS = {"ch3-ps-p1": translation, "ch4-ct-p1": areolar, "ch3-tr-p1": tonicity, "ch3-mem-p1": membrane, "ch2-org-p1": lipids, "ch2-inorg-p1": ph_scale, "ch1-ser-p1": ser_balloon, "ch2-atom-p1": atom, "ch2-bond-p1": water, "ch2-rxn-p1": reactions}
+# ---------- ch3-nuc-p1: DNA packaging, small to large (the stages of fig 3.22) ------------------
+
+def helix(d, x0, x1, yc, amp, period, rungs=True, c1=None, c2=None):
+    import math
+    c1 = c1 or px.HEX(px.FAMILIES["blue"][1])
+    c2 = c2 or px.HEX(px.FAMILIES["blue"][0])
+    a = [(x, yc + amp * math.sin(2 * math.pi * (x - x0) / period)) for x in range(x0, x1 + 1)]
+    b = [(x, yc - amp * math.sin(2 * math.pi * (x - x0) / period)) for x in range(x0, x1 + 1)]
+    if rungs:
+        cols = [px.HEX(px.FAMILIES[f][1]) for f in ("red", "green", "yellow", "purple")]
+        for i, x in enumerate(range(x0 + 2, x1 - 1, 4)):
+            ya, yb = a[x - x0][1], b[x - x0][1]
+            if abs(ya - yb) > 2:
+                d.line((x, min(ya, yb) + 1, x, max(ya, yb) - 1), fill=cols[i % 4])
+    d.line(a, fill=c1, width=2)
+    d.line(b, fill=c2, width=2)
+
+
+def histone(d, cx, cy, r=6):
+    grey = [px.HEX(c) for c in px.FAMILIES["grey"]]
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=grey[2], outline=INK)
+    d.line((cx - r + 1, cy - 2, cx + r - 1, cy + 1), fill=px.HEX(px.FAMILIES["blue"][1]), width=2)  # DNA wrapped on
+
+
+def packaging():
+    W, H = 420, 140
+    im, d = canvas(W, H)
+    cy = 58
+    # 1 double helix
+    helix(d, 8, 84, cy, 9, 38)
+    # 2 nucleosomes: DNA (a thin strand) linking histone beads
+    xs = [118, 140, 162, 184]
+    d.line((98, cy, 200, cy), fill=px.HEX(px.FAMILIES["blue"][1]), width=1)
+    for x in xs:
+        histone(d, x, cy)
+    # 3 chromatin fibre: nucleosomes coiled into a thick fibre
+    for i in range(9):
+        histone(d, 232 + i * 7, cy - 6 + (6 if i % 2 else 0), 6)
+    # 4 condensed chromosome: two sister chromatids joined at the centromere (fig 3.22, 3.31)
+    blue = [px.HEX(c) for c in px.FAMILIES["blue"]]
+    cx = 362
+    ends = [(cx + dx * 14, cy - 30) for dx in (-1, 1)] + [(cx + dx * 16, cy + 34) for dx in (-1, 1)]
+    for colour, w in ((INK, 9), (blue[1], 7)):          # outline pass, then fill: one smooth X
+        for e in ends:
+            d.line(((cx, cy), e), fill=colour, width=w)
+            r = w / 2
+            d.ellipse((e[0] - r, e[1] - r, e[0] + r, e[1] + r), fill=colour)
+    d.ellipse((cx - 3, cy - 3, cx + 3, cy + 3), fill=px.HEX(px.FAMILIES["yellow"][1]), outline=INK)
+    for x0, x1 in ((88, 96), (204, 222), (300, 330)):
+        arrow(d, [(x0, cy), (x1, cy)])
+    for x, l1, l2 in ((46, "DNA double", "helix"), (151, "nucleosomes", "(beads)"), (260, "chromatin", "fiber"),
+                      (362, "chromosome", "(condensed)")):
+        centred(d, x, 104, l1, INK)
+        centred(d, x, 112, l2, GREY)
+    tag(d, "histone", 158, 20, (162, cy - 5), "R", width=50)
+    centred(d, W // 2, 128, "small  >  >  >  large", GREY)
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, fig 3.22 (DNA packaging), CC BY 4.0")
+
+
+# ---------- ch3-nuc-p2: a replication fork (layout of fig 3.24; fragments and ligase per 3.3) --
+
+def fork():
+    W, H = 430, 182
+    im, d = canvas(W, H)
+    blue = px.HEX(px.FAMILIES["blue"][0])
+    new = px.HEX(px.FAMILIES["red"][1])
+    yel = [px.HEX(c) for c in px.FAMILIES["yellow"]]
+    yt, yb, ym = 52, 132, 92                     # top template, bottom template, parent axis
+    helix(d, 10, 118, ym, 10, 36)
+    # the two old (template) strands, separated at the fork
+    d.line([(118, ym - 4), (150, yt), (414, yt)], fill=blue, width=2)
+    d.line([(118, ym + 4), (150, yb), (414, yb)], fill=blue, width=2)
+    # leading strand: one continuous new strand, built toward the fork
+    d.line([(176, yt + 8), (414, yt + 8)], fill=new, width=2)
+    arrow(d, [(214, yt + 22), (184, yt + 22)], new)
+    # lagging strand: short Okazaki fragments, each built away from the fork
+    frags = [(166, 212), (222, 276), (282, 340), (346, 412)]
+    for a, b in frags:
+        d.line([(a, yb - 8), (b, yb - 8)], fill=new, width=2)
+    arrow(d, [(222, yb - 24), (252, yb - 24)], new)
+    # DNA polymerase on each new strand (yellow, as in fig 3.24)
+    for cx, cy in ((186, yt + 4), (200, yb - 4)):
+        d.rounded_rectangle((cx - 12, cy - 10, cx + 12, cy + 10), radius=6, fill=yel[2], outline=INK)
+        d.line([(cx - 12, cy), (cx + 12, cy)], fill=blue, width=2)
+    # DNA ligase sealing the gap between two fragments
+    lx = 279
+    d.ellipse((lx - 7, yb - 15, lx + 7, yb - 1), fill=px.HEX(px.FAMILIES["green"][2]), outline=INK)
+    # helicase: the wedge that opens the strands at the fork
+    pur = px.HEX(px.FAMILIES["purple"][1])
+    d.polygon([(124, ym), (146, ym - 9), (146, ym + 9)], fill=pur, outline=INK)
+    tag(d, "replication fork", 96, 150, (121, ym + 6), "L", width=90)
+    tag(d, "helicase", 182, 82, (146, ym), "R", width=60)
+    tag(d, "DNA polymerase", 198, 10, (186, yt - 6), "R", width=90)
+    tag(d, "leading strand", 300, 30, (300, yt + 8), "R", width=90)
+    tag(d, "lagging strand", 300, 160, (372, yb - 8), "R", width=90)
+    tag(d, "DNA polymerase", 120, 168, (192, yb + 6), "R", width=90)
+    tag(d, "Okazaki fragments", 300, 96, (310, yb - 9), "R", width=90)
+    tag(d, "DNA ligase", 226, 152, (lx, yb - 1), "R", width=70)
+    text(d, 6, 6, "old strands", blue)
+    text(d, 6, 14, "new strands", new)
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, fig 3.24 and section 3.3, CC BY 4.0")
+
+
+# ---------- u1-fn-p1: the path of a protein made for export (reading text, OpenStax 3.2-3.3) ---
+
+def protein_path():
+    W = 416
+    bw, gap = 118, 25
+    steps = [("1 nucleus", "DNA holds the recipe; mRNA carries it out", "purple"),
+             ("2 ribosome, rough ER", "links amino acids into a protein; the ER folds it", "blue"),
+             ("3 vesicle", "carries the protein to the Golgi", "cream"),
+             ("4 Golgi apparatus", "modifies, sorts and packages it", "green"),
+             ("5 vesicle", "ships it to the cell surface", "cream"),
+             ("6 plasma membrane", "the vesicle fuses and releases the protein", "red")]
+    im, d = canvas(W, 170)
+    xs = [6, 6 + bw + gap, 6 + 2 * (bw + gap)]
+    hs = [box(d, x, 8, bw, t, b, c) for (t, b, c), x in zip(steps[:3], xs)]
+    y2 = 8 + max(hs) + 24
+    hs += [box(d, x, y2, bw, t, b, c) for (t, b, c), x in zip(steps[3:], xs[::-1])]
+    pos = [(x, 8) for x in xs] + [(x, y2) for x in xs[::-1]]
+    for i in range(5):
+        (x0, y0), (x1, y1) = pos[i], pos[i + 1]
+        if y0 == y1:                                   # same row: across
+            ya = y0 + min(hs[i], hs[i + 1]) // 2
+            if x1 > x0:
+                arrow(d, [(x0 + bw, ya), (x1 - 1, ya)])
+            else:
+                arrow(d, [(x0 - 1, ya), (x1 + bw, ya)])
+        else:                                          # down to the next row
+            arrow(d, [(x0 + bw // 2, y0 + hs[i]), (x1 + bw // 2, y1 - 1)])
+    bottom = max(p[1] + h for p, h in zip(pos, hs)) + 6
+    im = im.crop((0, 0, W, bottom))
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, sections 3.2-3.3 (the endomembrane system)")
+
+
+# ---------- ch3-diff-p1: stem cell potency, most to least (fig 3.36 cells; ranks per 3.6) -------
+
+def potency():
+    rows = [("totipotent", "anything, even the placenta: the fertilized egg (zygote)", ("3.36", (275, 65, 430, 220), 0.9)),
+            ("pluripotent", "any body cell, not the placenta: embryonic stem cells", ("3.36", (85, 440, 610, 565), 0.75)),
+            ("multipotent", "several related types in one family: adult stem cells", ("3.36", (22, 726, 688, 806), 0.9)),
+            ("oligopotent", "only a few cell types", None),
+            ("unipotent", "just one cell type", None),
+            ("specialized cells", "finished types such as lung, heart muscle, red blood cells, skin and neurons", None)]
+    W = 400
+    im, d = canvas(W, 380)
+    y, cx = 6, 104
+    for i, (name, note, cut) in enumerate(rows):
+        if cut:
+            art, _ = fig_art(cut[0], cut[1], cut[2])
+            im.paste(art, (cx - art.width // 2, y))
+            h = art.height
+        else:
+            if i < len(rows) - 1:
+                d.line((cx, y, cx, y + 14), fill=INK)      # the line of descent runs on
+            h = 14
+        text(d, 216, y + h // 2 - 7, name, EDGE["purple"])
+        for j, l in enumerate(_wrap_all(note, 178)):
+            text(d, 216, y + h // 2 + 2 + 7 * j, l, INK)
+            low = y + h // 2 + 2 + 7 * j + 7
+        y += h
+        if i < len(rows) - 1:
+            arrow(d, [(cx, y + 2), (cx, y + 12)])
+            y += 15
+    im = im.crop((0, 0, W, max(y, low) + 6))
+    return credit(im, d, "Cells adapted from OpenStax Anatomy and Physiology 2e, fig 3.36, CC BY 4.0; ranks from section 3.6")
+
+
+BUILDERS = {"ch3-diff-p1": potency, "u1-fn-p1": protein_path, "ch3-nuc-p2": fork, "ch3-nuc-p1": packaging, "ch3-ps-p1": translation, "ch4-ct-p1": areolar, "ch3-tr-p1": tonicity, "ch3-mem-p1": membrane, "ch2-org-p1": lipids, "ch2-inorg-p1": ph_scale, "ch1-ser-p1": ser_balloon, "ch2-atom-p1": atom, "ch2-bond-p1": water, "ch2-rxn-p1": reactions}
