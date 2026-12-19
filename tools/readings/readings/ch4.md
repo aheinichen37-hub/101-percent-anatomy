@@ -105,7 +105,7 @@ Nervous tissue has two cell types: **neurons** that send signals, and **neurogli
 
 A neuron has three parts. The **cell body** holds the nucleus. **Dendrites** are short branches that carry signals toward the cell body. The **axon** is a single long extension that carries signals away. Where a neuron passes its signal to another cell is a **synapse**. Many axons are wrapped in **myelin**, a fatty insulating layer that makes signals travel much faster.
 
-[picture: a neuron with cell body, dendrites, axon, myelin sheath and synapse labeled, plus small drawings of an astrocyte, an oligodendrocyte, a Schwann cell and a microglial cell]
+![A neuron: cell body, dendrites, axon and the synapse at its end. Adapted from OpenStax Anatomy and Physiology 2e, fig 4.19, CC BY 4.0.](img/ch4-nerv-p1.png)
 
 ? The part of a neuron that carries signals away from the cell body? | Axon
 

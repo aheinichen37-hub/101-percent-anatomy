@@ -125,4 +125,65 @@ def epithelia():
     return credit(im, d, OS.format("4.8") + "; places from the same figure")
 
 
-BUILDERS = {"ch4-epi-p1": epithelia, "ch5-acc-p1": hair_follicle, "ch5-acc-p2": nail}
+def panels(cuts, k, cw, notes_w, credit_text, title_col=EDGE["purple"]):
+    """A row of figure cuts, each with a title and a short note under it."""
+    arts = [fig_art(f, c, k)[0] for _, _, (f, c) in cuts]
+    ih = max(a.height for a in arts)
+    W = cw * len(cuts) + 8
+    im, d = canvas(W, ih + 60)
+    low = 0
+    for i, ((name, note, _), art) in enumerate(zip(cuts, arts)):
+        x0 = 4 + i * cw
+        im.paste(art, (x0 + (cw - art.width) // 2, 4))
+        text(d, x0 + 3, ih + 10, name, title_col)
+        for j, l in enumerate(_wrap_all(note, notes_w)):
+            text(d, x0 + 3, ih + 19 + 7 * j, l, INK)
+            low = max(low, ih + 26 + 7 * j)
+    im = im.crop((0, 0, W, low + 6))
+    return credit(im, d, credit_text)
+
+
+# ---------- ch4-typ-p1: the four tissue types (cell drawings of fig 4.3, places from fig 4.2) --
+
+def tissue_types():
+    cuts = [("epithelial", "skin surface (epidermis)", ("4.3", (215, 162, 433, 378))),
+            ("connective", "blood, bone, fat, tendons", ("4.3", (643, 520, 769, 645))),
+            ("muscle", "skeletal muscle moves the skeleton", ("4.3", (357, 520, 484, 645))),
+            ("nervous", "brain, spinal cord and nerves", ("4.3", (455, 162, 671, 378)))]
+    return panels(cuts, 0.95, 92, 86, "Cells adapted from OpenStax Anatomy and Physiology 2e, fig 4.3; places from fig 4.2, CC BY 4.0")
+
+
+# ---------- ch4-mus-p1: skeletal, cardiac and smooth muscle (cell drawings of fig 4.3) ---------
+
+def muscle_types():
+    cuts = [("skeletal", "long striated fibers with many nuclei; voluntary", ("4.3", (357, 520, 484, 645))),
+            ("cardiac", "branching striated cells joined by intercalated discs; heart only", ("4.3", (215, 520, 341, 645))),
+            ("smooth", "spindle-shaped cells, one nucleus each, no striations", ("4.3", (785, 520, 912, 645)))]
+    return panels(cuts, 3.0, 132, 124, OS.format("4.3"))
+
+
+# ---------- ch4-nerv-p1: a neuron (fig 4.19) and the glial cells of the CNS (fig 4.20) ---------
+
+def nervous():
+    """The neuron only: the glial drawing of fig 4.20 does not survive pixelation (thin dark
+    processes merge into black masses), so the glia are left out and reported."""
+    n_crop = (135, 270, 800, 560)
+    paper = (None, (0, 360), (0, 0.10), (0.9, 1), "#ffffff")
+    micro = ([(440, 200), (850, 200), (850, 302), (440, 302)], (0, 360), (0, 1), (0, 1), "#ffffff")
+    neu, n2a = painted_art("4.19", n_crop, 1.5, [micro, paper], merge=6)
+    m = 70
+    W, H = neu.width + 2 * m, neu.height + 10
+    im, d = canvas(W, H)
+    N = paste(im, neu, m, 4)
+    # synapse and dendrites: fig 4.19's leaders ("contact with other cells"); axon and cell
+    # body drawn (the figure brackets the axon and labels the nucleus inside the cell body)
+    tag(d, "synapse (contact with other cells)", m - 6, 8, N(n2a(197, 288)), "L", width=62)
+    tag(d, "axon", m - 6, 110, N(n2a(300, 500)), "L", width=62)
+    tag(d, "cell body", W - m + 6, 30, N(n2a(585, 418)), "R", width=62)
+    tag(d, "dendrites", W - m + 6, 120, N(n2a(725, 487)), "R", width=62)
+    return credit(im, d, "Adapted from OpenStax Anatomy and Physiology 2e, fig 4.19, CC BY 4.0")
+
+
+# tissue_types and muscle_types are held: the fig 4.3 cell drawings are too small and busy to
+# read as pixel art (striations and dendrites turn to dark blobs). Not shipped.
+BUILDERS = {"ch4-nerv-p1": nervous, "ch4-epi-p1": epithelia, "ch5-acc-p1": hair_follicle, "ch5-acc-p2": nail}
