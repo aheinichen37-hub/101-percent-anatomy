@@ -84,7 +84,7 @@ Bone matrix is part protein, part mineral. **Collagen** fibers give flexibility 
 
 Compact bone is built from repeating units called **osteons**. Each is a set of rings of calcified matrix, the **lamellae**, around a **central canal** that carries blood vessels and nerves. **Perforating canals** run sideways, connecting central canals to each other. Osteocytes live in small spaces called **lacunae**, linked by tiny channels, the **canaliculi**, so they can share nutrients and signals.
 
-[picture: a wedge of compact bone showing osteons with lamellae, central canals, perforating canals, lacunae with osteocytes and canaliculi; next to spongy bone with trabeculae]
+![Compact bone with osteons, lamellae, central and perforating canals next to spongy bone with trabeculae, and a close-up of osteocytes in lacunae joined by canaliculi. Adapted from OpenStax Anatomy and Physiology 2e, figs 6.12 and 6.13, CC BY 4.0.](img/ch6-cell-p1.png)
 
 ? The central channel in an osteon? | Central canal
 
@@ -189,7 +189,7 @@ When blood calcium drops, the **parathyroid glands** on the back of the thyroid 
 - It tells the **kidneys** to reabsorb more calcium instead of losing it in urine.
 - It makes the kidneys activate vitamin D into **calcitriol**, which boosts calcium absorption in the **small intestine**.
 
-[picture: feedback loop diagram: low blood calcium → parathyroid glands release PTH → bone (osteoclasts), kidneys and small intestine (via calcitriol) → calcium rises; and high blood calcium → thyroid releases calcitonin → calcium falls]
+![Negative feedback keeps blood calcium in range: PTH raises it, calcitonin lowers it. Based on OpenStax Anatomy and Physiology 2e, section 6.7 and fig 6.24.](img/ch6-ca-p1.png)
 
 ? The hormone released when blood calcium is low? | Parathyroid hormone
 

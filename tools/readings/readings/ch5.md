@@ -130,7 +130,7 @@ Burns are graded by depth:
 - **Third-degree burn**: the full thickness of skin. It may not hurt because nerve endings are destroyed.
 - **Fourth-degree burn**: down to muscle and bone.
 
-[picture: a skin cross-section with four depth lines showing how deep first-, second-, third- and fourth-degree burns reach; plus a small body outline with rule-of-nines percentages]
+![How deep each burn degree reaches in the skin, and the rule of nines (the back of the trunk is another 18%). Adapted from OpenStax Anatomy and Physiology 2e, figs 5.2 and 1.12, CC BY 4.0.](img/ch5-dis-p1.png)
 
 The **rule of nines** estimates how much of the body is burned by splitting it into 9% blocks, such as each arm being 9%.
 

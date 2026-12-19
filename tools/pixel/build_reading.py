@@ -210,6 +210,9 @@ def build(pid, out_dir, report):
                 tx = margin + cw + 6
                 lx = margin + cw + 3
             ly = it["y"] + LINE // 2
+            if spec.get("halo"):         # busy drawings: a paper-coloured edge keeps the leader readable
+                d.line((lx, ly, it["pt"][0], it["pt"][1]), fill=px.BG, width=3)
+                d.rectangle((it["pt"][0] - 2, it["pt"][1] - 2, it["pt"][0] + 1, it["pt"][1] + 1), fill=px.BG)
             d.line((lx, ly, it["pt"][0], it["pt"][1]), fill=INK, width=1)
             d.rectangle((it["pt"][0] - 1, it["pt"][1] - 1, it["pt"][0], it["pt"][1]), fill=INK)
             for i, l in enumerate(it["lines"]):
