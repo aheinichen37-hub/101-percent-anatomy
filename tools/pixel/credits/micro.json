@@ -1,4 +1,109 @@
 {
+ "ch18-wbc-12": {
+  "attribution": "\"Platelets2.JPG\" by Dr Graham Beards, CC BY-SA 4.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Dr Graham Beards",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Platelets2.JPG&w=1600",
+  "files": [
+   "figs/id/ch18-wbc-12-q.jpg",
+   "figs/id/ch18-wbc-12-m.png",
+   "figs/id/ch18-wbc-12-a.jpg"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_code": "by-sa",
+  "source_key": "wm-platelets2",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3APlatelets2.JPG",
+  "title": "Platelets2.JPG"
+ },
+ "ch18-wbc-13": {
+  "attribution": "\"Megakaryocyte in bone marrow.jpg\" by Animalculist, CC BY-SA 4.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Animalculist",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Megakaryocyte_in_bone_marrow.jpg&w=1600",
+  "files": [
+   "figs/id/ch18-wbc-13-q.jpg",
+   "figs/id/ch18-wbc-13-m.png",
+   "figs/id/ch18-wbc-13-a.jpg"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_code": "by-sa",
+  "source_key": "wm-megakaryocyte-in-bone-marrow",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3AMegakaryocyte_in_bone_marrow.jpg",
+  "title": "Megakaryocyte in bone marrow.jpg"
+ },
+ "ch18-wbc-3": {
+  "attribution": "\"Blood-neutrophil1.jpg\" by Echinaceapallida, CC BY-SA 4.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Echinaceapallida",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-neutrophil1.jpg&w=1600",
+  "files": [
+   "figs/id/ch18-wbc-3-q.jpg",
+   "figs/id/ch18-wbc-3-m.png",
+   "figs/id/ch18-wbc-3-a.jpg"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_code": "by-sa",
+  "source_key": "wm-blood-neutrophil1",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ABlood-neutrophil1.jpg",
+  "title": "Blood-neutrophil1.jpg"
+ },
+ "ch18-wbc-4": {
+  "attribution": "\"Blood-eosonophil1.jpg\" by Echinaceapallida, CC BY-SA 4.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Echinaceapallida",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-eosonophil1.jpg&w=1600",
+  "files": [
+   "figs/id/ch18-wbc-4-q.jpg",
+   "figs/id/ch18-wbc-4-m.png",
+   "figs/id/ch18-wbc-4-a.jpg"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_code": "by-sa",
+  "source_key": "wm-blood-eosonophil1",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ABlood-eosonophil1.jpg",
+  "title": "Blood-eosonophil1.jpg"
+ },
+ "ch18-wbc-5": {
+  "attribution": "\"Blood-basophil2.jpg\" by Echinaceapallida, CC BY-SA 4.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Echinaceapallida",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-basophil2.jpg&w=1600",
+  "files": [
+   "figs/id/ch18-wbc-5-q.jpg",
+   "figs/id/ch18-wbc-5-m.png",
+   "figs/id/ch18-wbc-5-a.jpg"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_code": "by-sa",
+  "source_key": "wm-blood-basophil2",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ABlood-basophil2.jpg",
+  "title": "Blood-basophil2.jpg"
+ },
+ "ch18-wbc-6": {
+  "attribution": "\"Blood-lymphocyte2.jpg\" by Echinaceapallida, CC BY-SA 4.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Echinaceapallida",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-lymphocyte2.jpg&w=1600",
+  "files": [
+   "figs/id/ch18-wbc-6-q.jpg",
+   "figs/id/ch18-wbc-6-m.png",
+   "figs/id/ch18-wbc-6-a.jpg"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_code": "by-sa",
+  "source_key": "wm-blood-lymphocyte2",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ABlood-lymphocyte2.jpg",
+  "title": "Blood-lymphocyte2.jpg"
+ },
+ "ch18-wbc-7": {
+  "attribution": "\"Blood-monocyte2.jpg\" by Echinaceapallida, CC BY-SA 4.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Echinaceapallida",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-monocyte2.jpg&w=1600",
+  "files": [
+   "figs/id/ch18-wbc-7-q.jpg",
+   "figs/id/ch18-wbc-7-m.png",
+   "figs/id/ch18-wbc-7-a.jpg"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_code": "by-sa",
+  "source_key": "wm-blood-monocyte2",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ABlood-monocyte2.jpg",
+  "title": "Blood-monocyte2.jpg"
+ },
  "ch21-lym-13": {
   "attribution": "\"Figure 21.11 Mucosa-associated Lymphoid Tissue (MALT) Nodule (LM x 40)\" by OpenStax, Anatomy and Physiology 2e (micrograph provided by the Regents of the University of Michigan Medical School, 2012), CC BY 4.0; cropped and framed",
   "creator": "OpenStax, Anatomy and Physiology 2e (micrograph provided by the Regents of the University of Michigan Medical School, 2012)",

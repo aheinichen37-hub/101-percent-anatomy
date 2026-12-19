@@ -1,4 +1,53 @@
 {
+ "ch18-wbc-12": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-platelets2",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch18-wbc-13": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-megakaryocyte-in-bone-marrow",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch18-wbc-3": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-blood-neutrophil1",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch18-wbc-4": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-blood-eosonophil1",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch18-wbc-5": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-blood-basophil2",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch18-wbc-6": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-blood-lymphocyte2",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch18-wbc-7": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-blood-monocyte2",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
  "ch21-lym-13": {
   "kind": "micrograph",
   "license": "by",

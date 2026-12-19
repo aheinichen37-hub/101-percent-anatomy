@@ -234,6 +234,105 @@
    "download": "figs/21.11.jpg (in this repo)",
    "local": true,
    "note": "crop is below the figure's leader lines and labels, so no text or leader is in the picture"
+  },
+  "wm-blood-neutrophil1": {
+   "title": "Blood-neutrophil1.jpg",
+   "creator": "Echinaceapallida",
+   "short_creator": "Echinaceapallida",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "licenses_listed": [
+    "CC BY-SA 4.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3ABlood-neutrophil1.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Blood-neutrophil1.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-neutrophil1.jpg&w=1600"
+  },
+  "wm-blood-eosonophil1": {
+   "title": "Blood-eosonophil1.jpg",
+   "creator": "Echinaceapallida",
+   "short_creator": "Echinaceapallida",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "licenses_listed": [
+    "CC BY-SA 4.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3ABlood-eosonophil1.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Blood-eosonophil1.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-eosonophil1.jpg&w=1600"
+  },
+  "wm-blood-basophil2": {
+   "title": "Blood-basophil2.jpg",
+   "creator": "Echinaceapallida",
+   "short_creator": "Echinaceapallida",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "licenses_listed": [
+    "CC BY-SA 4.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3ABlood-basophil2.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/Blood-basophil2.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-basophil2.jpg&w=1600"
+  },
+  "wm-blood-lymphocyte2": {
+   "title": "Blood-lymphocyte2.jpg",
+   "creator": "Echinaceapallida",
+   "short_creator": "Echinaceapallida",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "licenses_listed": [
+    "CC BY-SA 4.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3ABlood-lymphocyte2.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Blood-lymphocyte2.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-lymphocyte2.jpg&w=1600"
+  },
+  "wm-blood-monocyte2": {
+   "title": "Blood-monocyte2.jpg",
+   "creator": "Echinaceapallida",
+   "short_creator": "Echinaceapallida",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "licenses_listed": [
+    "CC BY-SA 4.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3ABlood-monocyte2.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Blood-monocyte2.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Blood-monocyte2.jpg&w=1600"
+  },
+  "wm-platelets2": {
+   "title": "Platelets2.JPG",
+   "creator": "Dr Graham Beards",
+   "short_creator": "Dr Graham Beards",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "licenses_listed": [
+    "GFDL",
+    "CC BY-SA 4.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3APlatelets2.JPG",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Platelets2.JPG",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Platelets2.JPG&w=1600"
+  },
+  "wm-megakaryocyte-in-bone-marrow": {
+   "title": "Megakaryocyte in bone marrow.jpg",
+   "creator": "Animalculist",
+   "short_creator": "Animalculist",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "licenses_listed": [
+    "CC BY-SA 4.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3AMegakaryocyte_in_bone_marrow.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Megakaryocyte_in_bone_marrow.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Megakaryocyte_in_bone_marrow.jpg&w=1600"
   }
  },
  "cards": {
@@ -743,6 +842,121 @@
     "r": [
      66,
      40
+    ]
+   }
+  },
+  "ch18-wbc-3": {
+   "src": "wm-blood-neutrophil1",
+   "crop": [
+    250,
+    200,
+    1250,
+    1050
+   ],
+   "ring": {
+    "c": [
+     733,
+     613
+    ],
+    "r": 175
+   }
+  },
+  "ch18-wbc-4": {
+   "src": "wm-blood-eosonophil1",
+   "crop": [
+    250,
+    300,
+    1300,
+    1100
+   ],
+   "ring": {
+    "c": [
+     752,
+     693
+    ],
+    "r": 200
+   }
+  },
+  "ch18-wbc-5": {
+   "src": "wm-blood-basophil2",
+   "crop": [
+    300,
+    150,
+    1200,
+    850
+   ],
+   "ring": {
+    "c": [
+     688,
+     488
+    ],
+    "r": 85
+   }
+  },
+  "ch18-wbc-6": {
+   "src": "wm-blood-lymphocyte2",
+   "crop": [
+    150,
+    150,
+    1050,
+    850
+   ],
+   "ring": {
+    "c": [
+     560,
+     490
+    ],
+    "r": 80
+   }
+  },
+  "ch18-wbc-7": {
+   "src": "wm-blood-monocyte2",
+   "crop": [
+    450,
+    250,
+    1350,
+    950
+   ],
+   "ring": {
+    "c": [
+     901,
+     579
+    ],
+    "r": 110
+   }
+  },
+  "ch18-wbc-12": {
+   "src": "wm-platelets2",
+   "crop": [
+    200,
+    0,
+    950,
+    580
+   ],
+   "ring": {
+    "c": [
+     528,
+     165
+    ],
+    "r": 55
+   }
+  },
+  "ch18-wbc-13": {
+   "src": "wm-megakaryocyte-in-bone-marrow",
+   "crop": [
+    250,
+    200,
+    1450,
+    1150
+   ],
+   "ring": {
+    "c": [
+     860,
+     740
+    ],
+    "r": [
+     320,
+     240
     ]
    }
   }
