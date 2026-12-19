@@ -1,0 +1,121 @@
+{
+ "ch4-ct-10": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-26915768737",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-11": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-40885194425",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-12": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-26987100397",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-14": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-26989336477",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-16": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41855666711",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-17": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-26989336737",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-18": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-39978304920",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-19": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41068141944",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-2": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-39977987580",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-20": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41854907371",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-21": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41854907371",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-22": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41854907371",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-3": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41066513194",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-6": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41743649782",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-7": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41743649782",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-8": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-40885194065",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-9": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41743648512",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ }
+}

@@ -286,11 +286,11 @@ def crop_photo(src, crop, pw, ph):
         w = h * asp
     else:
         h = w / asp
+    shrink = min(1.0, src.width / w, src.height / h)      # too big for the source: the largest that fits
+    w, h = w * shrink, h * shrink
     x0, y0 = cx - w / 2, cy - h / 2
     x0 = min(max(0, x0), src.width - w)
     y0 = min(max(0, y0), src.height - h)
-    if w > src.width + 0.5 or h > src.height + 0.5:
-        raise ValueError(f"crop {crop} does not fit the {pw}x{ph} window in a {src.size} source")
     box = (x0, y0, x0 + w, y0 + h)
     photo = src.resize((pw, ph), Image.LANCZOS, box=box)
     k = pw / w
@@ -362,7 +362,7 @@ def place_ring(spec_ring, T, origin):
     return (cx + origin[0], cy + origin[1]), (rx * k, ry * k)
 
 
-def name_tag(art_size, box, name, target):
+def name_tag(art_size, box, name, target, area=None):
     """build_cards.answer_art's plate on the art grid: placed clear of the ring's box, with a
     1-px leader to the ring and a 2x2 dot. Returns an RGBA art-grid overlay."""
     import build_cards as bc
@@ -376,8 +376,11 @@ def name_tag(art_size, box, name, target):
         tw = int(max(font.getlength(l) for l in lines))
         th = line * len(lines) - 2
         pw, ph = tw + 8, th + 8
-        spot = bc.place_plate(W, H, box, pw, ph)
+        ax, ay, aw, ah = area or (0, 0, W, H)      # keep the plate on the photo, off the frame
+        b = (box[0] - ax, box[1] - ay, box[2] - ax, box[3] - ay)
+        spot = bc.place_plate(aw, ah, b, pw, ph)
         if spot:
+            spot = (spot[0] + ax, spot[1] + ay)
             break
     if spot is None:
         spot = (0, 0)
@@ -423,7 +426,8 @@ def build_card(cid, c, spec, names, out):
     def target(px_, py_):            # the point on the ring facing the plate
         ang = math.atan2((py_ - cya) / rya, (px_ - cxa) / rxa)
         return int(round(cxa + (rxa + 1) * math.cos(ang))), int(round(cya + (rya + 1) * math.sin(ang)))
-    tag = name_tag((W // F, H // F), box, names.get(cid, cid), target).resize((W, H), Image.NEAREST)
+    area = (origin[0] // F + 1, origin[1] // F + 1, photo.width // F - 2, photo.height // F - 2)
+    tag = name_tag((W // F, H // F), box, names.get(cid, cid), target, area).resize((W, H), Image.NEAREST)
     a.paste(tag, (0, 0), tag)
     q.save(os.path.join(out, f"{cid}-q.jpg"), quality=95, subsampling=0)
     m.save(os.path.join(out, f"{cid}-m.png"))
