@@ -36,7 +36,7 @@ Cells are held together by junctions. A **tight junction** seals neighbors so no
 
 Epithelium is named by two things. First, layers: **simple epithelium** has one layer, and **stratified epithelium** has several. **Pseudostratified epithelium** is one layer that only looks layered, because the cells are different heights. Second, the shape of the surface cells: **squamous** (flat), **cuboidal** (boxy) or **columnar** (tall).
 
-[picture: grid of the main epithelia side by side: simple squamous, simple cuboidal, simple columnar, pseudostratified columnar with cilia and goblet cells, stratified squamous, transitional, each on its basement membrane and labeled with one place it's found]
+![The main epithelia, each with one place it is found. Adapted from OpenStax Anatomy and Physiology 2e, fig 4.8, CC BY 4.0.](img/ch4-epi-p1.png)
 
 Put the names together and they tell you the job:
 - **Simple squamous epithelium**: thin, for fast exchange. It lines lung air sacs and capillaries. The version lining blood vessels and the heart is called **endothelium**; the version in serous membranes is **mesothelium**.
@@ -66,7 +66,7 @@ The main resident cell is the **fibroblast**, which makes fibers and ground subs
 
 ? The cell that makes connective tissue fibers? | Fibroblast
 
-[picture: areolar tissue under a microscope with collagen, elastic and reticular fibers, a fibroblast, a macrophage, a mast cell and an adipocyte labeled]
+![Areolar connective tissue: its fibers and cells. Adapted from OpenStax Anatomy and Physiology 2e, fig 4.12, CC BY 4.0.](img/ch4-ct-p1.png)
 
 Loose connective tissue:
 - **Areolar tissue**: all three fibers, loosely woven. It cushions organs and lies under epithelia.
@@ -105,7 +105,7 @@ Nervous tissue has two cell types: **neurons** that send signals, and **neurogli
 
 A neuron has three parts. The **cell body** holds the nucleus. **Dendrites** are short branches that carry signals toward the cell body. The **axon** is a single long extension that carries signals away. Where a neuron passes its signal to another cell is a **synapse**. Many axons are wrapped in **myelin**, a fatty insulating layer that makes signals travel much faster.
 
-[picture: a neuron with cell body, dendrites, axon, myelin sheath and synapse labeled, plus small drawings of an astrocyte, an oligodendrocyte, a Schwann cell and a microglial cell]
+![A neuron: cell body, dendrites, axon and the synapse at its end. Adapted from OpenStax Anatomy and Physiology 2e, fig 4.19, CC BY 4.0.](img/ch4-nerv-p1.png)
 
 ? The part of a neuron that carries signals away from the cell body? | Axon
 

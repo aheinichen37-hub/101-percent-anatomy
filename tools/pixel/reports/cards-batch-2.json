@@ -1,0 +1,128 @@
+{
+ "ch1-reg-8": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-reg-9": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-0": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-1": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-10": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-11": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-12": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-2": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-3": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-4": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-5": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-6": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-7": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-8": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch1-ser-9": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch4-ct-0": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch4-ct-1": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch4-ct-24": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ }
+}

@@ -124,7 +124,10 @@ def clean_figure(fig, crop=None, use_cache=True):
     else:
         img = Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")
         rgb = np.ascontiguousarray(np.asarray(img))
-        boxes = ocr_boxes(img) + [tuple(b) for b in opts.get("wipe", [])]
+        boxes = ocr_boxes(img)
+        for kx0, ky0, kx1, ky1 in opts.get("keep_boxes", []):   # OCR misreads of drawing (hand list)
+            boxes = [b for b in boxes if b[2] < kx0 or b[0] > kx1 or b[3] < ky0 or b[1] > ky1]
+        boxes += [tuple(b) for b in opts.get("wipe", [])]
         gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
         leaders = leader_mask(rgb, boxes, opts.get("keep_lines", False))
         for x1, y1, x2, y2 in opts.get("erase_lines", []):

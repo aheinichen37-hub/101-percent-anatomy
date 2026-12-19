@@ -9,7 +9,7 @@ Every cell is wrapped in a **plasma membrane**, a thin barrier that lets some mo
 
 The membrane is built mostly from **phospholipids**. Each has a phosphate head that is **hydrophilic** (water-loving) and two fatty acid tails that are **hydrophobic** (water-fearing). A molecule with both kinds of regions is **amphipathic**. With water on both sides, phospholipids line up in two layers, heads out and tails tucked in the middle. That's the **phospholipid bilayer**. **Cholesterol** sits between the phospholipids and keeps the membrane stable and fluid.
 
-[picture: a section of plasma membrane showing the phospholipid bilayer (heads out, tails in), cholesterol between the lipids, an integral protein crossing the membrane, a peripheral protein on the surface, a channel protein, and glycoproteins forming the glycocalyx on the outside]
+![The plasma membrane and its parts. Based on OpenStax Anatomy and Physiology 2e, figs 3.3 and 3.4, CC BY 4.0.](img/ch3-mem-p1.png)
 
 ? Which part of a phospholipid faces the water? | Hydrophilic
 
@@ -36,7 +36,7 @@ Passive methods:
 
 A **solute** is anything dissolved in a solution. **Tonicity** describes how a solution's solute level affects water movement into a cell. In an **isotonic** solution, solute levels match and there's no net water movement. In a **hypotonic** solution, there's less solute outside, so water rushes in and the cell swells. In a **hypertonic** solution, there's more solute outside, so water leaves and the cell shrinks.
 
-[picture: three red blood cells side by side in hypotonic (swollen), isotonic (normal) and hypertonic (shriveled) solutions, with arrows showing which way water moves]
+![A red blood cell in hypotonic, isotonic and hypertonic solutions. Adapted from OpenStax Anatomy and Physiology 2e, fig 3.8, CC BY 4.0.](img/ch3-tr-p1.png)
 
 ? Water rushes into a cell and it swells. What kind of solution is it sitting in? | Hypotonic
 
@@ -81,7 +81,7 @@ Each organelle has a job. Follow a protein through the factory to see how they c
 
 The **nucleus** holds the DNA and decides which proteins get made. The **nucleolus** inside it builds ribosome parts. **Ribosomes** read the instructions and link amino acids into proteins. Proteins meant for export or for membranes are built on the **rough ER**, which folds them. They move in a **vesicle** to the **Golgi apparatus**, which modifies, sorts and packages them, then ships them out in new vesicles. At the **plasma membrane**, which controls what enters and leaves, those vesicles release their cargo.
 
-[picture: flow diagram of the protein path: nucleus → ribosome on rough ER → vesicle → Golgi apparatus → vesicle → plasma membrane, with each step labeled by its job]
+![The path of a protein made for export, from the nucleus to the plasma membrane. Based on OpenStax Anatomy and Physiology 2e, sections 3.2-3.3.](img/u1-fn-p1.png)
 
 ? The organelle that modifies, sorts and packages proteins? | Golgi apparatus
 
@@ -105,7 +105,7 @@ The **nucleus** is the largest organelle and holds the cell's DNA. It's wrapped 
 
 DNA is very long, so it's packed carefully. It wraps around proteins called **histones**. A stretch of DNA wound around a cluster of eight histones is a **nucleosome**, like a bead on a string. When the cell isn't dividing, DNA stays loosely packed as **chromatin**. Before division, it coils tightly into **chromosomes** you can see under a microscope.
 
-[picture: DNA packaging from small to large: double helix → nucleosomes (DNA around histones) → chromatin fiber → condensed chromosome]
+![DNA packaging from small to large: double helix, nucleosomes, chromatin fiber, chromosome. Based on OpenStax Anatomy and Physiology 2e, fig 3.22, CC BY 4.0.](img/ch3-nuc-p1.png)
 
 ? DNA wrapped around eight histones forms a ___. | Nucleosome
 
@@ -117,7 +117,7 @@ The steps:
 3. Polymerase can only build in one direction. So the **leading strand** is built smoothly toward the fork, while the **lagging strand** is built in short pieces, **Okazaki fragments**, moving away from it.
 4. **DNA ligase** seals the gaps between those fragments.
 
-[picture: a replication fork with helicase opening the strands, DNA polymerase on both sides, the leading strand continuous, the lagging strand as Okazaki fragments, and DNA ligase sealing a gap]
+![A replication fork: helicase, DNA polymerase, the leading strand, the lagging strand in Okazaki fragments and DNA ligase. Based on OpenStax Anatomy and Physiology 2e, fig 3.24 and section 3.3, CC BY 4.0.](img/ch3-nuc-p2.png)
 
 The result is **semiconservative replication**: each new DNA molecule keeps one old strand and one new strand. A copying error that changes the sequence is a **mutation**.
 
@@ -135,7 +135,7 @@ A **gene** is a stretch of DNA with the instructions for one **protein**. Protei
 
 **Translation** happens at a **ribosome** in the cytoplasm. Ribosomes are made of **rRNA** and proteins; their subunits are built in the **nucleolus**. The ribosome reads mRNA three bases at a time. Each three-base unit is a **codon**, and it stands for one amino acid. The **genetic code** is the rulebook that matches codons to amino acids.
 
-[picture: translation at a ribosome: mRNA codons on the bottom, a tRNA with its anticodon pairing to a codon, its amino acid joining the growing polypeptide chain]
+![Translation at a ribosome: tRNA anticodons pair with mRNA codons and the polypeptide chain grows. Based on OpenStax Anatomy and Physiology 2e, fig 3.28, CC BY 4.0.](img/ch3-ps-p1.png)
 
 **tRNA** molecules bring the amino acids. Each tRNA has an **anticodon** that pairs with one codon, so the right amino acid lands in the right place. Translation begins at the **start codon**, AUG, and ends at a **stop codon** (UAA, UAG or UGA). The finished **polypeptide**, a chain of amino acids joined by peptide bonds, folds into a working protein.
 
@@ -186,7 +186,7 @@ A **stem cell** is unspecialized, can keep dividing, and can become other cell t
 - **Oligopotent**: only a few types.
 - **Unipotent**: just one type.
 
-[picture: a branching tree from a totipotent zygote down through pluripotent, multipotent, oligopotent and unipotent cells to finished cell types]
+![Stem cells ranked from totipotent to unipotent. Cells adapted from OpenStax Anatomy and Physiology 2e, fig 3.36, CC BY 4.0.](img/ch3-diff-p1.png)
 
 **Embryonic stem cells** come from the inner cell mass of an early embryo and are pluripotent. **Adult stem cells** live in mature tissues, are multipotent, and replace worn-out cells. A key example is the **hematopoietic stem cell** in red bone marrow, which gives rise to every type of blood cell.
 

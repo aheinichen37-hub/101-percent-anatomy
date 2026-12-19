@@ -131,7 +131,7 @@ Organs in the ventral cavity rub against each other and the body wall every time
 
 Picture pushing your fist into a soft balloon. The part of the balloon touching your fist is like the **visceral layer**, which covers the organ. The outer part is like the **parietal layer**, which lines the cavity wall. Between them is a thin film of **serous fluid** that lets the layers slide.
 
-[picture: fist pushed into a balloon beside a heart in its pericardium; visceral layer, parietal layer and fluid space labeled]
+![A serous membrane: the heart in its pericardium beside a fist pushed into a balloon. Adapted from OpenStax Anatomy and Physiology 2e, fig 1.17, CC BY 4.0.](img/ch1-ser-p1.png)
 
 ? The layer that covers an organ's surface? | Visceral layer
 
