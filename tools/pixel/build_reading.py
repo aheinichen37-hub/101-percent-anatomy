@@ -173,8 +173,11 @@ def build(pid, out_dir, report):
     clean = clean_figure(spec["fig"], spec.get("crop"))
     k = spec.get("scale", 1.0)
     big = Image.fromarray(clean).resize((round(clean.shape[1] * k * F / F), round(clean.shape[0] * k)), Image.LANCZOS)
+    from pixel_cards import load_specs
     small, _ = px.pixelize(big, F, 1, leaders=False, merge=spec.get("merge", 10),
-                           flat_skin=spec["fig"] in PEOPLE)
+                           flat_skin=spec["fig"] in PEOPLE,
+                           dark_v=load_specs("figures").get(spec["fig"], {}).get("dark_v", 0.48),
+                           line_thresh=load_specs("figures").get(spec["fig"], {}).get("line_thresh", 14))
     art = px.to_rgb(small)
     s = (art.shape[1] / rgb.shape[1], art.shape[0] / rgb.shape[0])     # fig px -> art px
 

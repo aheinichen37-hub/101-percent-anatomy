@@ -124,7 +124,13 @@ def clean_figure(fig, crop=None, use_cache=True):
     else:
         img = Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")
         rgb = np.ascontiguousarray(np.asarray(img))
-        boxes = ocr_boxes(img) + [tuple(b) for b in opts.get("wipe", [])]
+        boxes = ocr_boxes(img)
+        # "protect": drawn parts that OCR mistakes for text (hairs, fibres); OCR boxes centred
+        # in one are dropped (hand "wipe" boxes still apply)
+        prot = opts.get("protect", [])
+        boxes = [b for b in boxes if not any(p[0] <= (b[0] + b[2]) / 2 <= p[2] and p[1] <= (b[1] + b[3]) / 2 <= p[3]
+                                             for p in prot)]
+        boxes += [tuple(b) for b in opts.get("wipe", [])]
         gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
         leaders = leader_mask(rgb, boxes, opts.get("keep_lines", False))
         for x1, y1, x2, y2 in opts.get("erase_lines", []):

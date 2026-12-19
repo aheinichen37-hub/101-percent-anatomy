@@ -253,7 +253,7 @@ def place_plate(W, H, box, pw, ph, gap=6):
     return None
 
 
-def answer_art(q_art, mask, name):
+def answer_art(q_art, mask, name, snap=False):
     arr = q_art.copy()
     inner = cv2.erode(mask.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
     rim = mask & ~inner
@@ -268,6 +268,9 @@ def answer_art(q_art, mask, name):
     if len(xs):
         box = (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max()))
         x, y = int(xs.mean()), int(ys.mean())
+        if snap and not mask[y, x]:      # a marker in several pieces: the dot goes on the nearest piece
+            k = int(((xs - x) ** 2 + (ys - y) ** 2).argmin())
+            x, y = int(xs[k]), int(ys[k])
     else:
         x, y = W // 2, H // 2
         box = (x, y, x, y)
@@ -313,6 +316,11 @@ def build(cid, names, rev, out):
     if fig and os.path.exists(os.path.join(REPO, "figs", fig + ".jpg")):
         qa = np.asarray(q)
         M = rs.locate(qa, np.asarray(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")))
+        box = load_specs("locate").get(cid)
+        if M is None and box:      # ORB found no match (strong zoom): the crop box, checked by hand
+            sx = qa.shape[1] / (box[2] - box[0])
+            sy = qa.shape[0] / (box[3] - box[1])
+            M = np.float32([[sx, 0, -box[0] * sx], [0, sy, -box[1] * sy]])
         if M is not None:      # redraw from the label-free figure, in exactly the shipped crop
             cf = clean_figure(fig)
             qa = cv2.warpAffine(cf, M, (qa.shape[1], qa.shape[0]), flags=cv2.INTER_LINEAR,
@@ -324,7 +332,9 @@ def build(cid, names, rev, out):
         q = Image.fromarray(np.ascontiguousarray(qa))
     line_k = locals().get("line_k", 5)
     people = fig in PEOPLE if fig else cid.rsplit("-", 1)[0] in PEOPLE_DECKS
-    small, big = px.pixelize(q, F, F, leaders=leaders, flat_skin=people, line_k=line_k)
+    fo = load_specs("figures").get(fig, {}) if fig else {}
+    small, big = px.pixelize(q, F, F, leaders=leaders, flat_skin=people, line_k=line_k,
+                             dark_v=fo.get("dark_v", 0.48), line_thresh=fo.get("line_thresh", 14))
     q_art = px.to_rgb(small)
     mask, alpha = snap_mask(m)
     mask = mask[:q_art.shape[0], :q_art.shape[1]]
@@ -344,7 +354,8 @@ def build(cid, names, rev, out):
     q_art, ctx = add_context(q_art, fig, locals().get("M"), cid)
     CONTEXT_LOG[cid] = ctx
     big = Image.fromarray(q_art).resize((q_art.shape[1] * F, q_art.shape[0] * F), Image.NEAREST)
-    a_art = answer_art(q_art, mask, names.get(cid, cid))
+    # specs/answer*.json {"<cid>": {"snap": true}}: the leader dot on the marker, not its centre
+    a_art = answer_art(q_art, mask, names.get(cid, cid), snap=load_specs("answer").get(cid, {}).get("snap", False))
     a_new = a_art.resize((a_art.width * F, a_art.height * F), Image.NEAREST)
     W, H = q.size
     pad = lambda im, mode, fill: _pad(im, (W, H), mode, fill)
