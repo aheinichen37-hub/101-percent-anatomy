@@ -1,0 +1,97 @@
+"""Reading pictures for batch 3 (Units 4-5). v1.0.0.
+
+Labeled figure panels: the label-free OpenStax figure (clean.py, hand fixes in
+specs/figures-batch-3.json), pixelated, with spots read from the figure's own leader lines
+(fig px, noted at each spot) or, where marked "drawn", from the drawn structure itself.
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, "concepts"))
+from build_concept import canvas, box, arrow, credit, FONT, INK, GREY, FILL, EDGE, _wrap_all  # noqa
+from batch_2 import fig_art, tag, paste, text, centred, OS  # noqa: E402
+import cv2  # noqa: E402
+import numpy as np  # noqa: E402
+from PIL import Image  # noqa: E402
+import pixelize as px  # noqa: E402
+from clean import clean_figure  # noqa: E402
+
+
+def painted_art(fig, crop, k, paints=(), merge=10):
+    """fig_art with hand colour fixes first: paints = [(poly in fig px or None, hue, sat, val, hex)]
+    (hue in 0-360, sat/val 0-1 windows), for soft figures whose parts share one colour family."""
+    c = clean_figure(fig, crop).copy()
+    hsv = cv2.cvtColor(c, cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
+    h, sv, vv = hsv[..., 0] * 360 / 256, hsv[..., 1] / 255, hsv[..., 2] / 255
+    for poly, hue, sat, val, hx in paints:
+        sel = (h >= hue[0]) & (h <= hue[1]) & (sv >= sat[0]) & (sv <= sat[1]) & (vv >= val[0]) & (vv <= val[1])
+        if poly:
+            m = np.zeros(sel.shape, np.uint8)
+            cv2.fillPoly(m, [np.int32([(x - crop[0], y - crop[1]) for x, y in poly])], 1)
+            sel &= m > 0
+        c[sel] = px.HEX(hx)
+    hh, ww = c.shape[:2]
+    big = Image.fromarray(c).resize((round(ww * k), round(hh * k)), Image.LANCZOS)
+    small, _ = px.pixelize(big, 3, 1, leaders=False, merge=merge, flat_skin=False)
+    art = Image.fromarray(px.to_rgb(small))
+    s = art.width / ww
+    return art, (lambda x, y: (int(round((x - crop[0]) * s)), int(round((y - crop[1]) * s))))
+
+
+# ---------- ch5-acc-p1: a hair follicle in the skin (fig 5.11) ----------------------------------
+
+def hair_follicle():
+    crop = (0, 10, 410, 677)
+    art, f2a = fig_art("5.11", crop, 1.5)
+    m = 92
+    W, H = art.width + 2 * m, art.height + 30
+    im, d = canvas(W, H)
+    P = paste(im, art, m, 4)
+    S = lambda x, y: P(f2a(x, y))
+    # spots: far ends of fig 5.11's leaders, except the hair root (drawn: the hair inside the
+    # follicle, below the skin, as the reading defines it)
+    tag(d, "hair shaft", W - m + 6, 140, S(238, 255), "R", width=84)
+    tag(d, "sebaceous gland", W - m + 6, 205, S(345, 358), "R", width=84)
+    tag(d, "hair root", W - m + 6, 260, S(284, 440), "R", width=84)
+    tag(d, "hair papilla", W - m + 6, 318, S(308, 627), "R", width=84)
+    tag(d, "arrector pili muscle", m - 6, 200, S(178, 433), "L", width=84)
+    tag(d, "hair bulb", m - 6, 280, S(262, 605), "L", width=84)
+    y = art.height + 10
+    text(d, 4, y, "hair layers, inside out: medulla, cortex, cuticle", GREY)
+    text(d, 4, y + 9, "(fig 5.11 brackets them on the shaft)", GREY)
+    return credit(im, d, OS.format("5.11"))
+
+
+# ---------- ch5-acc-p2: a fingernail from above and in side section (fig 5.13) -----------------
+
+def nail():
+    skin = (None, (8, 45), (0.25, 0.75), (0.25, 0.5), "#8a5a3c")       # dark skin: not outline
+    nail_poly = [(180, 130), (247, 130), (250, 140), (249, 215), (243, 229), (230, 235), (195, 235),
+                 (183, 228), (178, 215), (179, 140)]                  # the nail as drawn (top view)
+    lun_poly = [(184, 212), (200, 205), (232, 205), (247, 212), (245, 226), (232, 232), (196, 232), (185, 226)]
+    top, t2a = painted_art("5.13", (150, 100, 285, 350), 1.5,
+                           [(nail_poly, (0, 360), (0, 1), (0.55, 1), "#e3a0a4"),
+                            (lun_poly, (0, 360), (0, 1), (0.55, 1), "#f3c6c4"), skin])
+    side, s2a = painted_art("5.13", (630, 160, 940, 320), 1.8, [skin])
+    m, gap = 70, 20
+    W = m + top.width + gap + side.width + 70
+    H = max(top.height, side.height + 60) + 22
+    im, d = canvas(W, H)
+    T = paste(im, top, m, 16)
+    sx = m + top.width + gap
+    Sd = paste(im, side, sx, 60)
+    centred(d, m + top.width // 2, 6, "from above", GREY)
+    centred(d, sx + side.width // 2, 6, "side section", GREY)
+    # spots: far ends of fig 5.13's leaders ("nail body" on the top view is the figure's "Nail")
+    tag(d, "nail body", m - 6, 50, T(t2a(212, 152)), "L", width=62)
+    tag(d, "lunula", m - 6, 110, T(t2a(212, 206)), "L", width=62)
+    tag(d, "eponychium", m - 6, 140, T(t2a(212, 228)), "L", width=62)
+    tag(d, "eponychium", sx + 70, 26, Sd(s2a(791, 188)), "R", width=70)
+    tag(d, "lunula", sx + 150, 26, Sd(s2a(828, 190)), "R", width=70)
+    tag(d, "nail body", sx + side.width + 4, 44, Sd(s2a(860, 193)), "R", width=60)
+    return credit(im, d, OS.format("5.13"))
+
+
+BUILDERS = {"ch5-acc-p1": hair_follicle, "ch5-acc-p2": nail}

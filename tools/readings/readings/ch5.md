@@ -68,13 +68,13 @@ Hair grows from a **hair follicle**, which reaches from the epidermis down into 
 
 A tiny smooth muscle, the **arrector pili**, attaches to each follicle. When it contracts, the hair stands up: goosebumps.
 
-[picture: a hair follicle in the skin with hair shaft, hair root, hair bulb, hair papilla, arrector pili muscle and sebaceous gland labeled, plus an inset cross-section of the hair showing medulla, cortex and cuticle]
+![A hair follicle in the skin. Adapted from OpenStax Anatomy and Physiology 2e, fig 5.11, CC BY 4.0.](img/ch5-acc-p1.png)
 
 ? The muscle that makes hair stand up? | Arrector pili
 
 Nails are dead, packed keratinocytes. The visible **nail body** rests on the **nail bed**. New nail cells are made at the **nail matrix**, at the base. The white crescent there is the **lunula**. The fold of skin at the base is the **eponychium**, which most people call the cuticle.
 
-[picture: a fingertip nail from above and in side section, with nail body, nail bed, nail matrix, lunula and eponychium labeled]
+![A fingernail from above and in side section. Adapted from OpenStax Anatomy and Physiology 2e, fig 5.13, CC BY 4.0.](img/ch5-acc-p2.png)
 
 ? Where new nail cells are made? | Nail matrix
 
