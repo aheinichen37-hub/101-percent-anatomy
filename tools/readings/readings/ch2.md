@@ -11,7 +11,7 @@ An **element** is a pure substance that can't be broken into anything simpler by
 
 The smallest piece of an element that still acts like that element is an **atom**. Its center, the nucleus, holds positively charged **protons** and uncharged **neutrons**. Negatively charged **electrons** move around the nucleus.
 
-[picture: a simple atom with the nucleus (protons and neutrons) in the middle and electrons in two shells; label proton, neutron, electron, electron shell, valence shell]
+![A carbon atom: protons and neutrons in the nucleus, electrons in two shells. Based on OpenStax Anatomy and Physiology 2e, figs 2.3 and 2.7, CC BY 4.0.](img/ch2-atom-p1.png)
 
 The **atomic number** is the number of protons, and it decides which element an atom is. The **mass number** is protons plus neutrons. Atoms of the same element can carry different numbers of neutrons; these versions are **isotopes**. A **radioactive isotope** is unstable and gives off particles or energy as it breaks down. Its **half-life** is the time it takes for half of a sample to decay, which matters for medical scans and treatments.
 
@@ -33,7 +33,7 @@ Some atoms give away or take electrons. An atom that has gained or lost electron
 
 Other atoms share electrons instead. That shared pair is a **covalent bond**. If the electrons are shared evenly, it's a **nonpolar covalent bond**. If one atom pulls harder, the sharing is uneven and each end gets a slight charge: a **polar covalent bond**. Water is the classic example: oxygen pulls the electrons closer, so it's slightly negative and the hydrogens are slightly positive.
 
-[picture: a water molecule with partial charges (oxygen slightly negative, hydrogens slightly positive) and a dotted hydrogen bond to a neighboring water molecule]
+![Water molecules: polar covalent bonds inside each molecule, a hydrogen bond between them. Based on OpenStax Anatomy and Physiology 2e, figs 2.10 and 2.11, CC BY 4.0.](img/ch2-bond-p1.png)
 
 Those slight charges let molecules attract each other. A **hydrogen bond** is a weak pull between a slightly positive hydrogen and a slightly negative atom like oxygen. Each one is weak, but many together hold water together and keep proteins and DNA in shape.
 
@@ -52,7 +52,7 @@ There are three basic patterns:
 - A **decomposition reaction** breaks something larger apart: AB → A + B. Digesting food is decomposition.
 - An **exchange reaction** swaps parts: AB + CD → AD + BC.
 
-[picture: three rows of simple shapes showing synthesis (A + B joining), decomposition (AB splitting) and exchange (partners swapping)]
+![Synthesis, decomposition and exchange reactions. Based on OpenStax Anatomy and Physiology 2e, section 2.3.](img/ch2-rxn-p1.png)
 
 ? AB → A + B is what type of reaction? | Decomposition reaction
 
@@ -80,7 +80,7 @@ A **salt** breaks into ions other than H+ and OH- when dissolved. An **acid** re
 
 **pH** measures hydrogen ion concentration on a scale from 0 to 14. A pH of **7** is neutral, like pure water. Lower is more acidic; higher is more basic. Each step is a tenfold change. Blood stays near pH 7.4, and **buffers** help keep it there by soaking up extra acid or base.
 
-[picture: pH scale from 0 to 14 with neutral 7 marked, acidic and basic ends labeled, and a few body examples placed on it (stomach acid, blood at 7.4)]
+![The pH scale, with examples. Based on OpenStax Anatomy and Physiology 2e, fig 2.17, CC BY 4.0.](img/ch2-inorg-p1.png)
 
 ? Breaking a molecule apart by adding water? | Hydrolysis
 ? A solution that resists big pH changes? | Buffer
@@ -96,7 +96,7 @@ An **organic compound** contains carbon bonded to hydrogen. The body builds four
 
 **Lipids** are mostly nonpolar, so they don't dissolve in water. A **triglyceride**, the main stored fat, is one **glycerol** backbone with three **fatty acids** attached. A **saturated fatty acid** has only single bonds, so its chain is straight and packs tightly (solid at room temperature, like butter). An **unsaturated fatty acid** has double bonds that kink the chain (liquid oils). A **phospholipid** has two fatty acid tails and a phosphate head; it forms cell membranes. A **steroid** is built from four carbon rings, like cholesterol. A **prostaglandin** is a lipid signal involved in inflammation and pain.
 
-[picture: side-by-side small diagrams of a triglyceride (glycerol plus three fatty acid tails, one kinked), a phospholipid (head plus two tails) and a steroid (four rings)]
+![Three lipids: a triglyceride, a phospholipid and a steroid. Based on OpenStax Anatomy and Physiology 2e, figs 2.21, 2.23 and 3.2, CC BY 4.0.](img/ch2-org-p1.png)
 
 **Proteins** are chains of **amino acids**, linked by **peptide bonds** and folded into a precise shape. Shape is everything: heat or a pH change can unfold a protein, a process called **denaturation**, and it stops working. Enzymes are proteins. The molecule an enzyme works on is its **substrate**, which fits into the enzyme's **active site**. Many enzymes also need a **cofactor**, such as a mineral or vitamin, to work.
 

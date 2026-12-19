@@ -9,7 +9,7 @@ Every cell is wrapped in a **plasma membrane**, a thin barrier that lets some mo
 
 The membrane is built mostly from **phospholipids**. Each has a phosphate head that is **hydrophilic** (water-loving) and two fatty acid tails that are **hydrophobic** (water-fearing). A molecule with both kinds of regions is **amphipathic**. With water on both sides, phospholipids line up in two layers, heads out and tails tucked in the middle. That's the **phospholipid bilayer**. **Cholesterol** sits between the phospholipids and keeps the membrane stable and fluid.
 
-[picture: a section of plasma membrane showing the phospholipid bilayer (heads out, tails in), cholesterol between the lipids, an integral protein crossing the membrane, a peripheral protein on the surface, a channel protein, and glycoproteins forming the glycocalyx on the outside]
+![The plasma membrane and its parts. Based on OpenStax Anatomy and Physiology 2e, figs 3.3 and 3.4, CC BY 4.0.](img/ch3-mem-p1.png)
 
 ? Which part of a phospholipid faces the water? | Hydrophilic
 

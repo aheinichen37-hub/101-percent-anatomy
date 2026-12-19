@@ -1,0 +1,426 @@
+"""Reading pictures for batch 2 (Units 1-4): labeled figure panels and idea pictures. v1.0.0.
+
+Figure panels come from the same label-free OpenStax figures as the cards (clean.py), pixelated
+with pixelize.py; label spots are read from the figure's own leader lines (fig px, noted at each
+spot) or, where the figure draws the structure without a leader, from the structure itself
+(noted "drawn"). Idea pictures (reaction shapes, pH scale, flow and tree diagrams) are drawn on
+the pixel grid; their facts follow OpenStax A&P 2e and the reading text.
+"""
+import os
+import sys
+
+import numpy as np
+from PIL import Image
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, HERE)
+from build_concept import canvas, box, arrow, credit, icon, FONT, BIG, INK, GREY, FILL, EDGE, _wrap_all  # noqa
+import pixelize as px  # noqa: E402
+from clean import clean_figure  # noqa: E402
+
+F = 3
+OS = "Adapted from OpenStax Anatomy and Physiology 2e, fig {}, CC BY 4.0"
+
+
+# ---------- helpers ----------------------------------------------------------------------------
+
+def fig_art(fig, crop, k, people=False, merge=10):
+    """Label-free figure crop pixelated; art px per fig px is k / 3. Returns (art, to_art)."""
+    clean = clean_figure(fig, crop)
+    h, w = clean.shape[:2]
+    big = Image.fromarray(clean).resize((round(w * k), round(h * k)), Image.LANCZOS)
+    small, _ = px.pixelize(big, F, 1, leaders=False, merge=merge, flat_skin=people)
+    art = Image.fromarray(px.to_rgb(small))
+    s = art.width / w
+    return art, (lambda x, y: (int(round((x - crop[0]) * s)), int(round((y - crop[1]) * s))))
+
+
+def text(d, x, y, t, colour=INK, font=FONT):
+    d.text((x, y - 3), t.upper(), font=font, fill=colour)
+
+
+def tag(d, t, x, y, spot, side, width=80):
+    """Label text at (x, y) (y = top of the caps) with a 1-px leader to spot and a 2x2 dot.
+    side 'L': text ends at x (leader leaves its right end); 'R': text starts at x."""
+    lines = _wrap_all(t, width)
+    for i, l in enumerate(lines):
+        tw = FONT.getlength(l)
+        text(d, x - tw if side == "L" else x, y + 7 * i, l)
+    ly = y + 2
+    lx = x + 2 if side == "L" else x - 3
+    d.line((lx, ly, spot[0], spot[1]), fill=INK, width=1)
+    d.rectangle((spot[0] - 1, spot[1] - 1, spot[0], spot[1]), fill=INK)
+    return 7 * len(lines)
+
+
+def paste(im, art, x, y):
+    im.paste(art, (x, y))
+    return lambda p: (p[0] + x, p[1] + y)
+
+
+def centred(d, cx, y, t, colour=INK, font=FONT):
+    d.text((cx - font.getlength(t.upper()) // 2, y - 3 if font is FONT else y - 7), t.upper(), font=font, fill=colour)
+
+
+# ---------- ch1-ser-p1: fist in a balloon beside the heart in its pericardium (fig 1.17) -------
+
+def ser_balloon():
+    k = 1.5
+    heart, h2a = fig_art("1.17", (0, 0, 300, 389), k)
+    ball, b2a = fig_art("1.17", (440, 0, 784, 389), k, people=True)
+    gap = 116
+    W = heart.width + gap + ball.width + 8
+    H = max(heart.height, ball.height) + 16
+    im, d = canvas(W, H)
+    hp = paste(im, heart, 4, 12)
+    bp = paste(im, ball, 4 + heart.width + gap, 12)
+    centred(d, 4 + heart.width // 2, 4, "heart in its pericardium", GREY)
+    centred(d, 4 + heart.width + gap + ball.width // 2, 4, "fist in a balloon", GREY)
+    xl = 4 + heart.width + 20                     # heart labels, leaders run left
+    # spots from fig 1.17's own leader ends
+    tag(d, "visceral layer", xl, 60, hp(h2a(228, 152)), "R")
+    tag(d, "fluid space", xl, 84, hp(h2a(258, 182)), "R")
+    tag(d, "parietal layer", xl, 108, hp(h2a(269, 207)), "R")
+    xr = 4 + heart.width + gap - 8                # balloon labels, leaders run right
+    tag(d, "air space", xr, 140, bp(b2a(467, 258)), "L")
+    tag(d, "balloon", xr, 168, bp(b2a(479, 312)), "L")
+    return credit(im, d, OS.format("1.17"))
+
+
+
+# ---------- ch2-atom-p1: a carbon atom, two shells (model as in fig 2.7b) -----------------------
+
+def ball(d, cx, cy, r, fam, sign=None):
+    dark, mid, light = (px.HEX(c) for c in px.FAMILIES[fam])
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=mid, outline=INK)
+    if sign:
+        d.line((cx - 1, cy, cx + 1, cy), fill=px.BG)
+        if sign == "+":
+            d.line((cx, cy - 1, cx, cy + 1), fill=px.BG)
+
+
+def ring(d, cx, cy, r, colour=GREY):
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=colour)
+
+
+def atom():
+    W, H = 330, 176
+    im, d = canvas(W, H)
+    cx, cy, r1, r2 = 96, 90, 40, 72
+    ring(d, cx, cy, r1)
+    ring(d, cx, cy, r2)
+    # nucleus of carbon-12: 6 protons (+) and 6 neutrons, packed
+    pts = [(0, 0), (8, 0), (-8, 0), (4, 7), (-4, 7), (4, -7), (-4, -7), (12, 7), (-12, -7), (0, 14), (0, -14), (12, -7)]
+    kinds = ["p", "n", "n", "p", "n", "n", "p", "p", "n", "p", "n", "p"]
+    order = sorted(range(12), key=lambda i: pts[i][1])
+    for i in order:
+        x, y = pts[i]
+        if kinds[i] == "p":
+            ball(d, cx + x, cy + y, 4, "red", "+")
+        else:
+            ball(d, cx + x, cy + y, 4, "yellow")
+    # 2 electrons in the first shell, 4 in the valence shell (fig 2.7b places them like this)
+    import math
+    for a in (90, 270):
+        ball(d, cx + round(r1 * math.cos(math.radians(a))), cy - round(r1 * math.sin(math.radians(a))), 5, "blue", "-")
+    for a in (45, 135, 225, 315):
+        ball(d, cx + round(r2 * math.cos(math.radians(a))), cy - round(r2 * math.sin(math.radians(a))), 5, "blue", "-")
+    xl = 196
+    tag(d, "proton (+)", xl, 64, (cx + 13, cy - 8), "R")
+    tag(d, "neutron (no charge)", xl, 80, (cx + 9, cy + 1), "R", width=130)
+    tag(d, "electron (-)", xl, 30, (cx + round(r2 * 0.707) + 3, cy - round(r2 * 0.707)), "R")
+    tag(d, "electron shell (first)", xl, 104, (cx + r1, cy + 4), "R", width=130)
+    tag(d, "valence shell (outer)", xl, 132, (cx + r2, cy + 10), "R", width=130)
+    centred(d, cx, 4, "carbon atom", GREY)
+    d.text((xl, 6 - 3), "6 PROTONS, 6 NEUTRONS", font=FONT, fill=GREY)
+    d.text((xl, 14 - 3), "6 ELECTRONS: 2 + 4", font=FONT, fill=GREY)
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, figs 2.3 and 2.7 (atom models), CC BY 4.0")
+
+
+# ---------- ch2-bond-p1: water molecules and a hydrogen bond (layout of fig 2.11) ---------------
+
+def dashed(d, a, b, on=2, off=2, width=1):
+    import math
+    L = math.hypot(b[0] - a[0], b[1] - a[1])
+    n = int(L // (on + off)) + 1
+    for i in range(n):
+        t0, t1 = i * (on + off) / L, min(1, (i * (on + off) + on) / L)
+        p0 = (a[0] + (b[0] - a[0]) * t0, a[1] + (b[1] - a[1]) * t0)
+        p1 = (a[0] + (b[0] - a[0]) * t1, a[1] + (b[1] - a[1]) * t1)
+        d.line((p0, p1), fill=INK, width=width)
+
+
+def water():
+    s, ox, oy = 0.5, 92, 14
+    P = lambda x, y: (int(ox + x * s), int(oy + y * s))
+    mols = [((116, 60), (42, 133), (190, 133)), ((415, 60), (342, 133), (490, 133)), ((265, 210), (190, 287), (340, 287))]
+    W, H = 92 + 266 + 96, 14 + 160 + 8
+    im, d = canvas(W, H)
+    # bonds first, atoms on top (fig 2.11: solid covalent bonds, dashed hydrogen bonds)
+    for o, h1, h2 in mols:
+        for h in (h1, h2):
+            d.line((P(*o), P(*h)), fill=INK, width=2)
+    for a, b in (((190, 133), (265, 210)), ((342, 133), (265, 210))):
+        dashed(d, P(*a), P(*b), 2, 2, 2)
+    for o, h1, h2 in mols:
+        for h in (h1, h2):
+            x, y = P(*h)
+            d.ellipse((x - 11, y - 11, x + 11, y + 11), fill=px.HEX("#efe9dc"), outline=INK)
+            d.text((x - 2, y - 5), "H", font=FONT, fill=INK)
+        x, y = P(*o)
+        d.ellipse((x - 20, y - 20, x + 20, y + 20), fill=px.HEX("#ef6a62"), outline=INK)
+        d.text((x - 2, y - 5), "O", font=FONT, fill=INK)
+    # spots: the hydrogen bond from fig 2.11's own leader; bonds and atoms as drawn
+    tag(d, "covalent bond", 84, 60, P(79, 96), "L", width=80)
+    tag(d, "hydrogen bond", 84, 96, P(214, 166), "L", width=80)
+    tag(d, "oxygen: slightly negative", 84, 30, P(84, 46), "L", width=80)
+    tag(d, "hydrogen: slightly positive", W - 92, 92, P(505, 133), "R", width=88)
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, figs 2.10 and 2.11 (water molecules), CC BY 4.0")
+
+
+# ---------- ch2-rxn-p1: synthesis, decomposition, exchange (OpenStax 2.3, reading text) --------
+
+RX = {"A": "red", "B": "blue", "C": "green", "D": "yellow"}
+
+
+def piece(d, x, cy, name):
+    """One reactant letter as a ball; returns the x after it."""
+    fam = RX[name]
+    dark, mid, light = (px.HEX(c) for c in px.FAMILIES[fam])
+    d.ellipse((x, cy - 8, x + 16, cy + 8), fill=light, outline=INK)
+    d.text((x + 6, cy - 5), name, font=FONT, fill=INK)
+    return x + 16
+
+
+def mol(d, x, cy, names):
+    """Bonded letters: balls joined by a short bond bar."""
+    for i, n in enumerate(names):
+        if i:
+            d.line((x, cy, x + 4, cy), fill=INK, width=2)
+            x += 4
+        x = piece(d, x, cy, n)
+    return x
+
+
+def plus(d, x, cy):
+    d.text((x + 3, cy - 5), "+", font=FONT, fill=INK)
+    return x + 12
+
+
+def yields(d, x, cy):
+    arrow(d, [(x + 3, cy), (x + 21, cy)])
+    return x + 26
+
+
+def reactions():
+    W, H = 316, 120
+    im, d = canvas(W, H)
+    rows = [("synthesis", [["A"], "+", ["B"], ">", ["A", "B"]], "small pieces join"),
+            ("decomposition", [["A", "B"], ">", ["A"], "+", ["B"]], "one splits in two"),
+            ("exchange", [["A", "B"], "+", ["C", "D"], ">", ["A", "D"], "+", ["B", "C"]], "partners swap")]
+    for i, (name, seq, note) in enumerate(rows):
+        y = 8 + i * 38
+        text(d, 4, y, name, EDGE["purple"])
+        text(d, 4, y + 9, note, GREY)
+        x, cy = 104, y + 6
+        for t in seq:
+            x = plus(d, x, cy) if t == "+" else yields(d, x, cy) if t == ">" else mol(d, x, cy, t) + 2
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, section 2.3 (types of chemical reactions)")
+
+
+# ---------- ch2-inorg-p1: the pH scale, with the examples of fig 2.17 ---------------------------
+
+def ph_scale():
+    W, H = 340, 146
+    im, d = canvas(W, H)
+    x0, u, yb = 25, 20, 72                     # pH 0 at x0, 20 art px per pH unit, bar top
+    X = lambda p: int(x0 + p * u)
+    Y, Pp = px.FAMILIES["yellow"], px.FAMILIES["purple"]
+    bands = [(0, 2.5, Y[0]), (2.5, 5, Y[1]), (5, 6.5, Y[2]), (6.5, 7.5, "#fbf7ef"),
+             (7.5, 9, Pp[2]), (9, 11.5, Pp[1]), (11.5, 14, Pp[0])]
+    for a, b, c in bands:
+        d.rectangle((X(a), yb, X(b), yb + 12), fill=px.HEX(c))
+    d.rectangle((X(0), yb, X(14), yb + 12), outline=INK)
+    for p in range(15):
+        d.line((X(p), yb + 12, X(p), yb + 15), fill=INK)
+        t = str(p)
+        d.text((X(p) - FONT.getlength(t) // 2, yb + 18 - 3), t, font=FONT, fill=INK)
+    d.line((X(7), yb - 6, X(7), yb + 15), fill=INK)
+    centred(d, X(7), yb - 16, "neutral", INK)
+    text(d, X(0), yb + 30, "< more acidic", EDGE["cream"])
+    t = "more basic >"
+    text(d, X(14) - int(FONT.getlength(t.upper())), yb + 30, t, EDGE["purple"])
+
+    def ex(p, t, y, side, col=INK, below=False):
+        tw = int(FONT.getlength(t.upper()))
+        tx = X(p) + 3 if side == "R" else X(p) - 3 - tw
+        d.text((tx, y - 3), t.upper(), font=FONT, fill=col)
+        if below:
+            d.line((X(p), yb + 13, X(p), y + 2), fill=col)
+        else:
+            d.line((X(p), y, X(p), yb - 1), fill=col)
+    # examples and values as in fig 2.17; body fluids in red, below the bar
+    ex(2, "lemon juice, vinegar", 6, "R")
+    ex(13.5, "bleach", 6, "L")
+    ex(5, "black coffee", 22, "R")
+    ex(9.5, "baking soda", 22, "R")
+    ex(6.45, "urine, saliva 6.3-6.6", yb + 44, "L", EDGE["red"], True)
+    ex(7.4, "blood 7.4", yb + 44, "R", EDGE["red"], True)
+    d.text((4, yb + 58 - 3), "EACH STEP IS A TENFOLD CHANGE IN H+", font=FONT, fill=GREY)
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, fig 2.17 (the pH scale), CC BY 4.0")
+
+
+# ---------- ch2-org-p1: three lipids side by side (shapes as in figs 2.21, 2.23 and 3.2) ------
+
+def tail(d, pts, w=4):
+    """A fatty acid tail: a cream band (1-px outline) with a zigzag carbon chain along pts."""
+    import math
+    cream = px.HEX(px.FAMILIES["cream"][2])
+
+    def band(a, b, hw, ea, eb):
+        L = math.hypot(b[0] - a[0], b[1] - a[1])
+        ux, uy = (b[0] - a[0]) / L, (b[1] - a[1]) / L
+        nx, ny = -uy, ux
+        a2 = (a[0] - ux * ea, a[1] - uy * ea)
+        b2 = (b[0] + ux * eb, b[1] + uy * eb)
+        return [(a2[0] + nx * hw, a2[1] + ny * hw), (b2[0] + nx * hw, b2[1] + ny * hw),
+                (b2[0] - nx * hw, b2[1] - ny * hw), (a2[0] - nx * hw, a2[1] - ny * hw)]
+    segs = list(zip(pts, pts[1:]))
+    n = len(segs)
+    for i, (a, b) in enumerate(segs):            # outline: joints overlap, a cap at the free end
+        d.polygon(band(a, b, w + 1, 0, 1 if i == n - 1 else 0), fill=INK)
+    for j in pts[1:-1]:
+        d.ellipse((j[0] - w - 1, j[1] - w - 1, j[0] + w + 1, j[1] + w + 1), fill=INK)
+    for i, (a, b) in enumerate(segs):
+        d.polygon(band(a, b, w, 0, 0), fill=cream)
+    for j in pts[1:-1]:
+        d.ellipse((j[0] - w, j[1] - w, j[0] + w, j[1] + w), fill=cream)
+    for a, b in segs:
+        L = math.hypot(b[0] - a[0], b[1] - a[1])
+        ux, uy = (b[0] - a[0]) / L, (b[1] - a[1]) / L
+        nx, ny = -uy, ux
+        zz = [(a[0] + ux * t + nx * (2 if i % 2 else -2), a[1] + uy * t + ny * (2 if i % 2 else -2))
+              for i, t in enumerate(range(2, int(L) - 1, 4))]
+        if len(zz) > 1:
+            d.line(zz, fill=EDGE["cream"], width=1)
+
+
+def hexagon(cx, cy, r):
+    import math
+    return [(cx + r * math.cos(math.radians(30 + 60 * k)), cy + r * math.sin(math.radians(30 + 60 * k))) for k in range(6)]
+
+
+def steroid_rings(d, x, y, r=11):
+    import math
+    fill = px.HEX(px.FAMILIES["cream"][2])
+    h = math.sqrt(3) * r
+    A, B = (x, y), (x + h, y)
+    C = (B[0] + h / 2, B[1] - 1.5 * r)
+    for c in (A, B, C):
+        d.polygon(hexagon(*c, r), fill=fill, outline=INK)
+    # ring D: a 5-membered ring on ring C's right edge
+    p1, p2 = (C[0] + h / 2, C[1] - r / 2), (C[0] + h / 2, C[1] + r / 2)
+    a = r / (2 * math.tan(math.radians(36)))
+    R = r / (2 * math.sin(math.radians(36)))
+    cx, cy = p1[0] + a, (p1[1] + p2[1]) / 2
+    pent = [(cx + R * math.cos(math.radians(180 + 36 + 72 * k)), cy + R * math.sin(math.radians(180 + 36 + 72 * k))) for k in range(5)]
+    d.polygon(pent, fill=fill, outline=INK)
+    return A, B, C, (cx, cy)
+
+
+def lipids():
+    W, H = 360, 150
+    im, d = canvas(W, H)
+    # triglyceride: glycerol backbone + three fatty acids, the bottom one unsaturated (kinked)
+    gx, gy = 10, 30
+    d.rectangle((gx, gy, gx + 14, gy + 60), fill=px.HEX(px.FAMILIES["rim"][2]), outline=INK)
+    for i, ty in enumerate((gy + 10, gy + 30, gy + 50)):
+        pts = [(gx + 15, ty), (gx + 90, ty)] if i < 2 else [(gx + 15, ty), (gx + 52, ty), (gx + 86, ty + 18)]
+        tail(d, pts)
+    centred(d, 55, 8, "triglyceride", EDGE["purple"])
+    text(d, 4, 104, "glycerol +", INK)
+    text(d, 4, 113, "3 fatty acids", INK)
+    tag(d, "kink", 106, 76, (gx + 64, gy + 57), "R", width=40)
+    # phospholipid: phosphate head + two fatty acid tails, one kinked (fig 3.2)
+    hx, hy = 168, 46
+    d.ellipse((hx - 13, hy - 13, hx + 13, hy + 13), fill=px.HEX(px.FAMILIES["red"][2]), outline=INK)
+    tail(d, [(hx - 6, hy + 13), (hx - 6, hy + 78)])
+    tail(d, [(hx + 6, hy + 13), (hx + 6, hy + 44), (hx + 18, hy + 74)])
+    centred(d, hx, 8, "phospholipid", EDGE["purple"])
+    tag(d, "phosphate head", hx + 30, 28, (hx + 12, hy - 4), "R", width=60)
+    tag(d, "2 fatty acid tails", hx + 30, 76, (hx + 15, hy + 62), "R", width=60)
+    # steroid: four fused carbon rings (cholesterol, fig 2.23)
+    A, B, C, D = steroid_rings(d, 266, 66)
+    centred(d, 300, 8, "steroid", EDGE["purple"])
+    text(d, 256, 104, "4 fused rings", INK)
+    text(d, 256, 113, "(cholesterol)", INK)
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, figs 2.21, 2.23 and 3.2 (lipids), CC BY 4.0")
+
+
+# ---------- ch3-mem-p1: the plasma membrane (parts and layout as in figs 3.3 and 3.4) ----------
+
+def membrane():
+    W, H = 400, 176
+    im, d = canvas(W, H)
+    x0, x1 = 70, 330                 # membrane strip
+    yo, yi = 62, 112                 # outer and inner head rows (centres)
+    red = [px.HEX(c) for c in px.FAMILIES["red"]]
+    blue = [px.HEX(c) for c in px.FAMILIES["blue"]]
+    yel = [px.HEX(c) for c in px.FAMILIES["yellow"]]
+    tailc = px.HEX(px.FAMILIES["bone"][0])
+    proteins = {"glyco": (86, 104), "integral": (150, 172), "channel": (262, 296)}
+    busy = lambda x: any(a - 3 <= x <= b + 3 for a, b in proteins.values()) or 206 <= x <= 214
+
+    # phospholipids: heads out, two tails each pointing in (fig 3.3)
+    for x in range(x0, x1, 7):
+        if busy(x):
+            continue
+        for y, sgn in ((yo, 1), (yi, -1)):
+            d.line((x - 1, y + sgn * 3, x - 1, y + sgn * 21), fill=tailc)
+            d.line((x + 1, y + sgn * 3, x + 1, y + sgn * 21), fill=tailc)
+            d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=red[1], outline=INK)
+    # cholesterol between the tails of the outer layer (yellow rings, fig 3.4)
+    for cy in (72, 80):
+        d.rectangle((207, cy, 213, cy + 6), fill=yel[2], outline=INK)
+
+    def protein(a, b, top, bot, pore=False):
+        d.rounded_rectangle((a, top, b, bot), radius=5, fill=blue[2], outline=INK)
+        if pore:
+            m = (a + b) // 2
+            d.rectangle((m - 2, top, m + 2, bot), fill=px.BG)
+            d.line((m - 3, top + 1, m - 3, bot - 1), fill=INK)
+            d.line((m + 3, top + 1, m + 3, bot - 1), fill=INK)
+    a, b = proteins["glyco"]
+    protein(a, b, yo - 8, yi + 6)
+    # its carbohydrate chain: a branched string of small beads on the outside (fig 3.4)
+    chain = [(95, 50), (95, 44), (95, 38), (95, 32), (90, 27), (85, 23), (100, 27), (105, 23), (110, 19)]
+    for (xa, ya), (xb, yb) in zip(chain[:4], chain[1:5]):
+        d.line((xa, ya, xb, yb), fill=INK)
+    d.line((95, 32, 100, 27), fill=INK)
+    d.line((100, 27, 110, 19), fill=INK)
+    for cx, cy in chain:
+        d.ellipse((cx - 2, cy - 2, cx + 2, cy + 2), fill=blue[1], outline=INK)
+    protein(*proteins["integral"], yo - 6, yi + 8)
+    protein(*proteins["channel"], yo - 6, yi + 8, pore=True)
+    # peripheral protein: on the inner surface, not crossing the bilayer
+    d.rounded_rectangle((116, yi + 2, 140, yi + 18), radius=6, fill=blue[2], outline=INK)
+
+    text(d, x0, 6, "extracellular fluid", GREY)
+    text(d, x0, H - 12, "cytoplasm", GREY)
+    ox = 28                           # room for the left labels
+    im2, d = canvas(W + ox, H)
+    im2.paste(im, (ox, 0))
+    im = im2
+    S = lambda x, y: (x + ox, y)
+    # labels (spots on the drawn parts)
+    tag(d, "glycoprotein (glycocalyx)", ox + 62, 24, S(88, 26), "L", width=80)
+    tag(d, "phospholipid bilayer", ox + 62, 82, S(x0 + 1, 86), "L", width=80)
+    tag(d, "peripheral protein", ox + 62, 130, S(118, yi + 14), "L", width=80)
+    tag(d, "integral protein", ox + 180, 142, S(166, yi + 8), "R", width=80)
+    tag(d, "cholesterol", ox + 224, 34, S(210, 73), "R", width=60)
+    tag(d, "channel protein", ox + 336, 132, S(279, 100), "R", width=60)
+    tag(d, "hydrophilic heads", ox + 336, 92, S(325, yi), "R", width=60)
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, figs 3.3 and 3.4 (plasma membrane), CC BY 4.0")
+
+
+BUILDERS = {"ch3-mem-p1": membrane, "ch2-org-p1": lipids, "ch2-inorg-p1": ph_scale, "ch1-ser-p1": ser_balloon, "ch2-atom-p1": atom, "ch2-bond-p1": water, "ch2-rxn-p1": reactions}
