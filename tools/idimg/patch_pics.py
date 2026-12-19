@@ -103,9 +103,17 @@ def patch(cid, fix, answer, out=ID):
 
 def problems(fixes, names):
     out = []
+    try:                    # cards rebuilt by tools/pixel (pixel art, micrographs) don't use these fixes
+        sys.path.insert(0, os.path.join(TOOLS, "pixel"))
+        from pixel_cards import pixel_cards
+        rebuilt = {k for k, v in pixel_cards().items() if v.get("kind") == "micrograph"}
+    except Exception:       # noqa: BLE001
+        rebuilt = set()
     for cid, fix in fixes.items():
         if cid not in names:
             out.append(f"{cid}: not a card")
+            continue
+        if cid in rebuilt:
             continue
         if not os.path.exists(os.path.join(ID, f"{cid}-q.jpg")):
             out.append(f"{cid}: has no built picture")

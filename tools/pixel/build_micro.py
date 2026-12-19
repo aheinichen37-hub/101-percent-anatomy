@@ -318,11 +318,11 @@ def credit_line(s):
     return (s["short_creator"] + ", " + lic).upper()
 
 
-def frame_size(canvas):
+def frame_size(canvas, foot=FOOT):
     W, H = canvas
     assert W % F == 0 and H % F == 0
     pw = W - 2 * (BORDER + 1) * F
-    ph = H - (BORDER + FOOT + 2) * F
+    ph = H - (BORDER + foot + 2) * F
     return pw, ph
 
 
@@ -530,9 +530,9 @@ def label_panel(p, spec, width):
     """One framed panel with pixel-font labels in side margins and 1-px leaders to dots."""
     s = spec["sources"][p["src"]]
     canvas = tuple(p.get("canvas", (width, width * 3 // 4 // F * F)))
-    pw, ph = frame_size(canvas)
+    pw, ph = frame_size(canvas, foot=BORDER)          # credits go once, under the whole sheet
     photo, T = crop_photo(open_src(p["src"]), p["crop"], pw, ph)
-    img, origin = framed(photo, canvas, credit_line(s))
+    img, origin = framed(photo, canvas, None)
     W, H = canvas
     art = Image.new("RGBA", (W // F, H // F), (0, 0, 0, 0))
     d = ImageDraw.Draw(art)
@@ -542,7 +542,6 @@ def label_panel(p, spec, width):
         x, y = int((x + origin[0]) / F), int((y + origin[1]) / F)
         text = lb["text"].upper()
         tw = int(FONT8.getlength(text))
-        bx, by = (int(v / F) for v in to_photo(lb["at"], T)) if "at" in lb else (None, None)
         bx = int((to_photo(lb["at"], T)[0] + origin[0]) / F)
         by = int((to_photo(lb["at"], T)[1] + origin[1]) / F)
         bx = min(max(1, bx - (tw + 5 if lb.get("side") == "l" else 0)), W // F - tw - 6)
@@ -550,15 +549,17 @@ def label_panel(p, spec, width):
         ex = bx + tw + 4 if x > bx + tw + 4 else (bx if x < bx else x)
         ey = by + 9 if y > by + 9 else (by if y < by else y)
         d.line((ex, ey, x, y), fill=OUTLINE + (255,), width=1)
-        d.line((ex, ey, x, y), fill=OUTLINE + (255,), width=1)
         d.rectangle((x - 1, y - 1, x, y), fill=OUTLINE + (255,))
         d.rectangle((bx, by, bx + tw + 4, by + 9), fill=CREAM + (255,), outline=OUTLINE + (255,))
         d.text((bx + 3, by + 2 - 4 + 1), text, font=FONT8, fill=OUTLINE + (255,))
-    if p.get("title"):
-        t = p["title"].upper()
+    ty = BORDER + 1
+    for k, t in enumerate(x for x in (p.get("title"), p.get("sub")) if x):   # title plate, then a
+        t = t.upper()                                                      # smaller "where" line
         tw = int(FONT8.getlength(t))
-        d.rectangle((BORDER + 1, BORDER + 1, BORDER + tw + 6, BORDER + 10), fill=OUTLINE + (255,))
-        d.text((BORDER + 4, BORDER + 3 - 4 + 1), t, font=FONT8, fill=CREAM + (255,))
+        fill, ink = (OUTLINE, CREAM) if k == 0 else (CREAM, OUTLINE)
+        d.rectangle((BORDER + 1, ty, BORDER + tw + 6, ty + 9), fill=fill + (255,), outline=OUTLINE + (255,))
+        d.text((BORDER + 4, ty + 2 - 4 + 1), t, font=FONT8, fill=ink + (255,))
+        ty += 10
     art = art.resize((W, H), Image.NEAREST)
     img.paste(art, (0, 0), art)
     return img
@@ -578,7 +579,25 @@ def cmd_readings(a):
         rows = (len(panels) + cols - 1) // cols
         W = sum(p.width for p in panels[:cols])
         H = sum(max(p.height for p in panels[i * cols:(i + 1) * cols]) for i in range(rows))
-        sheet = Image.new("RGB", (W, H), CREAM)
+        keys = []
+        for p in r["panels"]:
+            if p["src"] not in keys:
+                keys.append(p["src"])
+        lines = []                                 # one credit per source, joined, wrapped
+        for t in dict.fromkeys(credit_line(spec["sources"][k]) for k in keys):
+            if lines and FONT8.getlength(lines[-1] + "; " + t) <= W // F - 2 * BORDER:
+                lines[-1] += "; " + t
+            else:
+                lines.append(t)
+        foot = (len(lines) * 7 + 4) * F
+        sheet = Image.new("RGB", (W, H + foot), CREAM)
+        art = Image.new("RGBA", (W // F, foot // F), (0, 0, 0, 0))
+        ad = ImageDraw.Draw(art)
+        ad.fontmode = "1"
+        for i, t in enumerate(lines):
+            ad.text((BORDER, 1 + 7 * i - 4 + 1), t, font=FONT8, fill=CREDIT_INK)
+        art = art.resize((W, foot), Image.NEAREST)
+        sheet.paste(art, (0, H), art)
         y = 0
         for i in range(rows):
             x = 0
@@ -590,10 +609,6 @@ def cmd_readings(a):
         path = os.path.join(a.out, f"{pid}-micro.jpg")
         sheet.save(path, quality=92, subsampling=0)
         if official:
-            keys = []
-            for p in r["panels"]:
-                if p["src"] not in keys:
-                    keys.append(p["src"])
             credits[pid + "-micro"] = [credit_entry(k, spec["sources"][k], [f"figs/readings/{pid}-micro.jpg"]) for k in keys]
         print("ok", pid, sheet.size)
     if official:
