@@ -117,5 +117,61 @@
   "source": "bcc-41743648512",
   "status": "ok",
   "style": "micro 1.0.0"
+ },
+ "ch4-epi-10": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41783111911",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-epi-14": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41722161301",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-epi-15": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41681552432",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-epi-16": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41723124791",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-epi-17": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-26915091897",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-epi-18": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-40230842160",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-epi-19": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-41850592732",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-epi-20": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "bcc-27854454278",
+  "status": "ok",
+  "style": "micro 1.0.0"
  }
 }

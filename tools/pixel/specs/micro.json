@@ -143,6 +143,86 @@
    "page": "https://www.flickr.com/photos/146824358@N03/41743648512/",
    "download": "https://live.staticflickr.com/943/41743648512_70fa0af44f_b.jpg",
    "note": "tissue spread"
+  },
+  "bcc-41783111911": {
+   "title": "Epithelial Tissues: Pseudostratified Columnar Epithelium",
+   "creator": "Berkshire Community College Bioscience Image Library",
+   "short_creator": "Berkshire CC Bioscience Image Library",
+   "license": "cc0",
+   "license_version": "1.0",
+   "page": "https://www.flickr.com/photos/146824358@N03/41783111911/",
+   "download": "https://live.staticflickr.com/864/41783111911_d9005e8769_b.jpg",
+   "note": "cross section: mammalian trachea"
+  },
+  "bcc-26915091897": {
+   "title": "Epithelial Tissues: Pseudostratified Columnar Epithelium",
+   "creator": "Berkshire Community College Bioscience Image Library",
+   "short_creator": "Berkshire CC Bioscience Image Library",
+   "license": "cc0",
+   "license_version": "1.0",
+   "page": "https://www.flickr.com/photos/146824358@N03/26915091897/",
+   "download": "https://live.staticflickr.com/971/26915091897_d6636c69b5_b.jpg",
+   "note": "cross section: mammalian trachea"
+  },
+  "bcc-41722161301": {
+   "title": "Epithelial Tissues: Simple Squamous Epithelium",
+   "creator": "Berkshire Community College Bioscience Image Library",
+   "short_creator": "Berkshire CC Bioscience Image Library",
+   "license": "cc0",
+   "license_version": "1.0",
+   "page": "https://www.flickr.com/photos/146824358@N03/41722161301/",
+   "download": "https://live.staticflickr.com/869/41722161301_8d17f0a57e_b.jpg",
+   "note": "whole mount: human epithelium"
+  },
+  "bcc-41681552432": {
+   "title": "Epithelial Tissues: Simple Cuboidal Epithelium",
+   "creator": "Berkshire Community College Bioscience Image Library",
+   "short_creator": "Berkshire CC Bioscience Image Library",
+   "license": "cc0",
+   "license_version": "1.0",
+   "page": "https://www.flickr.com/photos/146824358@N03/41681552432/",
+   "download": "https://live.staticflickr.com/978/41681552432_31e801d96f_b.jpg",
+   "note": "cross section: kidney tubule"
+  },
+  "bcc-41723124791": {
+   "title": "Epithelial Tissues: Simple Columnar Epithelium",
+   "creator": "Berkshire Community College Bioscience Image Library",
+   "short_creator": "Berkshire CC Bioscience Image Library",
+   "license": "cc0",
+   "license_version": "1.0",
+   "page": "https://www.flickr.com/photos/146824358@N03/41723124791/",
+   "download": "https://live.staticflickr.com/967/41723124791_5d9fffe368_b.jpg",
+   "note": "cross section: mammalian gut"
+  },
+  "bcc-40230842160": {
+   "title": "Epithelial Tissues: Stratified Squamous Epithelium",
+   "creator": "Berkshire Community College Bioscience Image Library",
+   "short_creator": "Berkshire CC Bioscience Image Library",
+   "license": "cc0",
+   "license_version": "1.0",
+   "page": "https://www.flickr.com/photos/146824358@N03/40230842160/",
+   "download": "https://live.staticflickr.com/952/40230842160_99deccc236_b.jpg",
+   "note": "cross section: stratified squamous epithelium"
+  },
+  "bcc-41850592732": {
+   "title": "Epithelial Tissues: Transitional",
+   "creator": "Berkshire Community College Bioscience Image Library",
+   "short_creator": "Berkshire CC Bioscience Image Library",
+   "license": "cc0",
+   "license_version": "1.0",
+   "page": "https://www.flickr.com/photos/146824358@N03/41850592732/",
+   "download": "https://live.staticflickr.com/970/41850592732_6a70be2063_b.jpg",
+   "note": "cross section: urinary bladder"
+  },
+  "bcc-27854454278": {
+   "title": "Epithelial Tissues: Mucous Glands in Simple Columnar Epithelium",
+   "creator": "Berkshire Community College Bioscience Image Library",
+   "short_creator": "Berkshire CC Bioscience Image Library",
+   "license": "cc0",
+   "license_version": "1.0",
+   "page": "https://www.flickr.com/photos/146824358@N03/27854454278/",
+   "download": "https://live.staticflickr.com/867/27854454278_e710b178ae_b.jpg",
+   "note": "cross section: mammalian gut"
   }
  },
  "cards": {
@@ -454,6 +534,158 @@
     "r": [
      170,
      120
+    ]
+   }
+  },
+  "ch4-epi-10": {
+   "src": "bcc-41783111911",
+   "crop": [
+    0,
+    0,
+    1024,
+    577
+   ],
+   "ring": {
+    "c": [
+     435,
+     260
+    ],
+    "r": [
+     75,
+     100
+    ]
+   }
+  },
+  "ch4-epi-17": {
+   "src": "bcc-26915091897",
+   "crop": [
+    0,
+    0,
+    1024,
+    577
+   ],
+   "ring": {
+    "c": [
+     610,
+     305
+    ],
+    "r": [
+     90,
+     75
+    ]
+   }
+  },
+  "ch4-epi-14": {
+   "src": "bcc-41722161301",
+   "crop": [
+    0,
+    0,
+    1024,
+    577
+   ],
+   "ring": {
+    "c": [
+     500,
+     290
+    ],
+    "r": [
+     170,
+     120
+    ]
+   }
+  },
+  "ch4-epi-15": {
+   "src": "bcc-41681552432",
+   "crop": [
+    0,
+    0,
+    1024,
+    577
+   ],
+   "ring": {
+    "c": [
+     524,
+     275
+    ],
+    "r": [
+     95,
+     90
+    ]
+   }
+  },
+  "ch4-epi-16": {
+   "src": "bcc-41723124791",
+   "crop": [
+    0,
+    0,
+    805,
+    577
+   ],
+   "ring": {
+    "c": [
+     140,
+     300
+    ],
+    "r": [
+     80,
+     150
+    ]
+   }
+  },
+  "ch4-epi-18": {
+   "src": "bcc-40230842160",
+   "crop": [
+    0,
+    0,
+    1024,
+    577
+   ],
+   "ring": {
+    "c": [
+     650,
+     240
+    ],
+    "r": [
+     130,
+     150
+    ]
+   }
+  },
+  "ch4-epi-19": {
+   "src": "bcc-41850592732",
+   "crop": [
+    0,
+    0,
+    1024,
+    577
+   ],
+   "ring": {
+    "c": [
+     300,
+     160
+    ],
+    "r": [
+     170,
+     100
+    ]
+   }
+  },
+  "ch4-epi-20": {
+   "src": "bcc-27854454278",
+   "crop": [
+    0,
+    0,
+    1024,
+    577
+   ],
+   "ring": {
+    "c": [
+     655,
+     185
+    ],
+    "r": [
+     55,
+     60
     ]
    }
   }
