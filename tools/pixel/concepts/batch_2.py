@@ -507,4 +507,73 @@ def areolar():
     return credit(im, d, OS.format("4.12"))
 
 
-BUILDERS = {"ch4-ct-p1": areolar, "ch3-tr-p1": tonicity, "ch3-mem-p1": membrane, "ch2-org-p1": lipids, "ch2-inorg-p1": ph_scale, "ch1-ser-p1": ser_balloon, "ch2-atom-p1": atom, "ch2-bond-p1": water, "ch2-rxn-p1": reactions}
+# ---------- ch3-ps-p1: translation at the ribosome (shapes and layout of fig 3.28, last step) --
+
+def poly_n(cx, cy, r, n, rot=0):
+    import math
+    return [(cx + r * math.cos(math.radians(rot + 360 * k / n)), cy + r * math.sin(math.radians(rot + 360 * k / n)))
+            for k in range(n)]
+
+
+def translation():
+    s, ox, oy = 0.55, 84, -360
+    P = lambda x, y: (int(ox + x * s), int(oy + y * s))
+    R = lambda r: int(r * s)
+    W, H = 84 + int(500 * s) + 88, int(975 * s) - 360 + 14
+    im, d = canvas(W, H)
+    fam = lambda f, t=1: px.HEX(px.FAMILIES[f][t])
+    peach = px.HEX("#f7e7b4")
+    # ribosome: large subunit above the mRNA, small subunit below it
+    x0, y0 = P(104, 728)
+    x1, y1 = P(360, 905)
+    d.ellipse((x0, y0, x1, y1), fill=peach, outline=INK)
+    x0, y0 = P(160, 905)
+    x1, y1 = P(305, 965)
+    d.ellipse((x0, y0, x1, y1), fill=peach, outline=INK)
+    # tRNAs (fig 3.28: the empty one leaving on the left, one holding the chain, one arriving)
+    def trna(cx, cy, colour, rot, anti):
+        import math
+        w, h = R(46), R(92)
+        pts = [(-w / 2, -h / 2), (w / 2, -h / 2), (w / 2, h / 2), (-w / 2, h / 2)]
+        c, sn = math.cos(math.radians(rot)), math.sin(math.radians(rot))
+        x, y = P(cx, cy)
+        d.polygon([(x + a * c - b * sn, y + a * sn + b * c) for a, b in pts], fill=colour, outline=INK)
+        bx, by = x - (h / 2 - 8) * sn, y + (h / 2 - 8) * c      # anticodon at the bottom end
+        d.text((bx - FONT.getlength(anti) / 2 + 1, by - 6), anti, font=FONT, fill=INK)
+    trna(158, 860, fam("green", 2), -10, "UAC")
+    trna(228, 868, fam("blue", 2), 0, "AAA")
+    trna(285, 878, fam("rim", 1), 15, "GCU")
+    # mRNA: codon boxes, AUG UUU CGA under the ribosome
+    ym0, ym1 = P(0, 917)[1], P(0, 945)[1]
+    xs = list(range(50, 490, 40))
+    for x in xs:
+        a, b = P(x, 0)[0], P(x + 38, 0)[0]
+        d.rectangle((a, ym0, b, ym1), fill=fam("red", 2), outline=INK)
+    for x, t in ((170, "AUG"), (210, "UUU"), (250, "CGA")):
+        a, b = P(x, 0)[0], P(x + 38, 0)[0]
+        d.text(((a + b) // 2 - FONT.getlength(t) // 2 + 1, ym0 + 3), t, font=FONT, fill=INK)
+    text(d, P(20, 0)[0], ym0 + 5, "5'", INK)
+    text(d, P(492, 0)[0], ym0 + 5, "3'", INK)
+    # amino acids: Met - Phe on the middle tRNA (the growing chain), Arg arriving
+    links = [((212, 735), (210, 778)), ((214, 818), (216, 826)), ((305, 818), (300, 836))]
+    for a, b in links:
+        d.line((P(*a), P(*b)), fill=INK, width=2)
+    for (cx, cy), n, f, t in (((212, 712), 7, ("red", 2), "MET"), ((205, 800), 5, ("purple", 2), "PHE"),
+                              ((318, 800), 7, ("yellow", 2), "ARG")):
+        d.polygon(poly_n(*P(cx, cy), R(26), n, -90), fill=fam(*f), outline=INK)
+        x, y = P(cx, cy)
+        d.text((x - FONT.getlength(t) // 2 + 1, y - 6), t, font=FONT, fill=INK)
+    # labels: parts named in fig 3.28 (its first step labels the same shapes)
+    tag(d, "polypeptide chain", W - 84, 8, P(236, 708), "R", width=80)
+    tag(d, "ribosome", 76, 60, P(120, 800), "L", width=70)
+    tag(d, "mRNA", 76, ym1 + 10, P(70, 946), "L", width=70)
+    tag(d, "amino acid", W - 84, 44, P(338, 790), "R", width=80)
+    tag(d, "tRNA", W - 84, 70, P(316, 850), "R", width=80)
+    tag(d, "anticodon", W - 84, 96, P(300, 903), "R", width=80)
+    tag(d, "codon", W - 84, ym1 + 10, P(270, 946), "R", width=80)
+    a, b = P(250, 0)[0], P(288, 0)[0]
+    d.rectangle((a - 1, ym0 - 2, b + 1, ym1 + 2), outline=INK)
+    return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, fig 3.28, CC BY 4.0")
+
+
+BUILDERS = {"ch3-ps-p1": translation, "ch4-ct-p1": areolar, "ch3-tr-p1": tonicity, "ch3-mem-p1": membrane, "ch2-org-p1": lipids, "ch2-inorg-p1": ph_scale, "ch1-ser-p1": ser_balloon, "ch2-atom-p1": atom, "ch2-bond-p1": water, "ch2-rxn-p1": reactions}

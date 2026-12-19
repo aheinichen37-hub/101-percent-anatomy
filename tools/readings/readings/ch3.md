@@ -135,7 +135,7 @@ A **gene** is a stretch of DNA with the instructions for one **protein**. Protei
 
 **Translation** happens at a **ribosome** in the cytoplasm. Ribosomes are made of **rRNA** and proteins; their subunits are built in the **nucleolus**. The ribosome reads mRNA three bases at a time. Each three-base unit is a **codon**, and it stands for one amino acid. The **genetic code** is the rulebook that matches codons to amino acids.
 
-[picture: translation at a ribosome: mRNA codons on the bottom, a tRNA with its anticodon pairing to a codon, its amino acid joining the growing polypeptide chain]
+![Translation at a ribosome: tRNA anticodons pair with mRNA codons and the polypeptide chain grows. Based on OpenStax Anatomy and Physiology 2e, fig 3.28, CC BY 4.0.](img/ch3-ps-p1.png)
 
 **tRNA** molecules bring the amino acids. Each tRNA has an **anticodon** that pairs with one codon, so the right amino acid lands in the right place. Translation begins at the **start codon**, AUG, and ends at a **stop codon** (UAA, UAG or UGA). The finished **polypeptide**, a chain of amino acids joined by peptide bonds, folds into a working protein.
 
