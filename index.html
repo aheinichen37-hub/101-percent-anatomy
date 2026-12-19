@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
-/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 4.8.0 */
+/* Layout: one-column app, sticky stat line on top, answer bar pinned to the bottom during play. Version 4.8.1 */
 :root{
   --bg:#0d1117; --panel:#161c24; --panel2:#1e2630; --line:#29323d; --line2:#3a4553;
   --fg:#e9edf2; --muted:#8b96a3; --dim:#5d6773;
@@ -377,7 +377,7 @@ details.rv-ok>summary{cursor:pointer;margin:6px 0 12px}
 </div>
 <div id="answerSlot"></div>
 <div id="modalSlot"></div>
-<div id="ver" aria-hidden="true">v4.8.0</div>
+<div id="ver" aria-hidden="true">v4.8.1</div>
 
 <script id="fsrs-vendor">
 /* FSRS-6 scheduler built from ts-fsrs 828447d (tools/fsrs/build.mjs).
@@ -3846,6 +3846,8 @@ function showRules(){
    updates sees every entry they missed (newest first, at most 4). The last version seen is kept
    in its own key, outside the save, so export, import and sync never carry it. */
 const WHATS_NEW=[
+  {v:"4.8.1",date:"2026-12-18",items:[
+    ["Body regions all on the 3D model","Every Body Regions card now shows the region painted on the same 3D body, so the mastery check no longer mixes drawings and 3D."]]},
   {v:"4.8.0",date:"2026-12-15",items:[
     ["Pixel-art pictures, Unit 1","Every Unit 1 picture card is redrawn in the new pixel style: clean outlines, body regions shaded whole, R/L and other direction cues, and the answer on a pixel name tag."],
     ["Pictures in the readings","The Unit 1 readings now have labeled pixel diagrams. Tap one to see it full size."]]},

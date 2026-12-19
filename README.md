@@ -4,7 +4,9 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.8.0
+Current version: 4.8.1
+
+4.8.1: all 51 Body Regions cards (Unit 1, `ch1-reg`) now use the 3D skin model. The other 26 (24 pixel-art pictures and the 2 textbook crops for Otic and Nasal: head and face, neck, arm and hand, groin, thigh, foot) are painted on the BodyParts3D `skin` mesh (`tools/anat3d/landmarks.json`) and were taken out of the pixel batch lists (`tools/pixel/batches.json`, `reports/cards-batch-1.json`). The skin mesh has no modelled ear, so Otic is painted where the ear sits.
 
 4.8.0: Unit 1 pictures redrawn as pixel art, and the Unit 1 readings get labeled pixel pictures (batch 1 of the pixel plan).
 
