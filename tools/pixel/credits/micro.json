@@ -179,6 +179,21 @@
   "source_page": "https://www.flickr.com/photos/146824358@N03/26987100397/",
   "title": "Connective Tissue: White Fibrous Connective"
  },
+ "ch4-ct-13": {
+  "attribution": "\"Histology of collagen of skin - high magnification.jpg\" by Mikael H\u00e4ggstr\u00f6m , M.D., CC0 1.0",
+  "creator": "Mikael H\u00e4ggstr\u00f6m , M.D.",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Histology_of_collagen_of_skin_-_high_magnification.jpg&w=1600",
+  "files": [
+   "figs/id/ch4-ct-13-q.jpg",
+   "figs/id/ch4-ct-13-m.png",
+   "figs/id/ch4-ct-13-a.jpg"
+  ],
+  "license": "CC0 1.0",
+  "license_code": "cc0",
+  "source_key": "wm-histology-of-collagen-of-skin-high-magnification",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3AHistology_of_collagen_of_skin_-_high_magnification.jpg",
+  "title": "Histology of collagen of skin - high magnification.jpg"
+ },
  "ch4-ct-14": {
   "attribution": "\"Connective Tissue: Hyaline Cartilage\" by Berkshire Community College Bioscience Image Library, CC0 1.0",
   "creator": "Berkshire Community College Bioscience Image Library",
@@ -328,6 +343,21 @@
   "source_key": "bcc-41066513194",
   "source_page": "https://www.flickr.com/photos/146824358@N03/41066513194/",
   "title": "Connective Tissue: Adipose"
+ },
+ "ch4-ct-5": {
+  "attribution": "\"Mastocyte.jpg\" by Makysm, CC0 1.0",
+  "creator": "Makysm",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Mastocyte.jpg&w=1600",
+  "files": [
+   "figs/id/ch4-ct-5-q.jpg",
+   "figs/id/ch4-ct-5-m.png",
+   "figs/id/ch4-ct-5-a.jpg"
+  ],
+  "license": "CC0 1.0",
+  "license_code": "cc0",
+  "source_key": "wm-mastocyte",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3AMastocyte.jpg",
+  "title": "Mastocyte.jpg"
  },
  "ch4-ct-6": {
   "attribution": "\"Connective Tissue: Loose Aerolar\" by Berkshire Community College Bioscience Image Library, CC0 1.0",
@@ -508,5 +538,110 @@
   "source_key": "bcc-27854454278",
   "source_page": "https://www.flickr.com/photos/146824358@N03/27854454278/",
   "title": "Epithelial Tissues: Mucous Glands in Simple Columnar Epithelium"
+ },
+ "ch5-lay-2": {
+  "attribution": "\"Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG\" by Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk ), Public domain",
+  "creator": "Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk )",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG&w=1600",
+  "files": [
+   "figs/id/ch5-lay-2-q.jpg",
+   "figs/id/ch5-lay-2-m.png",
+   "figs/id/ch5-lay-2-a.jpg"
+  ],
+  "license": "Public domain",
+  "license_code": "pd",
+  "source_key": "wm-kilbad-epidermis-dermis-10x-cropped",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ANormal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG",
+  "title": "Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG"
+ },
+ "ch5-lay-3": {
+  "attribution": "\"Histology of collagen of skin - low magnification.jpg\" by Mikael H\u00e4ggstr\u00f6m , M.D., CC0 1.0",
+  "creator": "Mikael H\u00e4ggstr\u00f6m , M.D.",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Histology_of_collagen_of_skin_-_low_magnification.jpg&w=1600",
+  "files": [
+   "figs/id/ch5-lay-3-q.jpg",
+   "figs/id/ch5-lay-3-m.png",
+   "figs/id/ch5-lay-3-a.jpg"
+  ],
+  "license": "CC0 1.0",
+  "license_code": "cc0",
+  "source_key": "wm-histology-of-collagen-of-skin-low-magnification",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3AHistology_of_collagen_of_skin_-_low_magnification.jpg",
+  "title": "Histology of collagen of skin - low magnification.jpg"
+ },
+ "ch5-lay-5": {
+  "attribution": "\"Histology of thin skin.jpg\" by Bhavya akula, CC BY-SA 4.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Bhavya akula",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Histology_of_thin_skin.jpg&w=1600",
+  "files": [
+   "figs/id/ch5-lay-5-q.jpg",
+   "figs/id/ch5-lay-5-m.png",
+   "figs/id/ch5-lay-5-a.jpg"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_code": "by-sa",
+  "source_key": "wm-histology-of-thin-skin",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3AHistology_of_thin_skin.jpg",
+  "title": "Histology of thin skin.jpg"
+ },
+ "ch5-lay-6": {
+  "attribution": "\"Histology of thick skin.jpg\" by Bhavya akula, CC BY-SA 4.0, via Wikimedia Commons; cropped and framed, shared under the same licence",
+  "creator": "Bhavya akula",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Histology_of_thick_skin.jpg&w=1600",
+  "files": [
+   "figs/id/ch5-lay-6-q.jpg",
+   "figs/id/ch5-lay-6-m.png",
+   "figs/id/ch5-lay-6-a.jpg"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_code": "by-sa",
+  "source_key": "wm-histology-of-thick-skin",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3AHistology_of_thick_skin.jpg",
+  "title": "Histology of thick skin.jpg"
+ },
+ "ch5-str-0": {
+  "attribution": "\"Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG\" by Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk ), Public domain",
+  "creator": "Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk )",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG&w=1600",
+  "files": [
+   "figs/id/ch5-str-0-q.jpg",
+   "figs/id/ch5-str-0-m.png",
+   "figs/id/ch5-str-0-a.jpg"
+  ],
+  "license": "Public domain",
+  "license_code": "pd",
+  "source_key": "wm-kilbad-epidermis-dermis-10x-cropped",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ANormal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG",
+  "title": "Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG"
+ },
+ "ch5-str-1": {
+  "attribution": "\"Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG\" by Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk ), Public domain",
+  "creator": "Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk )",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG&w=1600",
+  "files": [
+   "figs/id/ch5-str-1-q.jpg",
+   "figs/id/ch5-str-1-m.png",
+   "figs/id/ch5-str-1-a.jpg"
+  ],
+  "license": "Public domain",
+  "license_code": "pd",
+  "source_key": "wm-kilbad-epidermis-dermis-10x-cropped",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ANormal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG",
+  "title": "Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG"
+ },
+ "ch5-str-4": {
+  "attribution": "\"Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG\" by Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk ), Public domain",
+  "creator": "Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk )",
+  "download": "https://commons.wikimedia.org/w/thumb.php?f=Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG&w=1600",
+  "files": [
+   "figs/id/ch5-str-4-q.jpg",
+   "figs/id/ch5-str-4-m.png",
+   "figs/id/ch5-str-4-a.jpg"
+  ],
+  "license": "Public domain",
+  "license_code": "pd",
+  "source_key": "wm-kilbad-epidermis-dermis-10x-cropped",
+  "source_page": "https://commons.wikimedia.org/wiki/File%3ANormal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG",
+  "title": "Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG"
  }
 }

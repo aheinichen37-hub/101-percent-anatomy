@@ -333,6 +333,121 @@
    "via": "Wikimedia Commons",
    "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Megakaryocyte_in_bone_marrow.jpg",
    "download": "https://commons.wikimedia.org/w/thumb.php?f=Megakaryocyte_in_bone_marrow.jpg&w=1600"
+  },
+  "wm-histology-of-thick-skin": {
+   "title": "Histology of thick skin.jpg",
+   "creator": "Bhavya akula",
+   "short_creator": "Bhavya akula",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "licenses_listed": [
+    "CC BY-SA 4.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3AHistology_of_thick_skin.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/Histology_of_thick_skin.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Histology_of_thick_skin.jpg&w=1600"
+  },
+  "wm-histology-of-thin-skin": {
+   "title": "Histology of thin skin.jpg",
+   "creator": "Bhavya akula",
+   "short_creator": "Bhavya akula",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "licenses_listed": [
+    "CC BY-SA 4.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3AHistology_of_thin_skin.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Histology_of_thin_skin.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Histology_of_thin_skin.jpg&w=1600"
+  },
+  "wm-histology-of-collagen-of-skin-high-magnification": {
+   "title": "Histology of collagen of skin - high magnification.jpg",
+   "creator": "Mikael H\u00e4ggstr\u00f6m , M.D.",
+   "short_creator": "Mikael Haggstrom",
+   "license": "cc0",
+   "license_version": "",
+   "licenses_listed": [
+    "CC0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3AHistology_of_collagen_of_skin_-_high_magnification.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Histology_of_collagen_of_skin_-_high_magnification.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Histology_of_collagen_of_skin_-_high_magnification.jpg&w=1600"
+  },
+  "wm-histology-of-collagen-of-skin-low-magnification": {
+   "title": "Histology of collagen of skin - low magnification.jpg",
+   "creator": "Mikael H\u00e4ggstr\u00f6m , M.D.",
+   "short_creator": "Mikael Haggstrom",
+   "license": "cc0",
+   "license_version": "",
+   "licenses_listed": [
+    "CC0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3AHistology_of_collagen_of_skin_-_low_magnification.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Histology_of_collagen_of_skin_-_low_magnification.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Histology_of_collagen_of_skin_-_low_magnification.jpg&w=1600"
+  },
+  "wm-mastocyte": {
+   "title": "Mastocyte.jpg",
+   "creator": "Makysm",
+   "short_creator": "Makysm",
+   "license": "cc0",
+   "license_version": "",
+   "licenses_listed": [
+    "CC0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3AMastocyte.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mastocyte.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Mastocyte.jpg&w=1600"
+  },
+  "wm-bone-hypercalcemia-2-very-high-mag": {
+   "title": "Bone hypercalcemia - 2 - very high mag.jpg",
+   "creator": "Nephron",
+   "short_creator": "Nephron",
+   "license": "by-sa",
+   "license_version": "3.0",
+   "licenses_listed": [
+    "GFDL",
+    "CC BY-SA 3.0"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3ABone_hypercalcemia_-_2_-_very_high_mag.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Bone_hypercalcemia_-_2_-_very_high_mag.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Bone_hypercalcemia_-_2_-_very_high_mag.jpg&w=1600"
+  },
+  "wm-bone-hypercalcemia-cropped-very-high-mag": {
+   "title": "Bone hypercalcemia - cropped - very high mag.jpg",
+   "creator": "Nephron",
+   "short_creator": "Nephron",
+   "license": "by-sa",
+   "license_version": "3.0",
+   "licenses_listed": [
+    "CC BY-SA 3.0",
+    "GFDL"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3ABone_hypercalcemia_-_cropped_-_very_high_mag.jpg",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bone_hypercalcemia_-_cropped_-_very_high_mag.jpg",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Bone_hypercalcemia_-_cropped_-_very_high_mag.jpg&w=1600"
+  },
+  "wm-kilbad-epidermis-dermis-10x-cropped": {
+   "title": "Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG",
+   "creator": "Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk )",
+   "short_creator": "Kilbad (Wikimedia Commons)",
+   "license": "pd",
+   "license_version": "",
+   "licenses_listed": [
+    "Public domain"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File%3ANormal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG",
+   "via": "Wikimedia Commons",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG",
+   "download": "https://commons.wikimedia.org/w/thumb.php?f=Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x-cropped.JPG&w=1600",
+   "note": "the -cropped version shows normal epidermis and papillary dermis only (no nevus)"
   }
  },
  "cards": {
@@ -958,6 +1073,171 @@
      320,
      240
     ]
+   }
+  },
+  "ch5-lay-2": {
+   "src": "wm-kilbad-epidermis-dermis-10x-cropped",
+   "crop": [
+    0,
+    0,
+    1600,
+    992
+   ],
+   "ring": {
+    "c": [
+     720,
+     345
+    ],
+    "r": [
+     260,
+     110
+    ]
+   }
+  },
+  "ch5-lay-3": {
+   "src": "wm-histology-of-collagen-of-skin-low-magnification",
+   "crop": [
+    0,
+    100,
+    1600,
+    1400
+   ],
+   "ring": {
+    "c": [
+     800,
+     1000
+    ],
+    "r": [
+     330,
+     200
+    ]
+   }
+  },
+  "ch5-lay-5": {
+   "src": "wm-histology-of-thin-skin",
+   "crop": [
+    380,
+    380,
+    1220,
+    1000
+   ],
+   "ring": {
+    "c": [
+     980,
+     505
+    ],
+    "r": [
+     200,
+     70
+    ]
+   }
+  },
+  "ch5-lay-6": {
+   "src": "wm-histology-of-thick-skin",
+   "crop": [
+    380,
+    420,
+    1220,
+    1060
+   ],
+   "ring": {
+    "c": [
+     800,
+     650
+    ],
+    "r": [
+     260,
+     170
+    ]
+   }
+  },
+  "ch5-str-0": {
+   "src": "wm-kilbad-epidermis-dermis-10x-cropped",
+   "crop": [
+    100,
+    500,
+    900,
+    992
+   ],
+   "ring": {
+    "c": [
+     368,
+     770
+    ],
+    "r": 55
+   }
+  },
+  "ch5-str-1": {
+   "src": "wm-kilbad-epidermis-dermis-10x-cropped",
+   "crop": [
+    600,
+    250,
+    1400,
+    800
+   ],
+   "ring": {
+    "c": [
+     1083,
+     467
+    ],
+    "r": [
+     85,
+     60
+    ]
+   }
+  },
+  "ch5-str-4": {
+   "src": "wm-kilbad-epidermis-dermis-10x-cropped",
+   "crop": [
+    300,
+    50,
+    1100,
+    600
+   ],
+   "ring": {
+    "c": [
+     700,
+     250
+    ],
+    "r": [
+     180,
+     85
+    ]
+   }
+  },
+  "ch4-ct-13": {
+   "src": "wm-histology-of-collagen-of-skin-high-magnification",
+   "crop": [
+    0,
+    500,
+    1600,
+    1700
+   ],
+   "ring": {
+    "c": [
+     800,
+     1100
+    ],
+    "r": [
+     300,
+     210
+    ]
+   }
+  },
+  "ch4-ct-5": {
+   "src": "wm-mastocyte",
+   "crop": [
+    300,
+    250,
+    1200,
+    950
+   ],
+   "ring": {
+    "c": [
+     783,
+     671
+    ],
+    "r": 140
    }
   }
  },

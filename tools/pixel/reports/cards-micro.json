@@ -83,6 +83,13 @@
   "status": "ok",
   "style": "micro 1.0.0"
  },
+ "ch4-ct-13": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "wm-histology-of-collagen-of-skin-high-magnification",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
  "ch4-ct-14": {
   "kind": "micrograph",
   "license": "cc0",
@@ -150,6 +157,13 @@
   "kind": "micrograph",
   "license": "cc0",
   "source": "bcc-41066513194",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch4-ct-5": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "wm-mastocyte",
   "status": "ok",
   "style": "micro 1.0.0"
  },
@@ -234,6 +248,55 @@
   "kind": "micrograph",
   "license": "cc0",
   "source": "bcc-27854454278",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch5-lay-2": {
+  "kind": "micrograph",
+  "license": "pd",
+  "source": "wm-kilbad-epidermis-dermis-10x-cropped",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch5-lay-3": {
+  "kind": "micrograph",
+  "license": "cc0",
+  "source": "wm-histology-of-collagen-of-skin-low-magnification",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch5-lay-5": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-histology-of-thin-skin",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch5-lay-6": {
+  "kind": "micrograph",
+  "license": "by-sa",
+  "source": "wm-histology-of-thick-skin",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch5-str-0": {
+  "kind": "micrograph",
+  "license": "pd",
+  "source": "wm-kilbad-epidermis-dermis-10x-cropped",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch5-str-1": {
+  "kind": "micrograph",
+  "license": "pd",
+  "source": "wm-kilbad-epidermis-dermis-10x-cropped",
+  "status": "ok",
+  "style": "micro 1.0.0"
+ },
+ "ch5-str-4": {
+  "kind": "micrograph",
+  "license": "pd",
+  "source": "wm-kilbad-epidermis-dermis-10x-cropped",
   "status": "ok",
   "style": "micro 1.0.0"
  }
