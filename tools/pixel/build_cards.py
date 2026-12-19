@@ -253,7 +253,7 @@ def place_plate(W, H, box, pw, ph, gap=6):
     return None
 
 
-def answer_art(q_art, mask, name, dot=None, plate=None):
+def answer_art(q_art, mask, name, dot=None, plate=None, free=False):
     """dot / plate: optional hand spots in art px (specs/cards-batch-N.json) for markers whose
     centre is not on the structure (rings) or whose plate would cover the drawing."""
     arr = q_art.copy()
@@ -275,7 +275,7 @@ def answer_art(q_art, mask, name, dot=None, plate=None):
         box = (x, y, x, y)
     if dot:                                            # hand spot, snapped onto the marker
         x, y = dot
-        if len(xs) and not mask[min(y, H - 1), min(x, W - 1)]:
+        if len(xs) and not free and not mask[min(y, H - 1), min(x, W - 1)]:
             k = int(((xs - x) ** 2 + (ys - y) ** 2).argmin())
             x, y = int(xs[k]), int(ys[k])
     spot = None
@@ -304,24 +304,41 @@ def answer_art(q_art, mask, name, dot=None, plate=None):
 def hand_colours(q, cspec, M):
     """Hand colour fixes from specs/cards-batch-N.json (opt-in per card):
     recolor: [[src, dst, tol]] flat scene colours the palette would lose;
-    paint: [{"poly": figure px, "median": k, "min": channel floor, "to": hex}] pale parts of a figure (white
+    paint (applied first): [{"poly": figure px or "box": picture px (optional), "median": k, "min": channel floor, "hue"/"sat"/"val":
+    [lo, hi] colour window, "to": hex}] pale parts of a figure (white
     tendons, floor shadows) that would otherwise read as background."""
     if not (cspec.get("recolor") or cspec.get("paint")):
         return q
     qa = np.asarray(q).astype(np.int16).copy()
-    for src, dst, tol in cspec.get("recolor", []):
-        qa[np.abs(qa - np.int16(px.HEX(src))).max(-1) <= tol] = px.HEX(dst)
     for pt in cspec.get("paint", []):
-        if M is None:
-            continue
-        poly = np.float32(pt["poly"]) @ M[:, :2].T + M[:, 2]
-        inside = np.zeros(qa.shape[:2], np.uint8)
-        cv2.fillPoly(inside, [np.round(poly).astype(np.int32)], 1)
+        if "box" in pt:                              # picture px (drawn scenes have no figure)
+            inside = np.zeros(qa.shape[:2], bool)
+            x0, y0, x1, y1 = pt["box"]
+            inside[y0:y1, x0:x1] = True
+        elif "poly" in pt:
+            if M is None:
+                continue
+            poly = np.float32(pt["poly"]) @ M[:, :2].T + M[:, 2]
+            inside = np.zeros(qa.shape[:2], np.uint8)
+            cv2.fillPoly(inside, [np.round(poly).astype(np.int32)], 1)
+            inside = inside > 0
+        else:                                        # no outline: the whole picture
+            inside = np.ones(qa.shape[:2], bool)
         if pt.get("median"):                         # fine hatching that pixelates to smudges
             sm = cv2.medianBlur(np.clip(qa, 0, 255).astype(np.uint8), pt["median"]).astype(np.int16)
-            qa[inside > 0] = sm[inside > 0]
+            qa[inside] = sm[inside]
         if pt.get("to"):
-            qa[(inside > 0) & (qa.min(-1) >= pt.get("min", 0))] = px.HEX(pt["to"])
+            sel = inside & (qa.min(-1) >= pt.get("min", 0))
+            if "hue" in pt or "sat" in pt or "val" in pt:   # colour window, HSV in 0-360 / 0-1
+                hsv = cv2.cvtColor(np.clip(qa, 0, 255).astype(np.uint8), cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
+                h, sv, vv = hsv[..., 0] * 360 / 256, hsv[..., 1] / 255, hsv[..., 2] / 255
+                lo, hi = pt.get("hue", [0, 360])
+                sel &= ((h >= lo) & (h <= hi)) if lo <= hi else ((h >= lo) | (h <= hi))
+                sel &= (sv >= pt.get("sat", [0, 1])[0]) & (sv <= pt.get("sat", [0, 1])[1])
+                sel &= (vv >= pt.get("val", [0, 1])[0]) & (vv <= pt.get("val", [0, 1])[1])
+            qa[sel] = px.HEX(pt["to"])
+    for src, dst, tol in cspec.get("recolor", []):
+        qa[np.abs(qa - np.int16(px.HEX(src))).max(-1) <= tol] = px.HEX(dst)
     return Image.fromarray(qa.astype(np.uint8))
 
 
@@ -345,6 +362,10 @@ def build(cid, names, rev, out):
     if fig and os.path.exists(os.path.join(REPO, "figs", fig + ".jpg")):
         qa = np.asarray(q)
         M = rs.locate(qa, np.asarray(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")))
+        if M is None and cspec.get("fig_box"):          # hand-found crop (figure px) when locate fails
+            x0, y0, x1, y1 = cspec["fig_box"]
+            sx, sy = qa.shape[1] / (x1 - x0), qa.shape[0] / (y1 - y0)
+            M = np.float32([[sx, 0, -x0 * sx], [0, sy, -y0 * sy]])
         if M is not None:      # redraw from the label-free figure, in exactly the shipped crop
             cf = clean_figure(fig)
             qa = cv2.warpAffine(cf, M, (qa.shape[1], qa.shape[0]), flags=cv2.INTER_LINEAR,
@@ -377,7 +398,8 @@ def build(cid, names, rev, out):
     q_art, ctx = add_context(q_art, fig, locals().get("M"), cid)
     CONTEXT_LOG[cid] = ctx
     big = Image.fromarray(q_art).resize((q_art.shape[1] * F, q_art.shape[0] * F), Image.NEAREST)
-    a_art = answer_art(q_art, mask, names.get(cid, cid), cspec.get("dot"), cspec.get("plate"))
+    a_art = answer_art(q_art, mask, names.get(cid, cid), cspec.get("dot"), cspec.get("plate"),
+                       cspec.get("dot_free", False))
     a_new = a_art.resize((a_art.width * F, a_art.height * F), Image.NEAREST)
     W, H = q.size
     pad = lambda im, mode, fill: _pad(im, (W, H), mode, fill)
