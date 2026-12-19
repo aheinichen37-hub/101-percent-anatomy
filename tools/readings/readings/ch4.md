@@ -36,7 +36,7 @@ Cells are held together by junctions. A **tight junction** seals neighbors so no
 
 Epithelium is named by two things. First, layers: **simple epithelium** has one layer, and **stratified epithelium** has several. **Pseudostratified epithelium** is one layer that only looks layered, because the cells are different heights. Second, the shape of the surface cells: **squamous** (flat), **cuboidal** (boxy) or **columnar** (tall).
 
-[picture: grid of the main epithelia side by side: simple squamous, simple cuboidal, simple columnar, pseudostratified columnar with cilia and goblet cells, stratified squamous, transitional, each on its basement membrane and labeled with one place it's found]
+![The main epithelia, each with one place it is found. Adapted from OpenStax Anatomy and Physiology 2e, fig 4.8, CC BY 4.0.](img/ch4-epi-p1.png)
 
 Put the names together and they tell you the job:
 - **Simple squamous epithelium**: thin, for fast exchange. It lines lung air sacs and capillaries. The version lining blood vessels and the heart is called **endothelium**; the version in serous membranes is **mesothelium**.

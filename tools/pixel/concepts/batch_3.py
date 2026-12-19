@@ -94,4 +94,35 @@ def nail():
     return credit(im, d, OS.format("5.13"))
 
 
-BUILDERS = {"ch5-acc-p1": hair_follicle, "ch5-acc-p2": nail}
+# ---------- ch4-epi-p1: the main epithelia, each with one place it is found (fig 4.8) ----------
+
+def epithelia():
+    rows = [("simple squamous", "air sacs of the lungs", (85, 88, 322, 127)),
+            ("simple cuboidal", "kidney tubules", (85, 203, 322, 257)),
+            ("simple columnar", "digestive tract", (85, 323, 322, 484)),
+            ("pseudostratified columnar", "trachea (ciliated)", (85, 553, 322, 702)),
+            ("stratified squamous", "esophagus and mouth", (85, 758, 322, 842)),
+            ("transitional", "urinary bladder", (85, 1288, 322, 1422))]
+    k, cw = 1.75, 150                             # one scale for all, so sizes compare
+    W = cw * 2 + 8
+    arts = [fig_art("4.8", crop, k)[0] for _, _, crop in rows]
+    im, d = canvas(W, 600)
+    y0 = 4
+    for r in range(3):
+        ih = max(a.height for a in arts[2 * r:2 * r + 2])
+        for col in range(2):
+            i = 2 * r + col
+            name, where, _ = rows[i]
+            art, x0 = arts[i], 4 + col * cw
+            im.paste(art, (x0 + (cw - art.width) // 2, y0 + ih - art.height))
+            text(d, x0 + 3, y0 + ih + 5, name, EDGE["purple"])
+            text(d, x0 + 3, y0 + ih + 13, where, INK)
+        y0 += ih + 28
+    im = im.crop((0, 0, W, y0 + 12))
+    d = __import__("PIL.ImageDraw", fromlist=["ImageDraw"]).Draw(im)
+    d.fontmode = "1"
+    text(d, 4, im.height - 9, "each sits on a basement membrane", GREY)
+    return credit(im, d, OS.format("4.8") + "; places from the same figure")
+
+
+BUILDERS = {"ch4-epi-p1": epithelia, "ch5-acc-p1": hair_follicle, "ch5-acc-p2": nail}
