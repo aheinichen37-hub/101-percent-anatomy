@@ -404,21 +404,6 @@
    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mastocyte.jpg",
    "download": "https://commons.wikimedia.org/w/thumb.php?f=Mastocyte.jpg&w=1600"
   },
-  "wm-bone-hypercalcemia-2-very-high-mag": {
-   "title": "Bone hypercalcemia - 2 - very high mag.jpg",
-   "creator": "Nephron",
-   "short_creator": "Nephron",
-   "license": "by-sa",
-   "license_version": "3.0",
-   "licenses_listed": [
-    "GFDL",
-    "CC BY-SA 3.0"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File%3ABone_hypercalcemia_-_2_-_very_high_mag.jpg",
-   "via": "Wikimedia Commons",
-   "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Bone_hypercalcemia_-_2_-_very_high_mag.jpg",
-   "download": "https://commons.wikimedia.org/w/thumb.php?f=Bone_hypercalcemia_-_2_-_very_high_mag.jpg&w=1600"
-  },
   "wm-bone-hypercalcemia-cropped-very-high-mag": {
    "title": "Bone hypercalcemia - cropped - very high mag.jpg",
    "creator": "Nephron",
@@ -436,7 +421,7 @@
   },
   "wm-kilbad-epidermis-dermis-10x-cropped": {
    "title": "Normal Epidermis and Dermis with Intradermal Nevus 10x-cropped.JPG",
-   "creator": "Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG : Kilbad derivative work: Fama Clamosa ( talk )",
+   "creator": "Kilbad (cropped from Normal Epidermis and Dermis with Intradermal Nevus 10x.JPG, also by Kilbad)",
    "short_creator": "Kilbad (Wikimedia Commons)",
    "license": "pd",
    "license_version": "",
@@ -487,16 +472,6 @@
    "download": "https://live.staticflickr.com/954/41140134544_3d4dff92e8_b.jpg",
    "note": "cross section: fibrocartilage"
   },
-  "bcc-40153601630": {
-   "title": "Muscle Tissue: Skeletal Muscle Fibers",
-   "creator": "Berkshire Community College Bioscience Image Library",
-   "short_creator": "Berkshire CC Bioscience Image Library",
-   "license": "cc0",
-   "license_version": "1.0",
-   "page": "https://www.flickr.com/photos/146824358@N03/40153601630/",
-   "download": "https://live.staticflickr.com/961/40153601630_72427a910c_b.jpg",
-   "note": "Cross section: teased skeletal muscle"
-  },
   "bcc-41241952644": {
    "title": "Muscle Tissue: Skeletal Muscle Fibers",
    "creator": "Berkshire Community College Bioscience Image Library",
@@ -507,46 +482,6 @@
    "download": "https://live.staticflickr.com/826/41241952644_e6a3f41b58_b.jpg",
    "note": "Cross section: teased skeletal muscle"
   },
-  "bcc-41931906821": {
-   "title": "Muscle Tissue: Intercalated Discs in Cardiac Muscle",
-   "creator": "Berkshire Community College Bioscience Image Library",
-   "short_creator": "Berkshire CC Bioscience Image Library",
-   "license": "cc0",
-   "license_version": "1.0",
-   "page": "https://www.flickr.com/photos/146824358@N03/41931906821/",
-   "download": "https://live.staticflickr.com/968/41931906821_37eb114f39_b.jpg",
-   "note": "long section: cardiac muscle"
-  },
-  "bcc-41931906281": {
-   "title": "Muscle Tissue: Intercalated Discs in Cardiac Muscle",
-   "creator": "Berkshire Community College Bioscience Image Library",
-   "short_creator": "Berkshire CC Bioscience Image Library",
-   "license": "cc0",
-   "license_version": "1.0",
-   "page": "https://www.flickr.com/photos/146824358@N03/41931906281/",
-   "download": "https://live.staticflickr.com/968/41931906281_876ba0bf9c_b.jpg",
-   "note": "long section: cardiac muscle"
-  },
-  "bcc-28024315638": {
-   "title": "Muscle Tissue: Teased Smooth",
-   "creator": "Berkshire Community College Bioscience Image Library",
-   "short_creator": "Berkshire CC Bioscience Image Library",
-   "license": "cc0",
-   "license_version": "1.0",
-   "page": "https://www.flickr.com/photos/146824358@N03/28024315638/",
-   "download": "https://live.staticflickr.com/870/28024315638_5236577e75_b.jpg",
-   "note": "whole mount: teased smooth muscle"
-  },
-  "bcc-28024315138": {
-   "title": "Muscle Tissue: Teased Smooth",
-   "creator": "Berkshire Community College Bioscience Image Library",
-   "short_creator": "Berkshire CC Bioscience Image Library",
-   "license": "cc0",
-   "license_version": "1.0",
-   "page": "https://www.flickr.com/photos/146824358@N03/28024315138/",
-   "download": "https://live.staticflickr.com/865/28024315138_83c566149e_b.jpg",
-   "note": "whole mount: teased smooth muscle"
-  },
   "bcc-41850850452": {
    "title": "Nervous Tissue: Spinal Cord Motor Neuron",
    "creator": "Berkshire Community College Bioscience Image Library",
@@ -556,46 +491,6 @@
    "page": "https://www.flickr.com/photos/146824358@N03/41850850452/",
    "download": "https://live.staticflickr.com/976/41850850452_eb5a3d3db4_b.jpg",
    "note": "smear: spinal cord"
-  },
-  "bcc-41850850692": {
-   "title": "Nervous Tissue: Spinal Cord Motor Neuron",
-   "creator": "Berkshire Community College Bioscience Image Library",
-   "short_creator": "Berkshire CC Bioscience Image Library",
-   "license": "cc0",
-   "license_version": "1.0",
-   "page": "https://www.flickr.com/photos/146824358@N03/41850850692/",
-   "download": "https://live.staticflickr.com/969/41850850692_1ff72db900_b.jpg",
-   "note": "smear: spinal cord"
-  },
-  "bcc-27854452618": {
-   "title": "Epithelial Tissues: Simple Columnar Epithelium",
-   "creator": "Berkshire Community College Bioscience Image Library",
-   "short_creator": "Berkshire CC Bioscience Image Library",
-   "license": "cc0",
-   "license_version": "1.0",
-   "page": "https://www.flickr.com/photos/146824358@N03/27854452618/",
-   "download": "https://live.staticflickr.com/969/27854452618_4d77c28d01_b.jpg",
-   "note": "cross section: mammalian gut"
-  },
-  "bcc-40087100490": {
-   "title": "Muscle Tissue: Smooth",
-   "creator": "Berkshire Community College Bioscience Image Library",
-   "short_creator": "Berkshire CC Bioscience Image Library",
-   "license": "cc0",
-   "license_version": "1.0",
-   "page": "https://www.flickr.com/photos/146824358@N03/40087100490/",
-   "download": "https://live.staticflickr.com/824/40087100490_1283faaa3b_b.jpg",
-   "note": "cross section: smooth muscle"
-  },
-  "bcc-41894249891": {
-   "title": "Muscle Tissue: Smooth",
-   "creator": "Berkshire Community College Bioscience Image Library",
-   "short_creator": "Berkshire CC Bioscience Image Library",
-   "license": "cc0",
-   "license_version": "1.0",
-   "page": "https://www.flickr.com/photos/146824358@N03/41894249891/",
-   "download": "https://live.staticflickr.com/863/41894249891_6fca4eb398_b.jpg",
-   "note": "cross section: smooth muscle"
   },
   "bcc-40087100000": {
    "title": "Muscle Tissue: Smooth",

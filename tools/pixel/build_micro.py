@@ -497,7 +497,7 @@ def credit_entry(key, s, files):
         attrib += "; cropped and framed" + (", shared under the same licence" if s["license"] == "by-sa" else "")
     return {"files": files, "source_key": key, "title": s["title"], "creator": s["creator"], "license": lic,
             "license_code": s["license"], "source_page": s["page"], "download": s["download"],
-            "attribution": attrib}
+            "original_file": s.get("original", s["download"]), "attribution": attrib}
 
 
 def cmd_cards(a):
