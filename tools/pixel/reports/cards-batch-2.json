@@ -124,5 +124,12 @@
   "restored": true,
   "status": "ok",
   "style": "pixel 1.1.0"
+ },
+ "ch4-ct-25": {
+  "from": "fig 9.21",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
  }
 }
