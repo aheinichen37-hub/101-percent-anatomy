@@ -9,7 +9,7 @@ The skin itself, the **cutaneous membrane**, has two layers. The outer **epiderm
 
 Under the skin is the **hypodermis** (subcutaneous layer), mostly fat. It anchors the skin to the muscle below and insulates. It's not technically part of the integument, which is a common exam trap.
 
-[picture: a block of skin cut open showing epidermis, dermis and hypodermis, with a hair follicle, sweat gland and blood vessels for reference]
+![A block of skin: epidermis, dermis and hypodermis, with a hair follicle, a sweat gland and blood vessels. Adapted from OpenStax Anatomy and Physiology 2e, fig 5.2, CC BY 4.0.](img/ch5-lay-p1.png)
 
 ? The fatty layer under the dermis that is not part of the skin? | Hypodermis
 
@@ -31,7 +31,7 @@ The epidermis has up to five layers, or strata. New cells form at the bottom and
 4. **Stratum lucidum**: a thin, clear layer of dead cells, found only in thick skin.
 5. **Stratum corneum**: 15 to 30 layers of dead, keratin-filled cells that are constantly shed.
 
-[picture: cross-section of thick skin epidermis with all five strata labeled from deep to superficial, plus a melanocyte, a Merkel cell and a Langerhans cell marked in their layers]
+![The five strata of thick skin epidermis, with a melanocyte and a Merkel cell in the stratum basale (Langerhans cells, in the stratum spinosum, are not drawn in this figure). Adapted from OpenStax Anatomy and Physiology 2e, fig 5.5, CC BY 4.0.](img/ch5-str-p1.png)
 
 A memory trick, from the bottom up: "Before Signing, Get Legal Counsel" (basale, spinosum, granulosum, lucidum, corneum).
 
@@ -49,7 +49,7 @@ The dermis has two layers. The thin, upper **papillary layer** is loose areolar 
 
 Two fibers give the dermis its feel. **Collagen** provides strength and holds water. **Elastin** lets skin stretch and snap back. With age, both decline. If skin stretches too fast, as in pregnancy or rapid growth, the dermis can tear, leaving **striae** (stretch marks).
 
-[picture: section of the dermis showing the papillary layer with dermal papillae under the epidermis, and the deeper reticular layer with thick collagen bundles]
+![The dermis: the papillary layer with its dermal papillae just under the epidermis, and the deeper reticular layer. Adapted from OpenStax Anatomy and Physiology 2e, fig 5.11, CC BY 4.0.](img/ch5-der-p1.png)
 
 ? Finger-like projections of the dermis that form fingerprints? | Dermal papillae
 

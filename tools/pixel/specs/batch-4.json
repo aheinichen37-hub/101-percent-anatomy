@@ -1,0 +1,118 @@
+{
+ "ch5-lay-p1": {
+  "fig": "5.2",
+  "crop": [
+   140,
+   0,
+   790,
+   723
+  ],
+  "scale": 1.5,
+  "spots": {
+   "epidermis": [
+    228,
+    280
+   ],
+   "dermis": [
+    215,
+    330
+   ],
+   "hypodermis": [
+    185,
+    668
+   ],
+   "hair follicle": [
+    290,
+    373
+   ],
+   "sweat gland": [
+    587,
+    514
+   ],
+   "blood vessels": [
+    644,
+    668
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 5.2, CC BY 4.0",
+  "margin": 90
+ },
+ "ch5-str-p1": {
+  "fig": "5.5",
+  "crop": [
+   262,
+   10,
+   712,
+   725
+  ],
+  "scale": 1.5,
+  "margin": 96,
+  "spots": {
+   "stratum corneum": [
+    290,
+    95
+   ],
+   "stratum lucidum": [
+    290,
+    176
+   ],
+   "stratum granulosum": [
+    290,
+    252
+   ],
+   "stratum spinosum": [
+    290,
+    415
+   ],
+   "stratum basale": [
+    450,
+    565
+   ],
+   "melanocyte": [
+    368,
+    635
+   ],
+   "Merkel cell": [
+    642,
+    601
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 5.5, CC BY 4.0"
+ },
+ "ch5-der-p1": {
+  "fig": "5.11",
+  "crop": [
+   15,
+   150,
+   418,
+   677
+  ],
+  "scale": 1.5,
+  "margin": 90,
+  "spots": {
+   "epidermis": [
+    60,
+    240
+   ],
+   "dermal papillae": [
+    101,
+    282
+   ],
+   "papillary layer": [
+    140,
+    340
+   ],
+   "reticular layer": [
+    90,
+    520
+   ]
+  },
+  "add": [
+   "dermal papillae",
+   "papillary layer",
+   "reticular layer"
+  ],
+  "_note": "fig 5.11 draws the dermal papillae but does not label the dermis layers; papillary layer spot is just under the papillae, reticular layer spot in the deep dermis (OpenStax 5.1 text)",
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 5.11, CC BY 4.0"
+ }
+}

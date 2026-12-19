@@ -1,0 +1,126 @@
+{
+ "ch5-der-p1": {
+  "file": "figs/readings/ch5-der-p1.png",
+  "labels": 4,
+  "missing": [],
+  "ocr": {
+   "dermal papillae": "spec",
+   "epidermis": "spec",
+   "papillary layer": "spec",
+   "reticular layer": "spec"
+  },
+  "size": [
+   1143,
+   849
+  ],
+  "spots": {
+   "dermal papillae": [
+    132,
+    69
+   ],
+   "epidermis": [
+    112,
+    48
+   ],
+   "papillary layer": [
+    152,
+    98
+   ],
+   "reticular layer": [
+    127,
+    188
+   ]
+  }
+ },
+ "ch5-lay-p1": {
+  "file": "figs/readings/ch5-lay-p1.png",
+  "labels": 6,
+  "missing": [],
+  "ocr": {
+   "blood vessels": "spec",
+   "dermis": "spec",
+   "epidermis": "spec",
+   "hair follicle": "spec",
+   "hypodermis": "spec",
+   "sweat gland": "spec"
+  },
+  "size": [
+   1515,
+   1143
+  ],
+  "spots": {
+   "blood vessels": [
+    342,
+    337
+   ],
+   "dermis": [
+    127,
+    168
+   ],
+   "epidermis": [
+    134,
+    143
+   ],
+   "hair follicle": [
+    165,
+    190
+   ],
+   "hypodermis": [
+    112,
+    337
+   ],
+   "sweat gland": [
+    313,
+    260
+   ]
+  }
+ },
+ "ch5-str-p1": {
+  "file": "figs/readings/ch5-str-p1.png",
+  "labels": 7,
+  "missing": [],
+  "ocr": {
+   "Merkel cell": "spec",
+   "melanocyte": "spec",
+   "stratum basale": "spec",
+   "stratum corneum": "spec",
+   "stratum granulosum": "spec",
+   "stratum lucidum": "spec",
+   "stratum spinosum": "spec"
+  },
+  "size": [
+   1251,
+   1131
+  ],
+  "spots": {
+   "Merkel cell": [
+    286,
+    299
+   ],
+   "melanocyte": [
+    149,
+    316
+   ],
+   "stratum basale": [
+    190,
+    281
+   ],
+   "stratum corneum": [
+    110,
+    46
+   ],
+   "stratum granulosum": [
+    110,
+    124
+   ],
+   "stratum lucidum": [
+    110,
+    86
+   ],
+   "stratum spinosum": [
+    110,
+    206
+   ]
+  }
+ }
+}
