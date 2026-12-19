@@ -36,7 +36,7 @@ Passive methods:
 
 A **solute** is anything dissolved in a solution. **Tonicity** describes how a solution's solute level affects water movement into a cell. In an **isotonic** solution, solute levels match and there's no net water movement. In a **hypotonic** solution, there's less solute outside, so water rushes in and the cell swells. In a **hypertonic** solution, there's more solute outside, so water leaves and the cell shrinks.
 
-[picture: three red blood cells side by side in hypotonic (swollen), isotonic (normal) and hypertonic (shriveled) solutions, with arrows showing which way water moves]
+![A red blood cell in hypotonic, isotonic and hypertonic solutions. Adapted from OpenStax Anatomy and Physiology 2e, fig 3.8, CC BY 4.0.](img/ch3-tr-p1.png)
 
 ? Water rushes into a cell and it swells. What kind of solution is it sitting in? | Hypotonic
 

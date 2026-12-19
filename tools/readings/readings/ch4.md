@@ -66,7 +66,7 @@ The main resident cell is the **fibroblast**, which makes fibers and ground subs
 
 ? The cell that makes connective tissue fibers? | Fibroblast
 
-[picture: areolar tissue under a microscope with collagen, elastic and reticular fibers, a fibroblast, a macrophage, a mast cell and an adipocyte labeled]
+![Areolar connective tissue: its fibers and cells. Adapted from OpenStax Anatomy and Physiology 2e, fig 4.12, CC BY 4.0.](img/ch4-ct-p1.png)
 
 Loose connective tissue:
 - **Areolar tissue**: all three fibers, loosely woven. It cushions organs and lies under epithelia.

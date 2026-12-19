@@ -423,4 +423,88 @@ def membrane():
     return credit(im, d, "Based on OpenStax Anatomy and Physiology 2e, figs 3.3 and 3.4 (plasma membrane), CC BY 4.0")
 
 
-BUILDERS = {"ch3-mem-p1": membrane, "ch2-org-p1": lipids, "ch2-inorg-p1": ph_scale, "ch1-ser-p1": ser_balloon, "ch2-atom-p1": atom, "ch2-bond-p1": water, "ch2-rxn-p1": reactions}
+# ---------- ch3-tr-p1: a red blood cell in three solutions (fig 3.8, bottom row) ---------------
+
+def raw_cut(fig, crop, k, paint=(), colour=(206, 30, 30)):
+    """A figure crop pixelated without the label cleaner (for small drawings it would wipe);
+    grey text pixels inside the `paint` boxes (fig px) take `colour` first (text inside a shape)."""
+    img = Image.open(os.path.join(os.path.dirname(HERE).rsplit("/tools", 1)[0], "figs", fig + ".jpg")).convert("RGB")
+    rgb = np.asarray(img).copy()
+    import cv2
+    hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
+    for x0, y0, x1, y1 in paint:                         # dark or grey text pixels, not the paper
+        sub = rgb[y0:y1, x0:x1]
+        h = hsv[y0:y1, x0:x1]
+        white = (h[..., 1] < 40) & (h[..., 2] > 225)
+        sub[~white & ((h[..., 1] < 160) | (h[..., 2] < 200))] = colour
+    hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
+    rgb[(hsv[..., 1] < 60) & (hsv[..., 2] > 150)] = 255     # soft grey shadows and JPEG haze: paper
+    c = Image.fromarray(rgb).crop(crop)
+    big = c.resize((round(c.width * k), round(c.height * k)), Image.LANCZOS)
+    small, _ = px.pixelize(big, F, 1, leaders=False, merge=6, flat_skin=False)
+    p = np.pad(small, 1, mode="edge")                   # lone outline specks inside a fill
+    nb = np.stack([p[:-2, 1:-1], p[2:, 1:-1], p[1:-1, :-2], p[1:-1, 2:]], -1)
+    lone = (small == px.LOUT) & (nb == nb[..., :1]).all(-1) & (nb[..., 0] > px.LOUT)
+    small[lone] = nb[..., 0][lone]
+    return Image.fromarray(px.to_rgb(small))
+
+
+def tonicity():
+    cells = [("hypotonic", (386, 206, 480, 279), [(420, 222, 470, 264)], "water moves in:", "the cell swells"),
+             ("isotonic", (231, 206, 320, 279), [(262, 230, 312, 266)], "no net water", "movement"),
+             ("hypertonic", (66, 206, 148, 279), [], "water moves out:", "the cell shrivels")]
+    cw = 112
+    W, H = cw * 3 + 8, 124
+    im, d = canvas(W, H)
+    for i, (name, crop, paint, l1, l2) in enumerate(cells):
+        x = 4 + i * cw
+        art = raw_cut("3.8", crop, 2.7, paint)
+        centred(d, x + cw // 2, 4, name, EDGE["purple"])
+        im.paste(art, (x + (cw - art.width) // 2, 16))
+        centred(d, x + cw // 2, 16 + art.height + 6, l1, INK)
+        centred(d, x + cw // 2, 16 + art.height + 14, l2, INK)
+    centred(d, W // 2, H - 10, "yellow arrows: water in    green arrows: water out", GREY)
+    return credit(im, d, OS.format("3.8"))
+
+
+# ---------- ch4-ct-p1: areolar connective tissue (fig 4.12, the drawing) ------------------------
+
+def soft_art(fig, crop, k, recolor=(), blur=5, merge=25):
+    """A soft painted figure as pixel art: hand-unified colour families (recolor: list of
+    (hue_lo, hue_hi, sat_min, val_max, hex)), a light median blur, outlines only where two
+    colour families meet. Returns (art, to_art)."""
+    import cv2
+    c = clean_figure(fig, crop).copy()
+    hsv = cv2.cvtColor(c, cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
+    h, sat, val = hsv[..., 0] * 360 / 256, hsv[..., 1] / 255, hsv[..., 2] / 255
+    for lo, hi, smin, vmax, hx in recolor:
+        c[(h > lo) & (h < hi) & (sat > smin) & (val < vmax)] = px.HEX(hx)
+    c = cv2.medianBlur(c, blur)
+    big = Image.fromarray(c).resize((round(c.shape[1] * k), round(c.shape[0] * k)), Image.LANCZOS)
+    small, _ = px.pixelize(big, F, 1, leaders=False, merge=merge, flat_skin=False, lines=False, inner=True)
+    art = Image.fromarray(px.to_rgb(small))
+    s = art.width / c.shape[1]
+    return art, (lambda x, y: (int(round((x - crop[0]) * s)), int(round((y - crop[1]) * s))))
+
+
+def areolar():
+    crop = (160, 4, 597, 378)
+    art, f2a = soft_art("4.12", crop, 2.1, recolor=[(40, 110, 0.25, 0.8, "#68a65a"),     # elastic fibres
+                                                     (150, 215, 0.15, 0.85, "#7c9ae0"),   # fibroblast
+                                                     (250, 335, 0.10, 1.0, "#bba3d9")])   # mesenchymal cell
+    m = 78
+    W, H = art.width + 2 * m, art.height + 8
+    im, d = canvas(W, H)
+    P = paste(im, art, m, 4)
+    S = lambda x, y: P(f2a(x, y))
+    # spots: the far ends of fig 4.12's own leaders
+    tag(d, "reticular fibers", m - 6, 20, S(257, 37), "L", width=66)
+    tag(d, "elastic fibers", m - 6, 150, S(256, 222), "L", width=66)
+    tag(d, "fibroblast", m - 6, 210, S(340, 310), "L", width=66)
+    tag(d, "adipocyte", W - m + 6, 70, S(385, 113), "R", width=66)
+    tag(d, "collagen fibers", W - m + 6, 124, S(490, 188), "R", width=66)
+    tag(d, "macrophage", W - m + 6, 218, S(488, 320), "R", width=66)
+    return credit(im, d, OS.format("4.12"))
+
+
+BUILDERS = {"ch4-ct-p1": areolar, "ch3-tr-p1": tonicity, "ch3-mem-p1": membrane, "ch2-org-p1": lipids, "ch2-inorg-p1": ph_scale, "ch1-ser-p1": ser_balloon, "ch2-atom-p1": atom, "ch2-bond-p1": water, "ch2-rxn-p1": reactions}
