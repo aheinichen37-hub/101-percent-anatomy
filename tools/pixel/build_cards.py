@@ -253,7 +253,9 @@ def place_plate(W, H, box, pw, ph, gap=6):
     return None
 
 
-def answer_art(q_art, mask, name):
+def answer_art(q_art, mask, name, dot=None, plate=None):
+    """dot / plate: optional hand spots in art px (specs/cards-batch-N.json) for markers whose
+    centre is not on the structure (rings) or whose plate would cover the drawing."""
     arr = q_art.copy()
     inner = cv2.erode(mask.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
     rim = mask & ~inner
@@ -271,13 +273,18 @@ def answer_art(q_art, mask, name):
     else:
         x, y = W // 2, H // 2
         box = (x, y, x, y)
+    if dot:                                            # hand spot, snapped onto the marker
+        x, y = dot
+        if len(xs) and not mask[min(y, H - 1), min(x, W - 1)]:
+            k = int(((xs - x) ** 2 + (ys - y) ** 2).argmin())
+            x, y = int(xs[k]), int(ys[k])
     spot = None
     for font, line, top in ((FONT, LINE, TOP), (SMALL, 7, 4)):
         lines = wrap(name, font, 150 if font is FONT else 100)
         tw = int(max(font.getlength(l) for l in lines))
         th = line * len(lines) - 2
         pw, ph = tw + 8, th + 8
-        spot = place_plate(W, H, box, pw, ph)
+        spot = tuple(plate) if plate else place_plate(W, H, box, pw, ph)
         if spot:
             break
     if spot is None:                                   # last resort: top-left corner
@@ -294,6 +301,30 @@ def answer_art(q_art, mask, name):
     return img
 
 
+def hand_colours(q, cspec, M):
+    """Hand colour fixes from specs/cards-batch-N.json (opt-in per card):
+    recolor: [[src, dst, tol]] flat scene colours the palette would lose;
+    paint: [{"poly": figure px, "median": k, "min": channel floor, "to": hex}] pale parts of a figure (white
+    tendons, floor shadows) that would otherwise read as background."""
+    if not (cspec.get("recolor") or cspec.get("paint")):
+        return q
+    qa = np.asarray(q).astype(np.int16).copy()
+    for src, dst, tol in cspec.get("recolor", []):
+        qa[np.abs(qa - np.int16(px.HEX(src))).max(-1) <= tol] = px.HEX(dst)
+    for pt in cspec.get("paint", []):
+        if M is None:
+            continue
+        poly = np.float32(pt["poly"]) @ M[:, :2].T + M[:, 2]
+        inside = np.zeros(qa.shape[:2], np.uint8)
+        cv2.fillPoly(inside, [np.round(poly).astype(np.int32)], 1)
+        if pt.get("median"):                         # fine hatching that pixelates to smudges
+            sm = cv2.medianBlur(np.clip(qa, 0, 255).astype(np.uint8), pt["median"]).astype(np.int16)
+            qa[inside > 0] = sm[inside > 0]
+        if pt.get("to"):
+            qa[(inside > 0) & (qa.min(-1) >= pt.get("min", 0))] = px.HEX(pt["to"])
+    return Image.fromarray(qa.astype(np.uint8))
+
+
 def save_jpg(img, path):
     img.convert("RGB").save(path, quality=95, subsampling=0)
 
@@ -307,6 +338,7 @@ def build(cid, names, rev, out):
         size = (round(q.width * k), round(q.height * k))
         q = q.resize(size, Image.LANCZOS)
         m = m.resize(size, Image.BILINEAR)
+    cspec = load_specs("cards").get(cid, {})
     leaders = not os.path.exists(os.path.join(REPO, "tools/diagrams/report.json")) or \
         cid not in json.load(open(os.path.join(REPO, "tools/diagrams/report.json")))
     fig = FIGS.get(cid)
@@ -323,6 +355,7 @@ def build(cid, names, rev, out):
             line_k = max(5, int(round(5 * float(np.hypot(*M[0, :2])))) | 1)
         q = Image.fromarray(np.ascontiguousarray(qa))
     line_k = locals().get("line_k", 5)
+    q = hand_colours(q, cspec, locals().get("M"))
     people = fig in PEOPLE if fig else cid.rsplit("-", 1)[0] in PEOPLE_DECKS
     small, big = px.pixelize(q, F, F, leaders=leaders, flat_skin=people, line_k=line_k)
     q_art = px.to_rgb(small)
@@ -344,7 +377,7 @@ def build(cid, names, rev, out):
     q_art, ctx = add_context(q_art, fig, locals().get("M"), cid)
     CONTEXT_LOG[cid] = ctx
     big = Image.fromarray(q_art).resize((q_art.shape[1] * F, q_art.shape[0] * F), Image.NEAREST)
-    a_art = answer_art(q_art, mask, names.get(cid, cid))
+    a_art = answer_art(q_art, mask, names.get(cid, cid), cspec.get("dot"), cspec.get("plate"))
     a_new = a_art.resize((a_art.width * F, a_art.height * F), Image.NEAREST)
     W, H = q.size
     pad = lambda im, mode, fill: _pad(im, (W, H), mode, fill)
