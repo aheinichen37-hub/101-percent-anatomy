@@ -1,18 +1,4 @@
 {
- "ch1-reg-8": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch1-reg-9": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
  "ch1-ser-0": {
   "from": "b534dd0",
   "kind": "pixel",

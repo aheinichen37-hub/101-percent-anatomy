@@ -8,6 +8,8 @@ Current version: 4.9.0
 
 4.9.0: pixel batches 2-4 (Units 1-6: chemistry, cells, tissues, skin, hair and nails, bone cells), 48 histology cards as framed real micrographs (`tools/pixel/build_micro.py`, credits in `tools/pixel/credits/micro.json`) and 8 reading micrographs.
 
+4.8.1: all 51 Body Regions cards (Unit 1, `ch1-reg`) now use the 3D skin model. The other 26 (24 pixel-art pictures and the 2 textbook crops for Otic and Nasal: head and face, neck, arm and hand, groin, thigh, foot) are painted on the BodyParts3D `skin` mesh (`tools/anat3d/landmarks.json`) and were taken out of the pixel batch lists (`tools/pixel/batches.json`, `reports/cards-batch-1.json`). The skin mesh has no modelled ear, so Otic is painted where the ear sits.
+
 4.8.0: Unit 1 pictures redrawn as pixel art, and the Unit 1 readings get labeled pixel pictures (batch 1 of the pixel plan).
 
 4.7.1: every reading has its own icon (`tools/readings/icons.py` v2.0.0: 40 px grid, 2.25 px round strokes in the unit colour, one soft accent fill, small corner badges for change, injury or growth); Unit 1 icons redrawn to the same style.
