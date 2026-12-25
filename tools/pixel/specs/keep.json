@@ -4549,5 +4549,12 @@
   "deblack": true,
   "dark": 60,
   "holes": false
+ },
+ "12.2": {
+  "base": "clean",
+  "deblack": true,
+  "dark": 90,
+  "holes": false,
+  "rim": false
  }
 }
