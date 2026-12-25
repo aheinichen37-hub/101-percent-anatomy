@@ -16,7 +16,19 @@ def load(fig):
 
 def clean(fig):
     spec = load(fig)
-    rgb = np.array(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB"))
+    fig = spec.get("src", fig)          # a second treatment of one figure has its own key
+    if spec.get("base") == "clean":     # start from the automatic cleaner's label-free figure
+        import sys
+        sys.path.insert(0, HERE)
+        from clean import clean_figure
+        rgb = np.ascontiguousarray(clean_figure(fig))
+        if spec.get("deblack"):          # leader ends it left behind: the figure's near-black strokes
+            a = np.array(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")).astype(np.int16)
+            gray0 = cv2.cvtColor(a.astype(np.uint8), cv2.COLOR_RGB2GRAY)
+            m = (gray0 < 75).astype(np.uint8) * 255
+            rgb = cv2.inpaint(rgb, cv2.dilate(m, np.ones((5, 5), np.uint8)), 3, cv2.INPAINT_TELEA)
+    else:
+        rgb = np.array(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB"))
     gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
     line = np.zeros(gray.shape, np.uint8)
     for x1, y1, x2, y2 in spec.get("erase", []):
