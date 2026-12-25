@@ -3,7 +3,9 @@
   "snap": true
  },
  "ch25-neph-14": {
-  "snap": true
+  "snap": true,
+  "dark_v": 0.3,
+  "line_thresh": 255
  },
  "ch25-neph-15": {
   "snap": true
@@ -15,10 +17,14 @@
   "snap": true
  },
  "ch25-neph-18": {
-  "snap": true
+  "snap": true,
+  "dark_v": 0.3,
+  "line_thresh": 255
  },
  "ch25-neph-19": {
-  "snap": true
+  "snap": true,
+  "dark_v": 0.3,
+  "line_thresh": 255
  },
  "ch25-neph-2": {
   "snap": true
