@@ -364,6 +364,13 @@ def from_figure(spec):
     m = Image.new("RGBA", q.size, (0, 0, 0, 0))
     for poly in spec.get("markers") or [spec["marker"]]:       # "markers": a pair (both menisci)
         ImageDraw.Draw(m).polygon([(x - x0, y - y0) for x, y in poly], fill=HILITE + (spec.get("alpha", 150),))
+    if spec.get("trim"):          # the tint stops at the drawing's own edge, never on blank paper
+        white = (np.asarray(q.convert("RGB")).min(-1) > 240).astype(np.uint8)
+        n, cc = cv2.connectedComponents(white, connectivity=4)
+        rim = np.unique(np.concatenate([cc[0], cc[-1], cc[:, 0], cc[:, -1]]))
+        ma = np.array(m)
+        ma[np.isin(cc, rim[rim > 0])] = 0
+        m = Image.fromarray(ma)
     return q, m
 
 

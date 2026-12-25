@@ -75,52 +75,52 @@
    "vertebral foramen": "spec"
   },
   "size": [
-   2919,
+   3129,
    1161
   ],
   "spots": {
    "body": [
-    245,
+    280,
     241
    ],
    "inferior articular process": [
-    740,
+    775,
     228
    ],
    "intervertebral foramen": [
-    710,
+    745,
     220
    ],
    "lamina": [
-    251,
+    286,
     134
    ],
    "pedicle": [
-    273,
+    308,
     179
    ],
    "spinous process": [
-    233,
+    268,
     51
    ],
    "superior articular process": [
-    727,
+    762,
     74
    ],
    "superior articular process (facet)": [
-    190,
+    225,
     161
    ],
    "transverse process": [
-    334,
+    369,
     118
    ],
    "vertebral arch": [
-    265,
+    300,
     154
    ],
    "vertebral foramen": [
-    211,
+    246,
     168
    ]
   }
@@ -144,56 +144,56 @@
    "trochlea": "spec"
   },
   "size": [
-   1773,
+   1809,
    1770
   ],
   "spots": {
    "anatomical neck": [
-    187,
-    39
+    201,
+    40
    ],
    "capitulum": [
-    114,
+    126,
     477
    ],
    "coronoid fossa": [
-    139,
+    151,
     469
    ],
    "deltoid tuberosity": [
-    139,
+    151,
     235
    ],
    "greater tubercle": [
-    132,
+    144,
     30
    ],
    "head": [
-    256,
+    213,
     57
    ],
    "lateral epicondyle": [
-    480,
+    492,
     451
    ],
    "lesser tubercle": [
-    162,
+    178,
     44
    ],
    "medial epicondyle": [
-    173,
+    185,
     482
    ],
    "olecranon fossa": [
-    432,
+    444,
     456
    ],
    "surgical neck": [
-    369,
-    114
+    396,
+    103
    ],
    "trochlea": [
-    151,
+    163,
     488
    ]
   }
@@ -305,8 +305,8 @@
     351
    ],
    "trapezoid": [
-    215,
-    344
+    225,
+    348
    ],
    "triquetrum": [
     293,

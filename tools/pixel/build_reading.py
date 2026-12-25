@@ -196,6 +196,16 @@ def build(pid, out_dir, report):
         for x0, y0, x1, y1 in opts.get("wipe", []) + spec.get("wipe", []):
             src[max(y0 - oy, 0):max(y1 - oy, 0), max(x0 - ox, 0):max(x1 - ox, 0)] = 255
         src = cv2.inpaint(src, lead, 2, cv2.INPAINT_TELEA)
+        rep = spec.get("repair")
+        if rep:                   # a spot the leaders damaged: back to the figure, leaders painted out,
+            for x0, y0, x1, y1 in rep["boxes"]:              # and only the crossed outlines redrawn
+                sl = np.s_[max(y0 - oy, 0):y1 - oy, max(x0 - ox, 0):x1 - ox]
+                part = rgb.copy()
+                for a, b, c, e in rep["leads"]:
+                    cv2.line(part, (round(a - ox), round(b - oy)), (round(c - ox), round(e - oy)), (255, 255, 255), 5)
+                for a, b, c, e, w in rep["ink"]:
+                    cv2.line(part, (round(a - ox), round(b - oy)), (round(c - ox), round(e - oy)), (30, 28, 32), w, cv2.LINE_AA)
+                src[sl] = part[sl]
         if spec.get("shrink"):    # tall drawings: fewer art pixels, so the labels stay readable
             src = cv2.resize(src, None, fx=spec["shrink"], fy=spec["shrink"], interpolation=cv2.INTER_AREA)
         g = cv2.cvtColor(src, cv2.COLOR_RGB2GRAY)

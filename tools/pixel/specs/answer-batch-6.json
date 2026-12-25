@@ -34,5 +34,11 @@
  "ch8-arm-18": {
   "dark_v": 0.65,
   "line_thresh": 6
+ },
+ "ch7-vert-12": {
+  "move": [
+   228,
+   98
+  ]
  }
 }
