@@ -67,7 +67,7 @@ def lipoproteins():
     text(d, (338, 110), "back to the liver", INK, 96)
     text(d, (228, 236), "liver", INK, 40)
     point(d, (258, 240), (297, 282))
-    text(d, (292, 310), "\"good\" cholesterol", EDGE["green"], 140)
+    text(d, (308, 310), "\"good\" cholesterol", EDGE["green"], 140)
     return finish(im, d, 320, CC + "figs 20.3 and 23.27, CC BY 4.0")
 
 
@@ -169,7 +169,7 @@ def kidney():
                               ("renal papilla", 204, (528, 296))], 90)
     labels(d, to, "right", 346, [("renal medulla (all the pyramids)", 82, (634, 140)),
                                  ("renal column", 196, (574, 326)), ("renal pyramid", 162, (608, 280)),
-                                 ("renal cortex", 232, (650, 350)), ("renal capsule", 266, (640, 400))], 90)
+                                 ("renal cortex", 232, (650, 350)), ("renal capsule", 266, (628, 397))], 90)
     return finish(im, d, 290, CC + "fig 25.8, CC BY 4.0")
 
 

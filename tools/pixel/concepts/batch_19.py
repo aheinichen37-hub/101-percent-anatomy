@@ -58,7 +58,7 @@ def pregnancy():
     to = paste(im, "28.11", [18, 94, 374, 450], 250, (95, 4))
     labels(d, to, "left", 4, [("amniotic fluid", 40, (112, 222)), ("yolk sac", 84, (178, 170)), ("fetus", 130, (150, 270)),
                               ("amnion", 210, (182, 368))], 80)
-    labels(d, to, "right", 356, [("placenta", 40, (262, 133)), ("umbilical cord", 160, (232, 288)),
+    labels(d, to, "right", 356, [("placenta", 40, (232, 139)), ("umbilical cord", 160, (232, 288)),
                                  ("chorion", 200, (250, 319))], 80)
     text(d, (220, 260), "the placenta, enlarged", EDGE["purple"], 200, True)
     to = paste(im, "28.11", [508, 104, 862, 442], 200, (120, 274))

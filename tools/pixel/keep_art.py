@@ -92,6 +92,8 @@ def clean(fig):
         cv2.fillPoly(rgb, [np.array(pts, np.int32)], (255, 255, 255))
     for x0, y0, x1, y1 in spec.get("wipe", []):
         rgb[y0:y1, x0:x1] = 255
+    for x0, y0, x1, y1, *c in spec.get("fill", []):   # one flat colour put back where a pointer was wiped
+        rgb[y0:y1, x0:x1] = c
     for pts in spec.get("inpaint", []):       # a drawn pointer over the art, filled from around it
         m = np.zeros(rgb.shape[:2], np.uint8)
         cv2.fillPoly(m, [np.array(pts, np.int32)], 255)

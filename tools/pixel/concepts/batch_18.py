@@ -107,9 +107,11 @@ def electrolytes():
         ion(x, y, "HPO4", "green")
     for x, y, n in ((22, 40, "Na+"), (226, 62, "Cl-"), (20, 236, "Cl-"), (228, 228, "Na+")):
         ion(x, y, n, "red", 16)
-    for y, n, words in ((66, "Na+", "sodium"), (102, "Cl-", "chloride"), (140, "Ca2+", "calcium"), (180, "Mg2+", "magnesium"), (220, "HCO3-", "bicarbonate")):
+    for y, n, words in ((60, "Na+", "sodium"), (100, "Cl-", "chloride"), (140, "Ca2+", "calcium"), (180, "Mg2+", "magnesium"), (220, "HCO3-", "bicarbonate")):
         ion(284, y, n, "red" if y < 120 else "green", 15)
         text(d, (310, y - 3), words, INK, 110)
+    d.ellipse((149, 169, 193, 213), fill=FILL["purple"], outline=INK)
+    text(d, (171, 188), "nucleus", INK, 60, True)
     text(d, (124, 258), "main ions inside: potassium and phosphate", INK, 250, True)
     text(d, (124, 278), "main ions outside: sodium and chloride", INK, 250, True)
     return finish(im, d, 292, BASED + "ch. 26, CC BY 4.0")
