@@ -1,19 +1,5 @@
 {
- "ch13-cns-17": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
  "ch13-cns-18": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-cns-19": {
   "from": "b534dd0",
   "kind": "pixel",
   "restored": true,
@@ -62,49 +48,7 @@
   "status": "ok",
   "style": "pixel 1.1.0"
  },
- "ch13-cns-3": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
  "ch13-cns-4": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-cns-5": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-cns-6": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-cns-7": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-cns-8": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-cns-9": {
   "from": "b534dd0",
   "kind": "pixel",
   "restored": true,
@@ -209,13 +153,6 @@
   "status": "ok",
   "style": "pixel 1.1.0"
  },
- "ch13-csf-8": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
  "ch13-csf-9": {
   "from": "b534dd0",
   "kind": "pixel",
@@ -237,52 +174,10 @@
   "status": "ok",
   "style": "pixel 1.1.0"
  },
- "ch13-pns-10": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-pns-11": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-pns-12": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-pns-13": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
  "ch13-pns-2": {
   "from": "b534dd0",
   "kind": "pixel",
   "restored": false,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-pns-21": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
-  "status": "ok",
-  "style": "pixel 1.1.0"
- },
- "ch13-pns-22": {
-  "from": "b534dd0",
-  "kind": "pixel",
-  "restored": true,
   "status": "ok",
   "style": "pixel 1.1.0"
  },

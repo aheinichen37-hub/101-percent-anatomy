@@ -144,19 +144,6 @@
    }
   ]
  },
- "ch13-csf-3": {
-  "answer": "Pia mater",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     200,
-     330
-    ],
-    "share": 0.71
-   }
-  ]
- },
  "ch13-pns-8": {
   "answer": "Cervical plexus",
   "faults": [
@@ -565,97 +552,6 @@
      118
     ],
     "share": 0.6
-   }
-  ]
- },
- "ch6-str-15": {
-  "answer": "Foramen",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     136,
-     138
-    ],
-    "share": 0.57
-   }
-  ]
- },
- "ch6-str-16": {
-  "answer": "Fossa",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     368,
-     68
-    ],
-    "share": 0.85
-   }
-  ]
- },
- "ch6-str-17": {
-  "answer": "Condyle",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     78,
-     515
-    ],
-    "share": 0.97
-   }
-  ]
- },
- "ch6-str-18": {
-  "answer": "Tuberosity",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     279,
-     251
-    ],
-    "share": 0.71
-   }
-  ]
- },
- "ch7-skull-21": {
-  "answer": "Styloid process",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     235,
-     355
-    ],
-    "share": 0.58
-   }
-  ]
- },
- "ch7-skull-23": {
-  "answer": "Sella turcica",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     425,
-     372
-    ],
-    "share": 0.61
-   }
-  ]
- },
- "ch7-skull-24": {
-  "answer": "Crista galli",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     244,
-     99
-    ],
-    "share": 0.77
    }
   ]
  },

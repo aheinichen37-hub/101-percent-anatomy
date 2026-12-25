@@ -4,7 +4,9 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.9.0
+Current version: 4.10.0
+
+4.10.0: pixel cards from batches 5 (36), 7 (9) and 10 (29) plus the redrawn Ligament card. 41 first-pass cards were held back; the reasons are in `tools/pixel/redo.json`. `tools/pixel/sheets.py` 1.0.0 makes review sheets of a whole batch.
 
 4.9.0: pixel batches 2-4 (Units 1-6: chemistry, cells, tissues, skin, hair and nails, bone cells), 48 histology cards as framed real micrographs (`tools/pixel/build_micro.py`, credits in `tools/pixel/credits/micro.json`) and 8 reading micrographs.
 

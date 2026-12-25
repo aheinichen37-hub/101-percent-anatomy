@@ -106,7 +106,7 @@ def problems(fixes, names):
     try:                    # cards rebuilt by tools/pixel (pixel art, micrographs) don't use these fixes
         sys.path.insert(0, os.path.join(TOOLS, "pixel"))
         from pixel_cards import pixel_cards
-        rebuilt = {k for k, v in pixel_cards().items() if v.get("kind") == "micrograph"}
+        rebuilt = set(pixel_cards())
     except Exception:       # noqa: BLE001
         rebuilt = set()
     for cid, fix in fixes.items():
