@@ -96,6 +96,9 @@ def clean(fig):
         m = np.zeros(rgb.shape[:2], np.uint8)
         cv2.fillPoly(m, [np.array(pts, np.int32)], 255)
         rgb = cv2.inpaint(rgb, m, 5, cv2.INPAINT_TELEA)
+    for x0, y0, x1, y1, cx in spec.get("mirror", []):   # a symmetric drawing: its clean half, flipped
+        xs = 2 * cx - np.arange(x0, x1)
+        rgb[y0:y1, x0:x1] = rgb[y0:y1][:, xs].copy()
     for x0, y0, x1, y1, a in spec.get("unblend", []):  # a see-through white locator box taken off
         rgb[y0:y1, x0:x1] = np.clip((rgb[y0:y1, x0:x1] - a * 255.0) / (1 - a), 0, 255).astype(np.uint8)
     for x0, y0, x1, y1, dx in spec.get("clone", []):   # a straight edge healed from dx px along it

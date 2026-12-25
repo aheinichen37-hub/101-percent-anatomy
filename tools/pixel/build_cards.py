@@ -387,7 +387,7 @@ def from_figure(spec):
     if spec.get("match"):         # [[r,g,b],tol,grow]: inside the outline, tint only that colour
         rgb, tol, grow = spec["match"]
         # "match_clean": match on the label-free art, so leader lines leave no stripes in the tint
-        art = keep_art.clean(spec["fig"])[y0:y1, x0:x1] if spec.get("match_clean") else np.asarray(q)
+        art = keep_art.clean(spec.get("keep_key", spec["fig"]))[y0:y1, x0:x1] if spec.get("match_clean") else np.asarray(q)
         hit = (np.abs(art.astype(np.int16) - np.int16(rgb)).max(-1) <= tol).astype(np.uint8)
         if grow:
             hit = cv2.dilate(hit, np.ones((2 * grow + 1,) * 2, np.uint8))
@@ -444,7 +444,7 @@ def build(cid, names, rev, out):
     q_art = px.to_rgb(small)
     ff = cspec.get("from_fig") or {}
     if ff.get("keep"):
-        q_art = keep_art.art(ff["fig"], ff["crop"], (q_art.shape[1], q_art.shape[0]), px.OUTLINE, px.BG)
+        q_art = keep_art.art(ff.get("keep_key", ff["fig"]), ff["crop"], (q_art.shape[1], q_art.shape[0]), px.OUTLINE, px.BG)
     mask, alpha = snap_mask(m)
     mask = mask[:q_art.shape[0], :q_art.shape[1]]
     mv = load_specs("answer").get(cid, {}).get("move")
