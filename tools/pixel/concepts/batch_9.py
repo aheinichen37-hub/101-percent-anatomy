@@ -44,7 +44,7 @@ def cell2():
     return sheet([
         ("CNS: astrocyte", "12.11", (90, 90, 400, 345), 0.42, []),
         ("CNS: oligodendrocyte", "12.11", (360, 310, 660, 560), 0.42, []),
-        ("CNS: microglia", "12.11", (170, 25, 265, 120), 1.0, []),
+        ("CNS: microglia", "12.11", (173, 28, 256, 119), 1.1, []),
         ("CNS: ependymal cells", "12.11", (10, 385, 210, 600), 0.5, []),
         ("PNS: Schwann cells", "12.12", (200, 325, 700, 495), 0.34, []),
         ("PNS: satellite cells", "12.12", (170, 15, 475, 325), 0.34, []),
@@ -62,8 +62,8 @@ def cn():
 
 def cns1():
     return sheet([("Left side of the brain", "13.7", (50, 75, 545, 600), 0.5,
-                   [("frontal lobe", (155, 190)), ("precentral gyrus", (297, 165)), ("central sulcus", (325, 173)),
-                    ("postcentral gyrus", (346, 186)), ("parietal lobe", (400, 160)), ("occipital lobe", (465, 298)),
+                   [("frontal lobe", (155, 190)), ("precentral gyrus", (313, 165)), ("central sulcus", (325, 173)),
+                    ("postcentral gyrus", (337, 188)), ("parietal lobe", (400, 160)), ("occipital lobe", (465, 298)),
                     ("temporal lobe", (300, 330)), ("cerebellum", (440, 400)), ("brainstem", (385, 462))])],
                  1, "fig 13.7", margin=84)
 
