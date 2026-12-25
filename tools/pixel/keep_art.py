@@ -65,6 +65,7 @@ def clean(fig):
     rgb = cv2.inpaint(rgb, line & ink, 3, cv2.INPAINT_TELEA)
     if spec.get("strip"):                    # leader polylines drawn over the art, halo and all
         rgb = strip(rgb, spec["strip"], spec.get("strip_w", 3.6))
+    if spec.get("ghost"):                    # pale grey ghosts left out on the paper
         hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)     # pale grey ghosts left out on the paper
         _, cc = cv2.connectedComponents(((hsv[..., 1] < 45) & (hsv[..., 2] > 140)).astype(np.uint8), connectivity=4)
         edge = np.unique(np.concatenate([cc[0], cc[-1], cc[:, 0], cc[:, -1]]))
