@@ -15,7 +15,7 @@ By structure:
 - **Cartilaginous joint**: bones held by cartilage, no cavity.
 - **Synovial joint**: bones meet inside a fluid-filled cavity. Almost all freely movable joints are synovial.
 
-[picture: three side-by-side joints showing a fibrous joint (skull suture), a cartilaginous joint (intervertebral disc) and a synovial joint (knee with its cavity), each labeled with its movement class]
+![A skull suture (fibrous, synarthrosis), an intervertebral disc (cartilaginous, amphiarthrosis) and the knee with its cavity (synovial, diarthrosis). Adapted from OpenStax Anatomy and Physiology 2e, figs 9.3, 9.5 and 9.19, CC BY 4.0.](img/ch9-cls-p1.png)
 
 ? A freely movable joint is called a ___. | Diarthrosis
 
@@ -32,7 +32,7 @@ Fibrous joints have no cavity. Bones are tied directly by dense connective tissu
 - **Syndesmosis**: bones joined by a ligament or a sheet of tissue. The **interosseous membrane** between the radius and ulna is one.
 - **Gomphosis**: a tooth in its socket. The tooth is held by the **periodontal ligament**.
 
-[picture: the three fibrous joints: a skull suture, the radius and ulna joined by the interosseous membrane, and a tooth in its socket held by the periodontal ligament]
+![The three fibrous joints: suture, syndesmosis (radius and ulna) and gomphosis (a tooth in its socket). Adapted from OpenStax Anatomy and Physiology 2e, fig 9.5, CC BY 4.0.](img/ch9-fib-p1.png)
 
 ? The fibrous joint that anchors a tooth? | Gomphosis
 
@@ -50,7 +50,7 @@ A synovial joint has a fluid-filled **joint cavity** between the bones. Around i
 
 Nearby, a **bursa** is a small fluid sac that cuts friction where tendons or skin rub over bone. A **tendon sheath** is a long bursa wrapped around a tendon.
 
-[picture: a generic synovial joint with joint cavity, articular capsule, synovial membrane, synovial fluid, articular cartilage, ligament and a bursa labeled]
+![A synovial joint, shown with the shoulder. Adapted from OpenStax Anatomy and Physiology 2e, fig 9.16, CC BY 4.0.](img/ch9-syn-p1.png)
 
 ? The fluid sac that reduces friction near a joint? | Bursa
 
@@ -62,7 +62,7 @@ There are six types, named by the shape of the surfaces:
 - **Plane joint**: flat surfaces that glide, like between carpal bones.
 - **Ball-and-socket joint**: a round head in a cup, like the hip and shoulder.
 
-[picture: six small drawings of the synovial joint types (pivot, hinge, condyloid, saddle, plane, ball-and-socket), each with a body example]
+![The six types of synovial joint, each with a body example. Adapted from OpenStax Anatomy and Physiology 2e, fig 9.10, CC BY 4.0.](img/ch9-syn-p2.png)
 
 ? The joint type at the base of the thumb? | Saddle joint
 
@@ -96,7 +96,7 @@ Turning:
 - **Rotation** turns a bone around its own long axis. **Medial rotation** turns the front of a limb toward the midline; **lateral rotation** turns it away.
 - In the forearm, **supination** turns the palm forward (like holding soup); **pronation** turns it back.
 
-[picture: a set of small figures showing paired movements: flexion/extension, abduction/adduction, medial/lateral rotation, pronation/supination, dorsiflexion/plantar flexion, inversion/eversion]
+![Paired movements: flexion and extension, abduction and adduction, rotation, pronation and supination, dorsiflexion and plantar flexion, inversion and eversion. Adapted from OpenStax Anatomy and Physiology 2e, figs 9.12 and 9.13, CC BY 4.0.](img/ch9-mov-p1.png)
 
 ? Turning the palm to face forward? | Supination
 
@@ -136,7 +136,7 @@ Knee: the **knee joint** is the largest joint in the body, formed by the femur, 
 
 A hit to the outside of the knee can cause the **unhappy triad**: tears of the ACL, MCL and medial meniscus together.
 
-[picture: right knee from the front with the patella pulled down, showing the ACL, PCL, MCL, LCL, medial and lateral menisci and the patellar ligament labeled]
+![The right knee: the front with its collateral and patellar ligaments, and the top of the tibia with the cruciate ligaments and menisci. Adapted from OpenStax Anatomy and Physiology 2e, fig 9.19, CC BY 4.0.](img/ch9-sel-p1.png)
 
 Ankle: the **talocrural joint** is a hinge between the talus and the tibia and fibula.
 

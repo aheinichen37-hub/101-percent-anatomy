@@ -40,7 +40,7 @@ def art(fig, crop, size, outline, bg, colours=28):
     src = clean(fig)[y0:y1, x0:x1]
     gray = cv2.cvtColor(src, cv2.COLOR_RGB2GRAY)
     hat = cv2.morphologyEx(gray, cv2.MORPH_BLACKHAT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7)))
-    strong = ((gray < 105) | ((hat > 45) & (gray < spec.get("edge", 170)))).astype(np.float32)
+    strong = ((gray < spec.get("dark", 105)) | ((hat > 45) & (gray < spec.get("edge", 170)))).astype(np.float32)
     soft = ((hat > 16) & (gray < 232)).astype(np.float32)
     down = lambda a: cv2.resize(a, size, interpolation=cv2.INTER_AREA)
     hsv = cv2.cvtColor(src, cv2.COLOR_RGB2HSV)
