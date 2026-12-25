@@ -4,7 +4,9 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.11.0
+Current version: 4.12.0
+
+4.12.0: pixel batches 8-10 finished: 92 cards and 27 reading pictures (Units 10-13), including every card held in 4.10.0 and 4.11.0.
 
 4.11.0: pixel batches 5-7 finished: 66 cards and 34 reading pictures (Units 6-10). Pale layered figures use keep mode (`tools/pixel/keep_art.py`, `specs/keep.json`: the figure's own strokes and colours); reading line art can take hand `repair` spots. Held: ch7-skull-46 (`tools/pixel/redo.json`).
 
