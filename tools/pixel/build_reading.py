@@ -173,8 +173,11 @@ def build(pid, out_dir, report):
     clean = clean_figure(spec["fig"], spec.get("crop"))
     k = spec.get("scale", 1.0)
     big = Image.fromarray(clean).resize((round(clean.shape[1] * k * F / F), round(clean.shape[0] * k)), Image.LANCZOS)
+    from pixel_cards import load_specs
     small, _ = px.pixelize(big, F, 1, leaders=False, merge=spec.get("merge", 10),
-                           flat_skin=spec["fig"] in PEOPLE)
+                           flat_skin=spec["fig"] in PEOPLE,
+                           dark_v=load_specs("figures").get(spec["fig"], {}).get("dark_v", 0.48),
+                           line_thresh=load_specs("figures").get(spec["fig"], {}).get("line_thresh", 14))
     art = px.to_rgb(small)
     s = (art.shape[1] / rgb.shape[1], art.shape[0] / rgb.shape[0])     # fig px -> art px
 
@@ -207,6 +210,9 @@ def build(pid, out_dir, report):
                 tx = margin + cw + 6
                 lx = margin + cw + 3
             ly = it["y"] + LINE // 2
+            if spec.get("halo"):         # busy drawings: a paper-coloured edge keeps the leader readable
+                d.line((lx, ly, it["pt"][0], it["pt"][1]), fill=px.BG, width=3)
+                d.rectangle((it["pt"][0] - 2, it["pt"][1] - 2, it["pt"][0] + 1, it["pt"][1] + 1), fill=px.BG)
             d.line((lx, ly, it["pt"][0], it["pt"][1]), fill=INK, width=1)
             d.rectangle((it["pt"][0] - 1, it["pt"][1] - 1, it["pt"][0], it["pt"][1]), fill=INK)
             for i, l in enumerate(it["lines"]):

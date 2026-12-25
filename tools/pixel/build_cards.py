@@ -253,9 +253,10 @@ def place_plate(W, H, box, pw, ph, gap=6):
     return None
 
 
-def answer_art(q_art, mask, name, dot=None, plate=None, free=False):
+def answer_art(q_art, mask, name, dot=None, plate=None, free=False, snap=False):
     """dot / plate: optional hand spots in art px (specs/cards-batch-N.json) for markers whose
-    centre is not on the structure (rings) or whose plate would cover the drawing."""
+    centre is not on the structure (rings) or whose plate would cover the drawing.
+    snap (specs/answer*.json): a marker in several pieces gets the dot on the nearest piece."""
     arr = q_art.copy()
     inner = cv2.erode(mask.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
     rim = mask & ~inner
@@ -270,6 +271,9 @@ def answer_art(q_art, mask, name, dot=None, plate=None, free=False):
     if len(xs):
         box = (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max()))
         x, y = int(xs.mean()), int(ys.mean())
+        if snap and not mask[y, x]:      # a marker in several pieces: the dot goes on the nearest piece
+            k = int(((xs - x) ** 2 + (ys - y) ** 2).argmin())
+            x, y = int(xs[k]), int(ys[k])
     else:
         x, y = W // 2, H // 2
         box = (x, y, x, y)
@@ -380,8 +384,9 @@ def build(cid, names, rev, out):
         qa = np.asarray(q)
         M = None if cspec.get("from_fig") else \
             rs.locate(qa, np.asarray(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")))
-        if M is None and cspec.get("fig_box"):          # hand-found crop (figure px) when locate fails
-            x0, y0, x1, y1 = cspec["fig_box"]
+        box = cspec.get("fig_box") or load_specs("locate").get(cid)
+        if M is None and box:                          # hand-found crop (figure px) when locate fails
+            x0, y0, x1, y1 = box
             sx, sy = qa.shape[1] / (x1 - x0), qa.shape[0] / (y1 - y0)
             M = np.float32([[sx, 0, -x0 * sx], [0, sy, -y0 * sy]])
         if M is not None:      # redraw from the label-free figure, in exactly the shipped crop
@@ -396,7 +401,9 @@ def build(cid, names, rev, out):
     line_k = locals().get("line_k", 5)
     q = hand_colours(q, cspec, locals().get("M"))
     people = fig in PEOPLE if fig else cid.rsplit("-", 1)[0] in PEOPLE_DECKS
-    small, big = px.pixelize(q, F, F, leaders=leaders, flat_skin=people, line_k=line_k)
+    fo = load_specs("figures").get(fig, {}) if fig else {}
+    small, big = px.pixelize(q, F, F, leaders=leaders, flat_skin=people, line_k=line_k,
+                             dark_v=fo.get("dark_v", 0.48), line_thresh=fo.get("line_thresh", 14))
     q_art = px.to_rgb(small)
     mask, alpha = snap_mask(m)
     mask = mask[:q_art.shape[0], :q_art.shape[1]]
@@ -417,7 +424,8 @@ def build(cid, names, rev, out):
     CONTEXT_LOG[cid] = ctx
     big = Image.fromarray(q_art).resize((q_art.shape[1] * F, q_art.shape[0] * F), Image.NEAREST)
     a_art = answer_art(q_art, mask, names.get(cid, cid), cspec.get("dot"), cspec.get("plate"),
-                       cspec.get("dot_free", False))
+                       cspec.get("dot_free", False),
+                       snap=load_specs("answer").get(cid, {}).get("snap", False))
     a_new = a_art.resize((a_art.width * F, a_art.height * F), Image.NEAREST)
     W, H = q.size
     pad = lambda im, mode, fill: _pad(im, (W, H), mode, fill)

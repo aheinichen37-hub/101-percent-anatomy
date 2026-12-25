@@ -44,8 +44,10 @@ def _lab_L(rgb):
 TONE_L = {f: [_lab_L(HEX(c)) for c in FAMILIES[f]] for f in NAMES}
 
 
-def classify(rgb):
-    """Label every pixel: 0 background, 1 outline, 2.. family*3+tone."""
+def classify(rgb, dark_v=0.48):
+    """Label every pixel: 0 background, 1 outline, 2.. family*3+tone. dark_v: below this value
+    (and unsaturated) a pixel is outline ink; figures with dark skin set it lower per figure
+    (specs/figures*.json "dark_v") so the skin is not read as ink."""
     hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
     h = hsv[..., 0] * 360 / 256
     s = hsv[..., 1] / 255
@@ -58,7 +60,7 @@ def classify(rgb):
 
     lab = np.zeros(rgb.shape[:2], np.int32)
     bg = (v > 0.95) & (s < 0.05)
-    dark = ((v < 0.48) & (s < 0.50)) | (v < 0.25)
+    dark = ((v < dark_v) & (s < 0.50)) | (v < 0.25)
     low = s < 0.16
     r, g, b = [rgb[..., i].astype(np.int32) for i in range(3)]
     put(low & (r - b > 6) & (v > 0.72), "bone")
@@ -384,13 +386,14 @@ def fill_pinholes(small, max_area=40):
     return small
 
 
-def pixelize(img, factor=3, scale=3, leaders=True, inner=False, merge=5, flat_skin=True, lines=True, line_k=5):
+def pixelize(img, factor=3, scale=3, leaders=True, inner=False, merge=5, flat_skin=True, lines=True, line_k=5,
+             dark_v=0.48, line_thresh=14):
     """PIL image in, (pixel art at art scale as label array, RGB image scaled by `scale`) out."""
     rgb = np.ascontiguousarray(np.asarray(img.convert("RGB")))
     rgb = fill_cover_boxes(rgb)
     if leaders:
         rgb = remove_leaders(rgb)
-    lab = classify(rgb)
+    lab = classify(rgb, dark_v)
     adapt_skin(rgb, lab)
     if flat_skin:
         flatten_skin(lab)
@@ -398,7 +401,7 @@ def pixelize(img, factor=3, scale=3, leaders=True, inner=False, merge=5, flat_sk
     if lines:
         # a drawn line takes its square if any of its pixels crosses it (style 1.2.0 fix A), so
         # thin lines stay continuous even when a whole body is squeezed into 240 squares
-        lm = drawn_lines(rgb, k=line_k, min_px=14 * max(1, line_k // 5))
+        lm = drawn_lines(rgb, thresh=line_thresh, k=line_k, min_px=14 * max(1, line_k // 5))
         H2, W2 = small.shape
         blk = lm[:H2 * factor, :W2 * factor].reshape(H2, factor, W2, factor).any((1, 3))
         small[blk & (small != LBG)] = LOUT

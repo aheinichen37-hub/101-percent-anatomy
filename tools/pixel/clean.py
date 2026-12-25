@@ -127,6 +127,11 @@ def clean_figure(fig, crop=None, use_cache=True):
         boxes = ocr_boxes(img)
         for kx0, ky0, kx1, ky1 in opts.get("keep_boxes", []):   # OCR misreads of drawing (hand list)
             boxes = [b for b in boxes if b[2] < kx0 or b[0] > kx1 or b[3] < ky0 or b[1] > ky1]
+        # "protect": drawn parts that OCR mistakes for text (hairs, fibres); OCR boxes centred
+        # in one are dropped (hand "wipe" boxes still apply)
+        prot = opts.get("protect", [])
+        boxes = [b for b in boxes if not any(p[0] <= (b[0] + b[2]) / 2 <= p[2] and p[1] <= (b[1] + b[3]) / 2 <= p[3]
+                                             for p in prot)]
         boxes += [tuple(b) for b in opts.get("wipe", [])]
         gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
         leaders = leader_mask(rgb, boxes, opts.get("keep_lines", False))

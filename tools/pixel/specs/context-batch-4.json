@@ -1,0 +1,29 @@
+{
+ "5.5": {
+  "panels": [
+   {
+    "x": [
+     0,
+     928
+    ],
+    "cues": {
+     "tr": "SUPERFICIAL"
+    }
+   }
+  ]
+ },
+ "5.11": {
+  "panels": [
+   {
+    "x": [
+     0,
+     568
+    ],
+    "cues": {
+     "tr": "SUPERFICIAL",
+     "br": "DEEP"
+    }
+   }
+  ]
+ }
+}
