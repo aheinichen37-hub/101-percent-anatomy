@@ -41,6 +41,11 @@ def clean(fig):
         for x0, y0, x1, y1 in spec["text"]:
             m[y0:y1, x0:x1] = (cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)[y0:y1, x0:x1] < spec.get("text_ink", 190)) * 255
         rgb = cv2.inpaint(rgb, cv2.dilate(m, np.ones((3, 3), np.uint8)), 3, cv2.INPAINT_TELEA)
+    if spec.get("black"):                    # [max channel, grow]: every black leader and letter,
+        thr, grow = spec["black"]            # for figures whose art has no near-black of its own
+        a = np.array(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")).max(-1)  # colour is kept
+        m = cv2.dilate((a < thr).astype(np.uint8) * 255, np.ones((grow, grow), np.uint8))
+        rgb = cv2.inpaint(rgb, m, 3, cv2.INPAINT_TELEA)
     for pts in spec.get("white", []):        # stray drawn curves (a body outline) painted out
         cv2.polylines(rgb, [np.array(pts, np.int32)], False, (255, 255, 255), 9)
     for pts in spec.get("poly", []):         # filled shapes painted out (a locator arrow)
