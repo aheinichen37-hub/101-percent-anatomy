@@ -44,7 +44,7 @@ def _lab_L(rgb):
 TONE_L = {f: [_lab_L(HEX(c)) for c in FAMILIES[f]] for f in NAMES}
 
 
-def classify(rgb, dark_v=0.48):
+def classify(rgb, dark_v=0.48, force=()):
     """Label every pixel: 0 background, 1 outline, 2.. family*3+tone. dark_v: below this value
     (and unsaturated) a pixel is outline ink; figures with dark skin set it lower per figure
     (specs/figures*.json "dark_v") so the skin is not read as ink."""
@@ -63,6 +63,14 @@ def classify(rgb, dark_v=0.48):
     dark = ((v < dark_v) & (s < 0.50)) | (v < 0.25)
     low = s < 0.16
     r, g, b = [rgb[..., i].astype(np.int32) for i in range(3)]
+    bg_pre = ((v > 0.95) & (s < 0.05)) | ((v < dark_v) & (s < 0.50)) | (v < 0.25)
+    if force:                     # per-figure: colours near a reference hue (a*b*) take one family
+        labf = cv2.cvtColor(rgb, cv2.COLOR_RGB2LAB).astype(np.float32)
+        for ref, name, tol in force:
+            rl = ([0] + list(ref)) if len(ref) == 2 else \
+                cv2.cvtColor(np.uint8([[ref]]), cv2.COLOR_RGB2LAB)[0, 0].astype(np.float32)   # (a, b) or RGB
+            dab = np.hypot(labf[..., 1] - rl[1], labf[..., 2] - rl[2])
+            put((dab < tol) & ~bg_pre, name)
     put(low & (r - b > 6) & (v > 0.72), "bone")
     put(low | (s < 0.10), "grey")
     put((h >= 170) & (h < 205) & (s > 0.45), "hilite")
@@ -387,13 +395,13 @@ def fill_pinholes(small, max_area=40):
 
 
 def pixelize(img, factor=3, scale=3, leaders=True, inner=False, merge=5, flat_skin=True, lines=True, line_k=5,
-             dark_v=0.48, line_thresh=14):
+             dark_v=0.48, line_thresh=14, force=()):
     """PIL image in, (pixel art at art scale as label array, RGB image scaled by `scale`) out."""
     rgb = np.ascontiguousarray(np.asarray(img.convert("RGB")))
     rgb = fill_cover_boxes(rgb)
     if leaders:
         rgb = remove_leaders(rgb)
-    lab = classify(rgb, dark_v)
+    lab = classify(rgb, dark_v, force)
     adapt_skin(rgb, lab)
     if flat_skin:
         flatten_skin(lab)

@@ -283,8 +283,11 @@ def answer_art(q_art, mask, name, dot=None, plate=None, free=False, snap=False):
             k = int(((xs - x) ** 2 + (ys - y) ** 2).argmin())
             x, y = int(xs[k]), int(ys[k])
     spot = None
-    for font, line, top in ((FONT, LINE, TOP), (SMALL, 7, 4)):
-        lines = wrap(name, font, 150 if font is FONT else 100)
+    tries = [(FONT, LINE, TOP, 150), (SMALL, 7, 4, 100)]
+    if W < 160:                         # a narrow picture: wrap the small font to its width too
+        tries.append((SMALL, 7, 4, W - 10))
+    for font, line, top, width in tries:
+        lines = wrap(name, font, width)
         tw = int(max(font.getlength(l) for l in lines))
         th = line * len(lines) - 2
         pw, ph = tw + 8, th + 8
@@ -401,12 +404,20 @@ def build(cid, names, rev, out):
     line_k = locals().get("line_k", 5)
     q = hand_colours(q, cspec, locals().get("M"))
     people = fig in PEOPLE if fig else cid.rsplit("-", 1)[0] in PEOPLE_DECKS
-    fo = load_specs("figures").get(fig, {}) if fig else {}
+    fo = dict(load_specs("figures").get(fig, {}) if fig else {})
+    fo.update({k: v for k, v in load_specs("answer").get(cid, {}).items() if k in ("dark_v", "line_thresh")})
     small, big = px.pixelize(q, F, F, leaders=leaders, flat_skin=people, line_k=line_k,
-                             dark_v=fo.get("dark_v", 0.48), line_thresh=fo.get("line_thresh", 14))
+                             dark_v=fo.get("dark_v", 0.48), line_thresh=fo.get("line_thresh", 14),
+                             force=[tuple(f) for f in fo.get("force", [])], inner=fo.get("inner", False))
     q_art = px.to_rgb(small)
     mask, alpha = snap_mask(m)
     mask = mask[:q_art.shape[0], :q_art.shape[1]]
+    mv = load_specs("answer").get(cid, {}).get("move")
+    if mv and locals().get("M") is not None:   # a shipped marker on the wrong structure: move it (fig px)
+        tx, ty = (np.float32(mv) @ M[:, :2].T + M[:, 2]) / F
+        ys, xs = np.nonzero(mask)
+        dx, dy = int(round(tx - xs.mean())), int(round(ty - ys.mean()))
+        mask = np.roll(np.roll(mask, dy, 0), dx, 1)
     if cid.rsplit("-", 1)[0] in REGION_DECKS:
         reg = region_mask(small, mask, cid, M=locals().get("M"))
         if reg is not None:

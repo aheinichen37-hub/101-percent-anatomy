@@ -135,8 +135,17 @@ def clean_figure(fig, crop=None, use_cache=True):
         boxes += [tuple(b) for b in opts.get("wipe", [])]
         gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
         leaders = leader_mask(rgb, boxes, opts.get("keep_lines", False))
+        for x0, y0, x1, y1 in opts.get("hold", []):   # drawn outlines the auto leader test takes: keep
+            leaders[y0:y1, x0:x1] = 0                    # (hand erase_lines below still apply)
+        thin_m = np.zeros(gray.shape, np.uint8)
         for x1, y1, x2, y2 in opts.get("erase_lines", []):
-            cv2.line(leaders, (x1, y1), (x2, y2), 255, 3)
+            # thin_erase: only the leader's own ink under the hand line is redrawn, so drawn
+            # outlines beside it stay sharp (dense figures where leaders run along the drawing)
+            cv2.line(thin_m if opts.get("thin_erase") else leaders, (x1, y1), (x2, y2), 255, 5 if opts.get("thin_erase") else 3)
+        if opts.get("thin_erase"):
+            bg = cv2.morphologyEx(gray, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8)).astype(np.int16)
+            ink = (bg - gray.astype(np.int16) > 25) & (thin_m > 0)
+            thin_m = cv2.dilate(ink.astype(np.uint8), np.ones((5, 5), np.uint8)) * 255
         boxm = np.zeros(gray.shape, np.uint8)
         for x0, y0, x1, y1 in boxes:
             cv2.rectangle(boxm, (x0 - 2, y0 - 2), (x1 + 2, y1 + 2), 255, -1)
@@ -147,7 +156,36 @@ def clean_figure(fig, crop=None, use_cache=True):
         out[paper] = 255
         inp = glyph | (cv2.dilate(leaders, np.ones((3, 3), np.uint8)) > 0)
         inp = cv2.dilate(inp.astype(np.uint8), np.ones((3, 3), np.uint8)) * 255
+        inp |= thin_m
         rgb = cv2.inpaint(out, inp, 3, cv2.INPAINT_TELEA)
+        if opts.get("fill"):               # line art: paper enclosed by the drawing is the bone itself
+            fo = opts["fill"]
+            paper_m = (rgb.min(-1) > fo.get("paper", 200)).astype(np.uint8)
+            if fo.get("close"):            # bridge pinholes in the outline before finding the inside
+                lines_m = cv2.dilate(1 - paper_m, np.ones((fo["close"], fo["close"]), np.uint8))
+                paper_m = paper_m & (1 - lines_m) | (paper_m & 0)
+            n, cc = cv2.connectedComponents(paper_m, connectivity=4)
+            H, W = paper_m.shape
+            edge = set(np.unique(np.concatenate([cc[0], cc[-1], cc[:, 0], cc[:, -1]])))
+            keep = {int(cc[y, x]) for x, y in fo.get("keep", [])}
+            inside = np.isin(cc, [c for c in range(1, n) if c not in edge and c not in keep])
+            if fo.get("close"):            # grow back over the bridged band
+                inside = cv2.dilate(inside.astype(np.uint8), np.ones((fo["close"], fo["close"]), np.uint8)).astype(bool) \
+                    & (rgb.min(-1) > fo.get("paper", 200))
+            if fo.get("close"):            # second pass: small paper slivers walled in by strokes
+                pm2 = (rgb.min(-1) > fo.get("paper", 200)).astype(np.uint8)
+                pm2[inside] = 0
+                n2, cc2, st2, _ = cv2.connectedComponentsWithStats(pm2, connectivity=4)
+                edge2 = set(np.unique(np.concatenate([cc2[0], cc2[-1], cc2[:, 0], cc2[:, -1]])))
+                small = [c for c in range(1, n2) if c not in edge2 and st2[c, cv2.CC_STAT_AREA] < fo.get("sliver", 400)]
+                inside = inside | np.isin(cc2, small)
+            for x0, y0, x1, y1 in fo.get("only", []) or [(0, 0, W, H)]:
+                sub = np.zeros_like(inside)
+                sub[y0:y1, x0:x1] = True
+                rgb[inside & sub] = fo["rgb"]
+        for ln in opts.get("draw", []):    # a drawn line of the figure itself too pale to survive, traced
+            pts = np.int32(ln["pts"]).reshape(-1, 1, 2)
+            cv2.polylines(rgb, [pts], False, tuple(int(c) for c in ln["rgb"]), int(ln.get("w", 3)))
         Image.fromarray(rgb).save(path)
     if crop:
         x0, y0, x1, y1 = crop

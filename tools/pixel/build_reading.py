@@ -177,7 +177,9 @@ def build(pid, out_dir, report):
     small, _ = px.pixelize(big, F, 1, leaders=False, merge=spec.get("merge", 10),
                            flat_skin=spec["fig"] in PEOPLE,
                            dark_v=load_specs("figures").get(spec["fig"], {}).get("dark_v", 0.48),
-                           line_thresh=load_specs("figures").get(spec["fig"], {}).get("line_thresh", 14))
+                           line_thresh=load_specs("figures").get(spec["fig"], {}).get("line_thresh", 14),
+                           force=[tuple(f) for f in load_specs("figures").get(spec["fig"], {}).get("force", [])],
+                           inner=load_specs("figures").get(spec["fig"], {}).get("inner", False))
     art = px.to_rgb(small)
     s = (art.shape[1] / rgb.shape[1], art.shape[0] / rgb.shape[0])     # fig px -> art px
 

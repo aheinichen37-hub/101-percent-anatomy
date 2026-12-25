@@ -1,0 +1,16 @@
+{
+ "_about": "Per-card overrides: snap (leader dot on nearest marker piece), dark_v / line_thresh (pixelize options for this card only).",
+ "ch6-str-10": {
+  "line_thresh": 50
+ },
+ "ch6-str-4": {
+  "line_thresh": 32
+ },
+ "ch7-skull-13": {
+  "move": [
+   540,
+   222
+  ],
+  "_why": "shipped marker sat on the zygomatic bone; fig 7.8a leader for palatine bone (horizontal plate) ends at 540,218"
+ }
+}

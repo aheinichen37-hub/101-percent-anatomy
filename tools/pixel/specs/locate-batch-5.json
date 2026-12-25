@@ -1,0 +1,5 @@
+{
+ "_about": "Shipped crop of a card picture in figure pixels [x0, y0, x1, y1], used only when ORB matching fails; found by template matching and checked by eye.",
+ "ch6-str-4": [320, 905, 650, 1430],
+ "ch6-str-10": [15, 15, 205, 295]
+}
