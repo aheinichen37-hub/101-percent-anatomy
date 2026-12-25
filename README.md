@@ -4,7 +4,9 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.12.0
+Current version: 4.13.0
+
+4.13.0: pixel batches 11-13: 104 cards and 33 reading pictures (Units 13-20). Held: ch20-str-17 Varicose veins (`tools/pixel/redo.json`).
 
 4.12.0: pixel batches 8-10 finished: 92 cards and 27 reading pictures (Units 10-13), including every card held in 4.10.0 and 4.11.0.
 
