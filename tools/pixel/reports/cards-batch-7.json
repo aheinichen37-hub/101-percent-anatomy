@@ -1,0 +1,240 @@
+{
+ "ch10-str-0": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch8-leg-8": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch8-pelv-14": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-10": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-11": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-12": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-13": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-15": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-16": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-3": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-4": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-6": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-7": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-8": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-sel-9": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-0": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-1": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-10": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-11": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-12": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-13": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-14": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-15": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-16": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-17": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-18": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-2": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-3": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-4": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-5": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-6": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-7": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-8": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch9-syn-9": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ }
+}
