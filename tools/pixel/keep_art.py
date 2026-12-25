@@ -14,6 +14,33 @@ def load(fig):
     return json.load(open(os.path.join(HERE, "specs", "keep.json")))[fig]
 
 
+def strip(rgb, polylines, half):
+    """Fill each leader by interpolating straight across it, so outlines that cross it carry on."""
+    src = rgb.astype(np.float32)
+    out = src.copy()
+    h, w = rgb.shape[:2]
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    for pts in polylines:
+        for i, (a, b) in enumerate(zip(pts, pts[1:])):
+            a, b = np.float32(a), np.float32(b)
+            u = (b - a) / np.linalg.norm(b - a)
+            if i == len(pts) - 2:
+                b = b + u * 4                # the white dot at the leader's tip
+            n = np.float32([-u[1], u[0]])
+            t = (xx - a[0]) * u[0] + (yy - a[1]) * u[1]
+            d = (xx - a[0]) * n[0] + (yy - a[1]) * n[1]
+            ys, xs = np.nonzero((t >= -1) & (t <= np.linalg.norm(b - a) + 1) & (np.abs(d) <= half))
+            off = d[ys, xs]
+            side = []
+            for s in (-(half + 1), half + 1):
+                sx = np.clip(np.rint(xs + n[0] * (s - off)).astype(int), 0, w - 1)
+                sy = np.clip(np.rint(ys + n[1] * (s - off)).astype(int), 0, h - 1)
+                side.append(out[sy, sx])
+            k = ((off + half + 1) / (2 * half + 2))[:, None]
+            out[ys, xs] = side[0] * (1 - k) + side[1] * k
+    return np.clip(out, 0, 255).astype(np.uint8)
+
+
 def clean(fig):
     spec = load(fig)
     fig = spec.get("src", fig)          # a second treatment of one figure has its own key
@@ -36,6 +63,18 @@ def clean(fig):
     # only the leader's own (dark) ink and its soft edge, so shapes beside the hand line stay
     ink = cv2.dilate((gray < spec.get("ink", 150)).astype(np.uint8) * 255, np.ones((5, 5), np.uint8))
     rgb = cv2.inpaint(rgb, line & ink, 3, cv2.INPAINT_TELEA)
+    if spec.get("strip"):                    # leader polylines drawn over the art, halo and all
+        rgb = strip(rgb, spec["strip"], spec.get("strip_w", 3.6))
+        hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)     # pale grey ghosts left out on the paper
+        _, cc = cv2.connectedComponents(((hsv[..., 1] < 45) & (hsv[..., 2] > 140)).astype(np.uint8), connectivity=4)
+        edge = np.unique(np.concatenate([cc[0], cc[-1], cc[:, 0], cc[:, -1]]))
+        rgb[np.isin(cc, edge[edge > 0])] = 255
+    for r in spec.get("redraw", []):         # a shape a leader ran along, drawn again from the figure
+        pts = np.array(r["pts"], np.int32)
+        if r.get("w"):
+            cv2.polylines(rgb, [pts], False, r["color"], r["w"], cv2.LINE_AA)
+        else:
+            cv2.fillPoly(rgb, [pts], r["color"], cv2.LINE_AA)
     if spec.get("text"):                     # lettering on the art: only its dark pixels, filled in
         m = np.zeros(gray.shape, np.uint8)
         for x0, y0, x1, y1 in spec["text"]:
@@ -105,4 +144,7 @@ def art(fig, crop, size, outline, bg, colours=28):
     if spec.get("rim", True):        # off for line art, which has its own outlines
         out[rim & ~paper] = outline
     out[paper] = bg
+    if spec.get("specks"):           # scraps standing alone on the paper (ends of erased leaders)
+        _, cc, st, _ = cv2.connectedComponentsWithStats((~paper).astype(np.uint8), connectivity=8)
+        out[np.isin(cc, np.nonzero(st[:, cv2.CC_STAT_AREA] < spec["specks"])[0]) & ~paper] = bg
     return out
