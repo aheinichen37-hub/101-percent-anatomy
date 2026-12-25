@@ -36,8 +36,8 @@ def double_loop():
                                  ("aorta", 170, (505, 196)), ("body capillaries", 250, (420, 385))])
     text(d, (340, 24), "pulmonary circuit", EDGE["blue"], 96)
     text(d, (340, 330), "systemic circuit", EDGE["red"], 96)
-    text(d, (4, 330), "blue: oxygen-poor blood", EDGE["blue"], 110)
-    text(d, (4, 342), "red: oxygen-rich blood", EDGE["red"], 110)
+    text(d, (4, 322), "blue: oxygen-poor blood", EDGE["blue"], 110)
+    text(d, (4, 344), "red: oxygen-rich blood", EDGE["red"], 110)
     return finish(im, d, 404, CC + "fig 20.2, CC BY 4.0")
 
 

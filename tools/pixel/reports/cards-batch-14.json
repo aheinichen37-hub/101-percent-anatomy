@@ -236,5 +236,26 @@
   "restored": true,
   "status": "ok",
   "style": "pixel 1.1.0"
+ },
+ "ch21-lym-8": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch21-lym-15": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
+ "ch21-lym-16": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": false,
+  "status": "ok",
+  "style": "pixel 1.1.0"
  }
 }

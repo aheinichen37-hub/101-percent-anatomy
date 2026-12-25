@@ -1,1 +1,110 @@
-{"ch22-anat-0": {"snap": true}, "ch22-anat-12": {"snap": true}, "ch22-anat-16": {"snap": true}, "ch22-anat-17": {"snap": true}, "ch22-anat-15": {"snap": true}, "ch22-anat-1": {"snap": true}, "ch22-anat-18": {"snap": true}, "ch22-anat-19": {"snap": true}, "ch22-anat-21": {"snap": true}, "ch22-anat-23": {"snap": true}, "ch22-anat-24": {"snap": true}, "ch22-anat-2": {"snap": true}, "ch22-anat-4": {"snap": true}, "ch22-anat-8": {"snap": true}, "ch22-anat-14": {"snap": true}, "ch22-anat-3": {"snap": true}, "ch22-anat-9": {"snap": true}, "ch22-anat-5": {"snap": true}, "ch22-anat-6": {"snap": true}, "ch22-anat-7": {"snap": true}, "ch22-anat-10": {"snap": true}, "ch22-anat-11": {"snap": true}, "ch23-acc-0": {"snap": true}, "ch23-acc-7": {"snap": true}, "ch23-acc-10": {"snap": true}, "ch23-acc-12": {"snap": true}, "ch23-acc-9": {"snap": true}, "ch23-acc-11": {"snap": true}, "ch23-acc-5": {"snap": true}, "ch23-acc-8": {"snap": true}, "ch23-acc-2": {"snap": true}, "ch23-acc-1": {"snap": true}, "ch23-acc-3": {"snap": true}, "ch23-acc-6": {"snap": true}}
+{
+ "ch22-anat-0": {
+  "snap": true
+ },
+ "ch22-anat-12": {
+  "snap": true
+ },
+ "ch22-anat-16": {
+  "snap": true
+ },
+ "ch22-anat-17": {
+  "snap": true
+ },
+ "ch22-anat-15": {
+  "snap": true
+ },
+ "ch22-anat-1": {
+  "snap": true
+ },
+ "ch22-anat-18": {
+  "snap": true
+ },
+ "ch22-anat-19": {
+  "snap": true
+ },
+ "ch22-anat-21": {
+  "snap": true
+ },
+ "ch22-anat-23": {
+  "snap": true
+ },
+ "ch22-anat-24": {
+  "snap": true
+ },
+ "ch22-anat-2": {
+  "snap": true
+ },
+ "ch22-anat-4": {
+  "snap": true
+ },
+ "ch22-anat-8": {
+  "snap": true
+ },
+ "ch22-anat-14": {
+  "snap": true
+ },
+ "ch22-anat-3": {
+  "snap": true
+ },
+ "ch22-anat-9": {
+  "snap": true
+ },
+ "ch22-anat-5": {
+  "snap": true
+ },
+ "ch22-anat-6": {
+  "snap": true
+ },
+ "ch22-anat-7": {
+  "snap": true
+ },
+ "ch22-anat-10": {
+  "snap": true
+ },
+ "ch22-anat-11": {
+  "snap": true
+ },
+ "ch23-acc-0": {
+  "snap": true
+ },
+ "ch23-acc-7": {
+  "snap": true
+ },
+ "ch23-acc-10": {
+  "snap": true
+ },
+ "ch23-acc-12": {
+  "snap": true
+ },
+ "ch23-acc-9": {
+  "snap": true
+ },
+ "ch23-acc-11": {
+  "snap": true
+ },
+ "ch23-acc-5": {
+  "snap": true
+ },
+ "ch23-acc-8": {
+  "snap": true
+ },
+ "ch23-acc-2": {
+  "snap": true
+ },
+ "ch23-acc-1": {
+  "snap": true
+ },
+ "ch23-acc-3": {
+  "snap": true
+ },
+ "ch23-acc-6": {
+  "snap": true
+ },
+ "ch23-acc-4": {
+  "snap": true
+ },
+ "ch23-acc-13": {
+  "snap": true
+ }
+}

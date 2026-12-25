@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_concept import canvas, FONT, INK, GREY, EDGE, FILL, arrow, px
 from batch_11 import text, point, finish, CC, BASED
 from batch_14 import paste, labels
+from batch_7 import sheet
 
 
 def box(d, x, y, w, h, words, kind="cream", colour=INK):
@@ -125,8 +126,8 @@ def control():
 def lobule():
     im, d = canvas(440, 340)
     to = paste(im, "23.25", [190, 360, 625, 860], 220, (110, 4))
-    labels(d, to, "left", 4, [("central vein", 40, (405, 470)), ("plates of hepatocytes", 110, (262, 530)),
-                              ("sinusoids", 170, (300, 640))], 90)
+    labels(d, to, "left", 4, [("central vein", 40, (405, 470)), ("plates of hepatocytes", 110, (299, 568)),
+                              ("sinusoids", 170, (343, 650))], 90)
     labels(d, to, "right", 346, [("portal triad:", 60, ), ("branch of portal vein", 92, (583, 535)),
                                  ("branch of hepatic artery", 132, (598, 650)), ("bile duct", 184, (574, 600))], 90)
     text(d, (220, 274), "blood flows inward: from the triads through the sinusoids to the central vein", EDGE["red"], 420, True)
@@ -135,30 +136,14 @@ def lobule():
 
 
 def ducts():
-    im, d = canvas(440, 360)
-    G = (0x8f, 0xb2, 0x6a)
-    d.polygon([(20, 20), (250, 14), (260, 50), (190, 96), (70, 122), (22, 80)], fill=(0xa2, 0x45, 0x33), outline=INK)
-    text(d, (60, 30), "liver", px.BG, 60)
-    d.ellipse((70, 112, 122, 190), fill=G, outline=INK)
-    pipe = lambda pts, c, w: (d.line(pts, fill=INK, width=w + 2, joint="curve"), d.line(pts, fill=c, width=w, joint="curve"))
-    D = (240, 270)
-    d.line([(222, 196), (192, 230), (190, 280), (222, 306), (300, 308)], fill=(0xe0, 0x9a, 0x90), width=34, joint="curve")
-    d.ellipse((250, 232, 420, 280), fill=(0xf6, 0xd4, 0x96), outline=INK)
-    pipe([(150, 96), (180, 130), (210, 96)], G, 5)
-    pipe([(114, 126), (150, 146), (180, 168)], G, 5)
-    pipe([(180, 130), (180, 168), (196, 230), D], G, 5)
-    pipe([(410, 256), (300, 258), D], (0xfd, 0xee, 0xd8), 5)
-    pipe([D, (222, 280)], (0xc9, 0xc0, 0x7a), 7)
-    d.ellipse((D[0] - 8, D[1] - 8, D[0] + 8, D[1] + 8), fill=(0xc9, 0xc0, 0x7a), outline=INK)
-    for words, at, tip in (("left and right hepatic ducts", (300, 70), (204, 104)), ("common hepatic duct", (300, 116), (182, 144)),
-                           ("cystic duct", (112, 214), (148, 146)), ("common bile duct", (300, 160), (190, 210)),
-                           ("pancreatic duct", (330, 204), (340, 256)), ("hepatopancreatic ampulla", (60, 250), (232, 270))):
-        text(d, at, words, INK, 120 if at[0] > 200 else 96)
-        point(d, (at[0] - 3, at[1] + 4) if at[0] > 200 else ((at[0] + 20, at[1] - 3) if words == "cystic duct" else (at[0] + 100, at[1] + 4)), tip)
-    text(d, (64, 192), "gallbladder", INK, 80)
-    text(d, (330, 284), "pancreas", INK, 80)
-    text(d, (262, 312), "duodenum", INK, 80)
-    return finish(im, d, 328, "drawn after OpenStax A&P 2e figs 23.26, 23.27, CC BY 4.0")
+    return sheet([
+        ("Liver and gallbladder", "23.27", (170, 20, 700, 576), 0.42,
+         [("left hepatic duct", (543, 142)), ("right hepatic duct", (504, 153)), ("cystic duct", (538, 223)),
+          ("common hepatic duct", (582, 249)), ("gallbladder", (332, 251)), ("common bile duct", (601, 372)), ("liver", (253, 543))]),
+        ("Pancreas and duodenum", "23.26", (0, 0, 490, 295), 0.5,
+         [("common bile duct", (115, 51)), ("pancreatic duct", (324, 115)), ("hepatopancreatic ampulla", (88, 181)),
+          ("pancreas", (149, 200)), ("duodenum", (45, 130))]),
+    ], 1, "figs 23.26 and 23.27", margin=112)
 
 
 def fat():
