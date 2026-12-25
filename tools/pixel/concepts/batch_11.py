@@ -58,8 +58,8 @@ def finish(im, d, bottom, note):
 
 def receptors():
     im, d = canvas(384, 190)
-    cells = [("chemoreceptor", "chemicals: taste, smell, blood chemistry", "green"),
-             ("mechanoreceptor", "touch, pressure, vibration, stretch, sound", "blue"),
+    cells = [("chemoreceptor", "chemicals: taste, smell, blood CO2", "green"),
+             ("mechanoreceptor", "touch, stretch, sound", "blue"),
              ("thermoreceptor", "temperature: warm or cold", "red"),
              ("nociceptor", "pain: tissue damage", "purple"),
              ("photoreceptor", "light: rods and cones", "cream"),
@@ -235,7 +235,7 @@ def thyroid():
     at = lambda fx, fy: (4 + round((fx - 180) * 160 / 320), 18 + round((fy - 455) * 160 / 320))
     m = lambda fx, fy: (212 + round((fx - 22) * 200 / 484), 18 + round((fy - 922) * 150 / 364))
     y = 18 + back.height + 10
-    text(d, (4, y), "parathyroid glands (4)", INK, 110)
+    text(d, (4, y), "parathyroid glands (4)", INK, 80)
     point(d, (40, y - 5), at(291, 725))
     text(d, (124, y), "thyroid gland", INK, 70)
     point(d, (140, y - 5), at(408, 752))
@@ -297,9 +297,9 @@ def family():
     box(d, 130, 4, 160, "", "hemopoietic stem cell", "purple")
     box(d, 70, 44, 110, "", "myeloid stem cell", "red")
     box(d, 300, 44, 112, "", "lymphoid stem cell", "blue")
-    arrow(d, [(210, 20), (210, 30), (125, 30), (125, 43)])
+    arrow(d, [(210, 27), (210, 30), (125, 30), (125, 43)])
     arrow(d, [(210, 30), (356, 30), (356, 43)])
-    d.line((125, 60, 125, 74), fill=INK)
+    d.line((125, 68, 125, 74), fill=INK)
     d.line((60, 74, 60, 200), fill=INK)
     d.line((60, 74, 125, 74), fill=INK)
     y = 84
@@ -309,7 +309,7 @@ def family():
         arrow(d, [(60, y + 7), (79, y + 7)])
         d.line((60, 200, 60, y + 7), fill=INK)
         y += h + 3
-    arrow(d, [(356, 60), (356, 83)])
+    arrow(d, [(356, 68), (356, 83)])
     box(d, 300, 84, 112, "lymphocytes", "B cells, T cells and natural killer cells", "blue")
     return finish(im, d, y, BASED + "section 18.2, fig 18.4")
 
@@ -326,7 +326,7 @@ def rbc():
     text(d, (90, 8), "red blood cells (photo)", EDGE["red"], 170, True)
     im.paste(face, (12, 22))
     im.paste(side, (100, 30))
-    text(d, (47, 110), "face view: pale dimple", INK, 80, True)
+    text(d, (47, 110), "face view: dimpled center", INK, 80, True)
     text(d, (130, 110), "tilted: disc dented on both sides", INK, 76, True)
     text(d, (90, 146), "shape: biconcave disc, no nucleus", GREY, 150, True)
     text(d, (320, 8), "hemoglobin", EDGE["red"], 170, True)

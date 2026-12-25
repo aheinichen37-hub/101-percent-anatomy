@@ -191,7 +191,7 @@ def aorta():
     for i, s in enumerate(("3 branches of the arch:", "1 brachiocephalic trunk", "2 left common carotid",
                            "3 left subclavian")):
         text(d, (4, 302 + 11 * i), s, INK, 150)
-    return finish(im, d, max(art.height + 8, 320), CC + "figs 20.28 and 20.25, CC BY 4.0")
+    return finish(im, d, max(art.height + 8, 346), CC + "figs 20.28 and 20.25, CC BY 4.0")
 
 
 def body():
