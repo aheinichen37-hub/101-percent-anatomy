@@ -30,6 +30,8 @@ def clean(fig):
         cv2.fillPoly(rgb, [np.array(pts, np.int32)], (255, 255, 255))
     for x0, y0, x1, y1 in spec.get("wipe", []):
         rgb[y0:y1, x0:x1] = 255
+    for x0, y0, x1, y1, dx in spec.get("clone", []):   # a straight edge healed from dx px along it
+        rgb[y0:y1, x0:x1] = rgb[y0:y1, x0 + dx:x1 + dx].copy()
     return rgb
 
 
