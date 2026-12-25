@@ -85,6 +85,7 @@ Bone matrix is part protein, part mineral. **Collagen** fibers give flexibility 
 Compact bone is built from repeating units called **osteons**. Each is a set of rings of calcified matrix, the **lamellae**, around a **central canal** that carries blood vessels and nerves. **Perforating canals** run sideways, connecting central canals to each other. Osteocytes live in small spaces called **lacunae**, linked by tiny channels, the **canaliculi**, so they can share nutrients and signals.
 
 ![Compact bone with osteons, lamellae, central and perforating canals next to spongy bone with trabeculae, and a close-up of osteocytes in lacunae joined by canaliculi. Adapted from OpenStax Anatomy and Physiology 2e, figs 6.12 and 6.13, CC BY 4.0.](img/ch6-cell-p1.png)
+![Compact bone in a real micrograph (ground section). Berkshire Community College Bioscience Image Library, CC0.](img/ch6-cell-p1-micro.jpg)
 
 ? The central channel in an osteon? | Central canal
 

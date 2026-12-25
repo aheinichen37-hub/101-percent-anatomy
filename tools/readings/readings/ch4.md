@@ -10,6 +10,7 @@ A **tissue** is a group of similar cells working together on one function. Every
 - **Nervous tissue** is excitable and sends and processes electrical signals.
 
 [picture: four panels, one for each tissue type (epithelial, connective, muscle, nervous), each with a simple drawing of its cells and an example of where it is found]
+![The four tissue types in real micrographs. Berkshire Community College Bioscience Image Library, CC0.](img/ch4-typ-p1-micro.jpg)
 
 ? The tissue that covers surfaces and forms glands? | Epithelial tissue
 
@@ -37,6 +38,7 @@ Cells are held together by junctions. A **tight junction** seals neighbors so no
 Epithelium is named by two things. First, layers: **simple epithelium** has one layer, and **stratified epithelium** has several. **Pseudostratified epithelium** is one layer that only looks layered, because the cells are different heights. Second, the shape of the surface cells: **squamous** (flat), **cuboidal** (boxy) or **columnar** (tall).
 
 ![The main epithelia, each with one place it is found. Adapted from OpenStax Anatomy and Physiology 2e, fig 4.8, CC BY 4.0.](img/ch4-epi-p1.png)
+![The same epithelia in real micrographs. Berkshire Community College Bioscience Image Library, CC0.](img/ch4-epi-p1-micro.jpg)
 
 Put the names together and they tell you the job:
 - **Simple squamous epithelium**: thin, for fast exchange. It lines lung air sacs and capillaries. The version lining blood vessels and the heart is called **endothelium**; the version in serous membranes is **mesothelium**.
@@ -67,6 +69,7 @@ The main resident cell is the **fibroblast**, which makes fibers and ground subs
 ? The cell that makes connective tissue fibers? | Fibroblast
 
 ![Areolar connective tissue: its fibers and cells. Adapted from OpenStax Anatomy and Physiology 2e, fig 4.12, CC BY 4.0.](img/ch4-ct-p1.png)
+![Areolar tissue in a real micrograph. Berkshire Community College Bioscience Image Library, CC0.](img/ch4-ct-p1-micro.jpg)
 
 Loose connective tissue:
 - **Areolar tissue**: all three fibers, loosely woven. It cushions organs and lies under epithelia.
@@ -94,6 +97,7 @@ There are three types:
 - **Smooth muscle**: not striated and involuntary. It lines hollow organs and blood vessels, like the intestines and arteries.
 
 [picture: three panels comparing skeletal (long striated fibers, many nuclei), cardiac (branching striated cells with intercalated discs) and smooth (spindle-shaped cells, one nucleus each) muscle]
+![The three muscle types in real micrographs. Berkshire Community College Bioscience Image Library, CC0; cardiac panel "Glanzstreifen.jpg" by S. Girod and A. Becker, CC BY-SA 3.0.](img/ch4-mus-p1-micro.jpg)
 
 ? Which muscle type has intercalated discs? | Cardiac muscle
 ? Which muscle type has no striations? | Smooth muscle

@@ -50,6 +50,7 @@ The dermis has two layers. The thin, upper **papillary layer** is loose areolar 
 Two fibers give the dermis its feel. **Collagen** provides strength and holds water. **Elastin** lets skin stretch and snap back. With age, both decline. If skin stretches too fast, as in pregnancy or rapid growth, the dermis can tear, leaving **striae** (stretch marks).
 
 ![The dermis: the papillary layer with its dermal papillae just under the epidermis, and the deeper reticular layer. Adapted from OpenStax Anatomy and Physiology 2e, fig 5.11, CC BY 4.0.](img/ch5-der-p1.png)
+![The same layers in a real micrograph. "Histology of collagen of skin - low magnification" by Mikael Häggström, CC0.](img/ch5-der-p1-micro.jpg)
 
 ? Finger-like projections of the dermis that form fingerprints? | Dermal papillae
 

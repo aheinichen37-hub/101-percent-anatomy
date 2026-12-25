@@ -1,17 +1,4 @@
 {
- "ch1-reg-8": {
-  "answer": "Otic",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     160,
-     113
-    ],
-    "share": 0.62
-   }
-  ]
- },
  "ch10-str-5": {
   "answer": "Muscle fiber",
   "faults": [
@@ -221,32 +208,6 @@
      174,
      148
     ]
-   }
-  ]
- },
- "ch18-wbc-12": {
-  "answer": "Platelets",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     82,
-     393
-    ],
-    "share": 0.96
-   }
-  ]
- },
- "ch18-wbc-6": {
-  "answer": "Lymphocyte",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     280,
-     103
-    ],
-    "share": 0.98
    }
   ]
  },
@@ -604,97 +565,6 @@
      118
     ],
     "share": 0.6
-   }
-  ]
- },
- "ch4-ct-14": {
-  "answer": "Hyaline cartilage",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     200,
-     200
-    ],
-    "share": 0.67
-   }
-  ]
- },
- "ch4-ct-16": {
-  "answer": "Elastic cartilage",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     400,
-     986
-    ],
-    "share": 0.59
-   }
-  ]
- },
- "ch4-ct-21": {
-  "answer": "Erythrocyte",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     83,
-     190
-    ],
-    "share": 1.0
-   }
-  ]
- },
- "ch4-ct-24": {
-  "answer": "Tendon",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     122,
-     398
-    ],
-    "share": 0.62
-   }
-  ]
- },
- "ch4-ct-3": {
-  "answer": "Adipocyte",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     238,
-     176
-    ],
-    "share": 0.56
-   }
-  ]
- },
- "ch4-epi-23": {
-  "answer": "Merocrine secretion",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     287,
-     54
-    ],
-    "share": 0.55
-   }
-  ]
- },
- "ch6-cell-1": {
-  "answer": "Osteocyte",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     62,
-     75
-    ],
-    "share": 0.61
    }
   ]
  },
