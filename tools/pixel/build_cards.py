@@ -346,22 +346,40 @@ def save_jpg(img, path):
     img.convert("RGB").save(path, quality=95, subsampling=0)
 
 
+def from_figure(spec):
+    """A new card picture straight from a figure (specs/cards-batch-N.json "from_fig": fig,
+    crop and the structure's outline in figure px), for cards whose shipped picture was a code
+    scene. Returns the crop and a filled marker the same size."""
+    fig = Image.open(os.path.join(REPO, "figs", spec["fig"] + ".jpg")).convert("RGB")
+    x0, y0, x1, y1 = spec["crop"]
+    q = fig.crop((x0, y0, x1, y1))
+    m = Image.new("RGBA", q.size, (0, 0, 0, 0))
+    ImageDraw.Draw(m).polygon([(x - x0, y - y0) for x, y in spec["marker"]], fill=HILITE + (spec.get("alpha", 150),))
+    return q, m
+
+
 def build(cid, names, rev, out):
-    q = Image.open(io.BytesIO(git_bytes(rev, f"figs/id/{cid}-q.jpg"))).convert("RGB")
-    m = Image.open(io.BytesIO(git_bytes(rev, f"figs/id/{cid}-m.png"))).convert("RGBA")
+    cspec = load_specs("cards").get(cid, {})
+    if cspec.get("from_fig"):
+        q, m = from_figure(cspec["from_fig"])
+        FIGS[cid] = cspec["from_fig"]["fig"]
+        cspec = dict(cspec, fig_box=cspec["from_fig"]["crop"])
+    else:
+        q = Image.open(io.BytesIO(git_bytes(rev, f"figs/id/{cid}-q.jpg"))).convert("RGB")
+        m = Image.open(io.BytesIO(git_bytes(rev, f"figs/id/{cid}-m.png"))).convert("RGBA")
     # every picture comes out 720 px on its long side (art 240 px, scaled 3x)
     k = 720 / max(q.size)
     if abs(k - 1) > 1e-3:
         size = (round(q.width * k), round(q.height * k))
         q = q.resize(size, Image.LANCZOS)
         m = m.resize(size, Image.BILINEAR)
-    cspec = load_specs("cards").get(cid, {})
     leaders = not os.path.exists(os.path.join(REPO, "tools/diagrams/report.json")) or \
         cid not in json.load(open(os.path.join(REPO, "tools/diagrams/report.json")))
     fig = FIGS.get(cid)
     if fig and os.path.exists(os.path.join(REPO, "figs", fig + ".jpg")):
         qa = np.asarray(q)
-        M = rs.locate(qa, np.asarray(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")))
+        M = None if cspec.get("from_fig") else \
+            rs.locate(qa, np.asarray(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB")))
         if M is None and cspec.get("fig_box"):          # hand-found crop (figure px) when locate fails
             x0, y0, x1, y1 = cspec["fig_box"]
             sx, sy = qa.shape[1] / (x1 - x0), qa.shape[0] / (y1 - y0)
