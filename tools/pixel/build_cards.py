@@ -214,6 +214,19 @@ def add_context(art, fig, M, cid):
     return np.asarray(img), used
 
 
+def draw_cue(art, corner, text):
+    img = Image.fromarray(np.ascontiguousarray(art))
+    d = ImageDraw.Draw(img)
+    d.fontmode = "1"
+    W, H = img.size
+    tw = int(FONT.getlength(text))
+    x = 3 if corner[1] == "l" else W - tw - 3
+    y = 3 if corner[0] == "t" else H - 14
+    d.rectangle((x - 2, y - 2, x + tw + 1, y + 11), fill=PLATE)
+    d.text((x, y - TOP), text, font=FONT, fill=CUE_INK)
+    return np.asarray(img)
+
+
 def snap_mask(m_rgba):
     """Marker alpha -> art-grid boolean mask, plus the alpha level it was drawn at."""
     a = np.asarray(m_rgba)[..., 3].astype(np.float32)
@@ -453,6 +466,9 @@ def build(cid, names, rev, out):
     m_new = Image.fromarray(mo, "RGBA").resize((mask.shape[1] * F, mask.shape[0] * F), Image.NEAREST)
     q_art, ctx = add_context(q_art, fig, locals().get("M"), cid)
     CONTEXT_LOG[cid] = ctx
+    for corner, text in ff.get("cues", {}).items():    # direction cues on from_fig cards
+        q_art = draw_cue(q_art, corner, text)
+        ctx.append(text)
     big = Image.fromarray(q_art).resize((q_art.shape[1] * F, q_art.shape[0] * F), Image.NEAREST)
     a_art = answer_art(q_art, mask, names.get(cid, cid), cspec.get("dot"), cspec.get("plate"),
                        cspec.get("dot_free", False),
