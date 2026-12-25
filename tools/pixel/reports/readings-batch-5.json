@@ -1,0 +1,353 @@
+{
+ "ch6-cls-p1": {
+  "file": "figs/readings/ch6-cls-p1.png",
+  "labels": 2,
+  "missing": [],
+  "ocr": {
+   "appendicular skeleton": "spec",
+   "axial skeleton": "spec"
+  },
+  "size": [
+   1446,
+   1956
+  ],
+  "spots": {
+   "appendicular skeleton": [
+    276,
+    381
+   ],
+   "axial skeleton": [
+    246,
+    146
+   ]
+  }
+ },
+ "ch6-fn-p1": {
+  "file": "figs/readings/ch6-fn-p1.png",
+  "labels": 4,
+  "missing": [],
+  "ocr": {
+   "medullary cavity": "spec",
+   "red bone marrow": "spec",
+   "spongy bone": "spec",
+   "yellow bone marrow": "spec"
+  },
+  "size": [
+   897,
+   825
+  ],
+  "spots": {
+   "medullary cavity": [
+    145,
+    120
+   ],
+   "red bone marrow": [
+    154,
+    72
+   ],
+   "spongy bone": [
+    160,
+    42
+   ],
+   "yellow bone marrow": [
+    146,
+    205
+   ]
+  }
+ },
+ "ch6-form-p2": {
+  "file": "figs/readings/ch6-form-p2.png",
+  "labels": 6,
+  "missing": [],
+  "ocr": {
+   "1 reserve cartilage": "spec",
+   "2 proliferation": "spec",
+   "3 maturation and hypertrophy": "spec",
+   "4 calcified matrix": "spec",
+   "epiphysis side": "spec",
+   "shaft side": "spec"
+  },
+  "size": [
+   1041,
+   1488
+  ],
+  "spots": {
+   "1 reserve cartilage": [
+    112,
+    65
+   ],
+   "2 proliferation": [
+    117,
+    133
+   ],
+   "3 maturation and hypertrophy": [
+    115,
+    219
+   ],
+   "4 calcified matrix": [
+    115,
+    330
+   ],
+   "epiphysis side": [
+    142,
+    17
+   ],
+   "shaft side": [
+    157,
+    425
+   ]
+  }
+ },
+ "ch6-str-p1": {
+  "file": "figs/readings/ch6-str-p1.png",
+  "labels": 11,
+  "missing": [],
+  "ocr": {
+   "articular cartilage": "spec",
+   "compact bone": "spec",
+   "diaphysis": "spec",
+   "endosteum": "spec",
+   "epiphyseal line": "spec",
+   "epiphysis": "spec",
+   "medullary cavity": "spec",
+   "metaphysis": "spec",
+   "nutrient artery": "spec",
+   "periosteum": "spec",
+   "spongy bone": "spec"
+  },
+  "size": [
+   897,
+   1269
+  ],
+  "spots": {
+   "articular cartilage": [
+    189,
+    15
+   ],
+   "compact bone": [
+    159,
+    127
+   ],
+   "diaphysis": [
+    140,
+    167
+   ],
+   "endosteum": [
+    155,
+    191
+   ],
+   "epiphyseal line": [
+    157,
+    55
+   ],
+   "epiphysis": [
+    138,
+    35
+   ],
+   "medullary cavity": [
+    144,
+    123
+   ],
+   "metaphysis": [
+    133,
+    69
+   ],
+   "nutrient artery": [
+    135,
+    252
+   ],
+   "periosteum": [
+    137,
+    222
+   ],
+   "spongy bone": [
+    160,
+    42
+   ]
+  }
+ },
+ "ch7-div-p1": {
+  "file": "figs/readings/ch7-div-p1.png",
+  "labels": 9,
+  "missing": [],
+  "ocr": {
+   "appendicular: 126 bones": "spec",
+   "axial: 80 bones": "spec",
+   "lower limb": "spec",
+   "pectoral girdle": "spec",
+   "pelvic girdle": "spec",
+   "skull (axial)": "spec",
+   "thoracic cage (axial)": "spec",
+   "upper limb": "spec",
+   "vertebral column (axial)": "spec"
+  },
+  "size": [
+   1446,
+   1956
+  ],
+  "spots": {
+   "appendicular: 126 bones": [
+    276,
+    381
+   ],
+   "axial: 80 bones": [
+    246,
+    132
+   ],
+   "lower limb": [
+    275,
+    451
+   ],
+   "pectoral girdle": [
+    276,
+    106
+   ],
+   "pelvic girdle": [
+    216,
+    254
+   ],
+   "skull (axial)": [
+    243,
+    22
+   ],
+   "thoracic cage (axial)": [
+    232,
+    154
+   ],
+   "upper limb": [
+    320,
+    210
+   ],
+   "vertebral column (axial)": [
+    244,
+    210
+   ]
+  }
+ },
+ "ch7-skull-p1": {
+  "file": "figs/readings/ch7-skull-p1.png",
+  "labels": 13,
+  "missing": [],
+  "ocr": {
+   "coronal suture": "spec",
+   "frontal bone": "spec",
+   "lacrimal bone": "spec",
+   "lambdoid suture": "spec",
+   "mandible": "spec",
+   "maxilla": "spec",
+   "nasal bone": "spec",
+   "occipital bone": "spec",
+   "parietal bone": "spec",
+   "sphenoid bone": "spec",
+   "squamous suture": "spec",
+   "temporal bone": "spec",
+   "zygomatic bone": "spec"
+  },
+  "size": [
+   1263,
+   801
+  ],
+  "spots": {
+   "coronal suture": [
+    220,
+    26
+   ],
+   "frontal bone": [
+    264,
+    44
+   ],
+   "lacrimal bone": [
+    301,
+    123
+   ],
+   "lambdoid suture": [
+    108,
+    148
+   ],
+   "mandible": [
+    282,
+    228
+   ],
+   "maxilla": [
+    323,
+    174
+   ],
+   "nasal bone": [
+    324,
+    126
+   ],
+   "occipital bone": [
+    100,
+    159
+   ],
+   "parietal bone": [
+    140,
+    40
+   ],
+   "sphenoid bone": [
+    258,
+    110
+   ],
+   "squamous suture": [
+    195,
+    96
+   ],
+   "temporal bone": [
+    194,
+    114
+   ],
+   "zygomatic bone": [
+    278,
+    149
+   ]
+  }
+ },
+ "ch7-skull-p3": {
+  "file": "figs/readings/ch7-skull-p3.png",
+  "labels": 7,
+  "missing": [],
+  "ocr": {
+   "carotid canal": "spec",
+   "foramen magnum": "spec",
+   "jugular foramen": "spec",
+   "mandibular fossa": "spec",
+   "mastoid process": "spec",
+   "occipital condyles": "spec",
+   "styloid process": "spec"
+  },
+  "size": [
+   1098,
+   894
+  ],
+  "spots": {
+   "carotid canal": [
+    224,
+    144
+   ],
+   "foramen magnum": [
+    180,
+    184
+   ],
+   "jugular foramen": [
+    140,
+    155
+   ],
+   "mandibular fossa": [
+    245,
+    132
+   ],
+   "mastoid process": [
+    267,
+    166
+   ],
+   "occipital condyles": [
+    157,
+    161
+   ],
+   "styloid process": [
+    242,
+    154
+   ]
+  }
+ }
+}

@@ -125,6 +125,13 @@
   "status": "ok",
   "style": "pixel 1.1.0"
  },
+ "ch7-skull-12": {
+  "from": "b534dd0",
+  "kind": "pixel",
+  "restored": true,
+  "status": "ok",
+  "style": "pixel 1.1.0"
+ },
  "ch7-skull-13": {
   "from": "b534dd0",
   "kind": "pixel",

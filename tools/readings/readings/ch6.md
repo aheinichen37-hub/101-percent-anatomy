@@ -14,7 +14,7 @@ Your skeleton is living tissue with five main jobs:
 
 Blood cells are made in **red bone marrow**, found in spongy bone such as the hip bones, sternum and the ends of long bones. **Yellow bone marrow** is mostly fat and stores energy. It fills the shafts of adult long bones.
 
-[picture: a long bone cut lengthwise showing red bone marrow in the spongy ends and yellow bone marrow in the hollow shaft]
+![A long bone cut open: red bone marrow in the spongy bone of the end, yellow bone marrow in the hollow shaft. Adapted from OpenStax Anatomy and Physiology 2e, fig 6.7, CC BY 4.0.](img/ch6-fn-p1.png)
 
 ? The marrow that stores fat? | Yellow bone marrow
 
@@ -23,7 +23,7 @@ icon: four bone silhouettes: long, short, flat and irregular
 sources: OpenStax A&P 2e 6.2; card clues
 An adult skeleton has about **206** bones, split into two divisions. The **axial skeleton**, about 80 bones, runs down the body's center line: skull, hyoid, vertebrae, sacrum, coccyx, ribs and sternum. The **appendicular skeleton**, about 126 bones, is the limbs plus the girdles that attach them.
 
-[picture: full skeleton front view with the axial skeleton in one color and the appendicular skeleton in another]
+![The skeleton from the front: the axial skeleton (cream) down the center line and the appendicular skeleton (green), the limbs and girdles. Adapted from OpenStax Anatomy and Physiology 2e, fig 7.2, CC BY 4.0.](img/ch6-cls-p1.png)
 
 ? The division that includes the skull, ribs and vertebrae? | Axial skeleton
 
@@ -34,7 +34,7 @@ Bones are also sorted by shape:
 - **Irregular bone**: complex shape, like a vertebra.
 - **Sesamoid bone**: small and round, forming inside a tendon, like the patella.
 
-[picture: one example of each shape side by side: femur (long), carpal (short), parietal (flat), vertebra (irregular), patella (sesamoid)]
+![One example of each bone shape: long (femur), short (foot tarsals, cube-like like the wrist carpals), flat (sternum), irregular (vertebra) and sesamoid (patella). Adapted from OpenStax Anatomy and Physiology 2e, fig 6.6, CC BY 4.0.](img/ch6-cls-p2.png)
 
 ? The patella, which forms inside a tendon, is what shape type? | Sesamoid bone
 ? Cube-like wrist bones are which shape? | Short bone
@@ -46,7 +46,7 @@ A long bone has a shaft, the **diaphysis**, with a wider end at each side, the *
 
 In a growing bone, a layer of hyaline cartilage, the **epiphyseal plate** (growth plate), sits between epiphysis and metaphysis and lets the bone lengthen. When growth stops, it turns to bone and leaves an **epiphyseal line**.
 
-[picture: a long bone cut lengthwise with diaphysis, epiphysis, metaphysis, medullary cavity, epiphyseal line, periosteum, endosteum, articular cartilage, compact bone, spongy bone and nutrient foramen labeled]
+![The parts of a long bone. The nutrient artery enters the bone through the nutrient foramen. Adapted from OpenStax Anatomy and Physiology 2e, fig 6.7, CC BY 4.0.](img/ch6-str-p1.png)
 
 ? The growth plate that lets a bone lengthen? | Epiphyseal plate
 
@@ -102,7 +102,7 @@ Bone formation is **ossification**, and it happens two ways.
 
 **Endochondral ossification** builds most other bones by replacing a hyaline cartilage model. The cartilage is wrapped in **perichondrium**, which becomes the periosteum. Bone first appears in the shaft at the **primary ossification center**. After birth, **secondary ossification centers** form in the ends. Cartilage remains in two places: the joint surfaces and the growth plate.
 
-[picture: steps of endochondral ossification from cartilage model, to primary ossification center in the shaft, to secondary ossification centers in the ends, with the growth plate left between]
+![Endochondral ossification: cartilage model, calcifying matrix, primary ossification center in the shaft, secondary center in the end, and the growth plate left between them. Adapted from OpenStax Anatomy and Physiology 2e, fig 6.17, CC BY 4.0.](img/ch6-form-p1.png)
 
 ? Which type of ossification forms the flat bones of the skull? | Intramembranous ossification
 
@@ -112,7 +112,7 @@ Bones grow longer by **interstitial growth** at the growth plate. Its zones, fro
 3. **Zone of maturation and hypertrophy**: cells grow larger.
 4. **Zone of calcified matrix**: cells die, the matrix hardens, and bone replaces it.
 
-[picture: growth plate close-up with the four zones labeled from epiphysis side to shaft side]
+![The growth plate from the epiphysis side to the shaft side: reserve cartilage, proliferation, maturation and hypertrophy, and calcified matrix. Adapted from OpenStax Anatomy and Physiology 2e, fig 6.18, CC BY 4.0.](img/ch6-form-p2.png)
 
 ? The growth plate zone where cells divide? | Zone of proliferation
 
@@ -134,7 +134,7 @@ Fractures are also named by the pattern of the break:
 - **Greenstick fracture**: only one side breaks, like bending a green twig. Common in kids, whose bones are more flexible.
 - **Stress fracture**: a tiny crack from repeated loading, common in runners who add mileage too fast.
 
-[picture: a row of bones showing each fracture pattern: transverse, oblique, spiral, comminuted, impacted, greenstick]
+![Six fracture patterns: transverse, oblique, spiral, comminuted, impacted and greenstick. Adapted from OpenStax Anatomy and Physiology 2e, fig 6.20, CC BY 4.0.](img/ch6-frac-p1.png)
 
 ? A break caused by twisting? | Spiral fracture
 
@@ -146,7 +146,7 @@ Healing happens in four steps:
 3. Spongy bone replaces the cartilage, making a **bony callus**.
 4. **Remodeling** reshapes the callus back toward the original bone.
 
-[picture: four panels of fracture repair in order: fracture hematoma, internal and external callus, bony callus, remodeled bone]
+![Fracture repair in order: fracture hematoma, internal and external callus, bony callus, remodeled bone. Adapted from OpenStax Anatomy and Physiology 2e, fig 6.21, CC BY 4.0.](img/ch6-frac-p2.png)
 
 ? The first step of fracture repair? | Fracture hematoma
 ? Setting a bone through surgery? | Open reduction
@@ -174,7 +174,7 @@ Hormones steer growth. **Growth hormone** from the pituitary drives growth in le
 
 Growth hormone problems show this clearly. Too much before the plates close causes **gigantism**. Too much after they close causes **acromegaly**, where bones of the hands, feet and face thicken. Too little in childhood causes **dwarfism**.
 
-[picture: a simple timeline of a growth plate open in childhood and closed in adulthood, showing gigantism (too much GH while open) versus acromegaly (too much GH after closure)]
+![The same growth hormone excess has a different result before and after the growth plate closes: gigantism in childhood, acromegaly in adulthood. Adapted from OpenStax Anatomy and Physiology 2e, fig 6.19, CC BY 4.0.](img/ch6-ex-p1.png)
 
 ? Excess growth hormone after the growth plates close? | Acromegaly
 

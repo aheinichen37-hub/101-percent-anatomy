@@ -9,7 +9,7 @@ The **axial skeleton** forms the body's vertical axis. It has **80** bones: the 
 
 The **appendicular skeleton** has **126** bones: the arms and legs plus the girdles that attach them to the axial skeleton. Its job is movement.
 
-[picture: full skeleton with the axial skeleton (skull, vertebral column, thoracic cage) in one color and the appendicular skeleton (limbs, pectoral and pelvic girdles) in another, with the bone counts 80 and 126 beside each]
+![The two divisions: the axial skeleton (cream, 80 bones) and the appendicular skeleton (green, 126 bones). Adapted from OpenStax Anatomy and Physiology 2e, fig 7.2, CC BY 4.0.](img/ch7-div-p1.png)
 
 A quick check: 80 + 126 = 206. Babies start with roughly 270 separate bony pieces; many fuse as they grow, as in the skull and sacrum, which is why the adult count is lower.
 
@@ -29,7 +29,7 @@ Cranial bones:
 - **Sphenoid bone**: butterfly-shaped, in the middle of the skull base. It touches nearly every other cranial bone, so it's called the keystone.
 - **Ethmoid bone**: between the eye sockets, helping form the nasal septum and cranial floor.
 
-[picture: skull in side view with frontal, parietal, temporal, occipital, sphenoid, zygomatic, maxilla, mandible, nasal and lacrimal bones labeled, plus the coronal, squamous and lambdoid sutures]
+![The skull from the right side, with the coronal, squamous and lambdoid sutures. Adapted from OpenStax Anatomy and Physiology 2e, fig 7.5, CC BY 4.0.](img/ch7-skull-p1.png)
 
 ? The butterfly-shaped keystone bone of the cranium? | Sphenoid bone
 
@@ -73,7 +73,7 @@ Landmarks on the temporal bone:
 
 On the mandible, the **mandibular condyle** at the back forms the jaw joint with that fossa. The **coronoid process** in front is where the temporalis muscle attaches. The **mental foramen** on the front lets nerves reach the chin.
 
-[picture: base of the skull from below with foramen magnum, occipital condyles, jugular foramen, carotid canal, mastoid process, styloid process and mandibular fossa labeled]
+![The base of the skull from below. Adapted from OpenStax Anatomy and Physiology 2e, fig 7.8, CC BY 4.0.](img/ch7-skull-p3.png)
 
 ? The bump behind the ear where the sternocleidomastoid attaches? | Mastoid process
 
