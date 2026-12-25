@@ -1,42 +1,4 @@
 {
- "ch25-anat-13": {
-  "answer": "Detrusor muscle",
-  "faults": [
-   {
-    "kind": "label",
-    "text": "Rilo",
-    "box": [
-     270,
-     484,
-     307,
-     496
-    ]
-   },
-   {
-    "kind": "label",
-    "text": "gore",
-    "box": [
-     531,
-     482,
-     567,
-     493
-    ]
-   }
-  ]
- },
- "ch27-male-1": {
-  "answer": "Scrotum",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     230,
-     492
-    ],
-    "share": 0.72
-   }
-  ]
- },
  "ch27-male-4": {
   "answer": "Sertoli cells",
   "faults": [
@@ -47,19 +9,6 @@
      657
     ],
     "share": 0.56
-   }
-  ]
- },
- "ch27-male-7": {
-  "answer": "Ductus deferens",
-  "faults": [
-   {
-    "kind": "paper",
-    "at": [
-     230,
-     118
-    ],
-    "share": 0.6
    }
   ]
  }

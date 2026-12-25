@@ -4,7 +4,9 @@ A trivia-style study game for Anatomy & Physiology (OpenStax A&P 2e, EXSC 2061).
 
 **Play it:** https://aheinichen37-hub.github.io/101-percent-anatomy/
 
-Current version: 4.14.0
+Current version: 4.15.0
+
+4.15.0: pixel batches 17-19, the last of the main plan: 87 cards and 23 reading pictures (Units 23-28). Held: ch27-male-4 Sertoli cells (`tools/pixel/redo.json`).
 
 4.14.0: pixel batches 14-16: 124 cards and 24 reading pictures (Units 20-23), including 19 app-drawn scenes in the pixel style; leader stubs erased from the heart figures.
 
