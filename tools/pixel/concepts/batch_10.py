@@ -131,8 +131,9 @@ def tube():
     for sx in (cw * 3 + cw // 2 - 29, cw * 3 + cw // 2 + 26):
         d.line((sx + 1, 64, cw * 3 + 44, 99), fill=INK)
     say(d, (cw * 2 + cw // 2, 101), "neural folds", mid=True)
-    for sx in (cw * 2 + cw // 2 - 17, cw * 2 + cw // 2 + 17):
-        d.line((sx, 56, cw * 2 + cw // 2, 99), fill=INK)
+    for side in (-1, 1):          # the folds are the raised edges about to meet, not the tube's floor
+        mx = cw * 2 + cw // 2
+        d.line((mx + side * 15, 46, mx + side * 27, 99), fill=INK)
     say(d, (8, 101), "ectoderm")
     lead(d, (24, 99), (20, 47))
     return credit(im, d, OSX + "13.1, CC BY 4.0")

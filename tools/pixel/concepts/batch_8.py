@@ -29,7 +29,7 @@ def arm():
         ("Forearm, back", "11.25", (715, 485, 1135, 870), 0.36, [("anconeus", (1027, 585))]),
         ("Deep, palm side", "11.25", (75, 945, 500, 1340), 0.36,
          [("supinator", (185, 1010)), ("pronator quadratus", (347, 1145))]),
-    ], 2, "fig 11.25 (left arm)", margin=70)
+    ], 2, "fig 11.25 (left arm)", margin=92)
 
 
 def hand():
@@ -71,7 +71,7 @@ def resp():
          [("internal intercostal", (857, 404)), ("external intercostal", (1042, 355))]),
         ("Neck: lifting the upper ribs", "11.14", (40, 20, 340, 330), 0.5,
          [("sternocleidomastoid", (141, 178)), ("scalenes", (170, 233))]),
-    ], 2, "figs 11.14, 11.17 and 11.18", margin=100)
+    ], 2, "figs 11.14, 11.17 and 11.18", margin=124)
 
 
 def head2():
@@ -113,7 +113,7 @@ def leg():
          [("gastrocnemius", (583, 146)), ("soleus", (600, 296)), ("calcaneal tendon", (580, 405))]),
         ("Back, deep", "11.32r", (835, 20, 965, 470), 0.55,
          [("popliteus", (884, 147)), ("tibialis posterior", (898, 259))]),
-    ], 3, "fig 11.32 (right leg)", margin=58)
+    ], 3, "fig 11.32 (right leg)", margin=80)
 
 
 def _graph(d, x, y, w, h, pts, title, stims):
@@ -142,9 +142,9 @@ def myogram():
     W, H = 232, 250
     im, d = canvas(W, H)
     _graph(d, 12, 24, 208, 52, _curve([20], 34, 150, 208, 50), "One twitch", [20])
-    for x, t in ((12 + 26, "latent"), (12 + 80, "contract"), (12 + 140, "relax")):
+    for x, t in ((7, "latent"), (12 + 42, "contract"), (12 + 114, "relax")):
         d.text((x, 80), t.upper(), font=FONT, fill=EDGE["blue"])
-    for x in (32, 78, 126):
+    for x in (32, 38, 90, 188):
         for y in range(30, 76, 4):
             d.point((x, y), fill=INK)
     _graph(d, 12, 108, 92, 46, _curve([8, 40], 24, 64, 92, 46), "Wave summation", [8, 40])

@@ -145,7 +145,7 @@ def synapse():
     d.text((3, 52), "CA2+", font=FONT, fill=(0xc0, 0x30, 0x40))
     for text, x, y, to in (("presynaptic terminal", 132, 24, (108, 34)), ("synaptic vesicle", 132, 50, (86, 44)),
                            ("reuptake pump", 148, 86, (112, 89)), ("synaptic cleft", 148, 112, (100, 115)),
-                           ("receptor", 148, 126, (106, 128)), ("postsynaptic membrane", 132, 172, (118, 140))):
+                           ("receptor", 148, 126, (106, 128)), ("postsynaptic membrane", 132, 172, (122, 129))):
         lines = text.upper().split() if x + FONT.getlength(text.upper()) > W - 2 else [text.upper()]
         d.line((x - 2, y + 3, *to), fill=INK)
         d.rectangle((to[0] - 1, to[1] - 1, to[0], to[1]), fill=INK)
