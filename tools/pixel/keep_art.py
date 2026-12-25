@@ -1,0 +1,73 @@
+"""Keep mode (specs "from_fig": {..., "keep": true}): flat art in the figure's own colours and
+strokes, for pale layered figures where the palette mapping merges or drops structures.
+specs/keep.json per figure: "erase" leader lines and "wipe" label boxes, both in figure px."""
+import json, os
+import cv2
+import numpy as np
+from PIL import Image
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(os.path.dirname(HERE))
+
+
+def load(fig):
+    return json.load(open(os.path.join(HERE, "specs", "keep.json")))[fig]
+
+
+def clean(fig):
+    spec = load(fig)
+    rgb = np.array(Image.open(os.path.join(REPO, "figs", fig + ".jpg")).convert("RGB"))
+    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+    line = np.zeros(gray.shape, np.uint8)
+    for x1, y1, x2, y2 in spec.get("erase", []):
+        cv2.line(line, (x1, y1), (x2, y2), 255, spec.get("width", 7))
+    # only the leader's own (dark) ink and its soft edge, so shapes beside the hand line stay
+    ink = cv2.dilate((gray < spec.get("ink", 150)).astype(np.uint8) * 255, np.ones((5, 5), np.uint8))
+    rgb = cv2.inpaint(rgb, line & ink, 3, cv2.INPAINT_TELEA)
+    for pts in spec.get("white", []):        # stray drawn curves (a body outline) painted out
+        cv2.polylines(rgb, [np.array(pts, np.int32)], False, (255, 255, 255), 9)
+    for pts in spec.get("poly", []):         # filled shapes painted out (a locator arrow)
+        cv2.fillPoly(rgb, [np.array(pts, np.int32)], (255, 255, 255))
+    for x0, y0, x1, y1 in spec.get("wipe", []):
+        rgb[y0:y1, x0:x1] = 255
+    return rgb
+
+
+def art(fig, crop, size, outline, bg, colours=28):
+    """size: (w, h) of the art grid."""
+    spec = load(fig)
+    x0, y0, x1, y1 = crop
+    src = clean(fig)[y0:y1, x0:x1]
+    gray = cv2.cvtColor(src, cv2.COLOR_RGB2GRAY)
+    hat = cv2.morphologyEx(gray, cv2.MORPH_BLACKHAT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7)))
+    strong = ((gray < 105) | ((hat > 45) & (gray < spec.get("edge", 170)))).astype(np.float32)
+    soft = ((hat > 16) & (gray < 232)).astype(np.float32)
+    down = lambda a: cv2.resize(a, size, interpolation=cv2.INTER_AREA)
+    hsv = cv2.cvtColor(src, cv2.COLOR_RGB2HSV)
+    red = None
+    if spec.get("red"):       # thin coloured guide lines keep their colour
+        red = (((hsv[..., 0] < 8) | (hsv[..., 0] > 172)) & (hsv[..., 1] > 110)).astype(np.float32)
+        strong[red > 0] = 0
+    flat = down(cv2.bilateralFilter(src, 7, 30, 5))
+    q = Image.fromarray(flat).quantize(colours, method=Image.MEDIANCUT, kmeans=3, dither=Image.NONE)
+    out = np.array(q.convert("RGB"))
+    # soft strokes (fibres, trabeculae, layer edges): a darker tone of the colour they sit on
+    s = (down(soft) > 0.34) & (cv2.cvtColor(out, cv2.COLOR_RGB2GRAY) > 90)
+    out[s] = (out[s] * 0.68).astype(np.uint8)
+    out[down(strong) > spec.get("cover", 0.30)] = outline
+    if red is not None:
+        out[down(red) > 0.12] = (0xc8, 0x3c, 0x30)
+    # paper: near-white connected to the picture's edge; the drawing gets a 1px outline against it
+    white = (flat.min(-1) > 244).astype(np.uint8)
+    n, cc = cv2.connectedComponents(white, connectivity=4)
+    edge = np.unique(np.concatenate([cc[0], cc[-1], cc[:, 0], cc[:, -1]]))
+    paper = np.isin(cc, edge[edge > 0])
+    # enclosed blank paper (a foramen, a gap between layers) is paper too, not a white patch
+    n, cc, st, _ = cv2.connectedComponentsWithStats((flat.min(-1) > 251).astype(np.uint8), connectivity=4)
+    if spec.get("holes", True):
+        paper |= np.isin(cc, [i for i in range(1, n) if st[i, cv2.CC_STAT_AREA] > 40])
+    rim = cv2.dilate(paper.astype(np.uint8), np.array([[0, 1, 0], [1, 1, 1], [0, 1, 0]], np.uint8)).astype(bool)
+    if spec.get("rim", True):        # off for line art, which has its own outlines
+        out[rim & ~paper] = outline
+    out[paper] = bg
+    return out

@@ -23,6 +23,7 @@ import sys
 
 import cv2
 import numpy as np
+import keep_art
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -361,7 +362,8 @@ def from_figure(spec):
     x0, y0, x1, y1 = spec["crop"]
     q = fig.crop((x0, y0, x1, y1))
     m = Image.new("RGBA", q.size, (0, 0, 0, 0))
-    ImageDraw.Draw(m).polygon([(x - x0, y - y0) for x, y in spec["marker"]], fill=HILITE + (spec.get("alpha", 150),))
+    for poly in spec.get("markers") or [spec["marker"]]:       # "markers": a pair (both menisci)
+        ImageDraw.Draw(m).polygon([(x - x0, y - y0) for x, y in poly], fill=HILITE + (spec.get("alpha", 150),))
     return q, m
 
 
@@ -410,6 +412,9 @@ def build(cid, names, rev, out):
                              dark_v=fo.get("dark_v", 0.48), line_thresh=fo.get("line_thresh", 14),
                              force=[tuple(f) for f in fo.get("force", [])], inner=fo.get("inner", False))
     q_art = px.to_rgb(small)
+    ff = cspec.get("from_fig") or {}
+    if ff.get("keep"):
+        q_art = keep_art.art(ff["fig"], ff["crop"], (q_art.shape[1], q_art.shape[0]), px.OUTLINE, px.BG)
     mask, alpha = snap_mask(m)
     mask = mask[:q_art.shape[0], :q_art.shape[1]]
     mv = load_specs("answer").get(cid, {}).get("move")
