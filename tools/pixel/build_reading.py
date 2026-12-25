@@ -181,6 +181,11 @@ def build(pid, out_dir, report):
                            force=[tuple(f) for f in load_specs("figures").get(spec["fig"], {}).get("force", [])],
                            inner=load_specs("figures").get(spec["fig"], {}).get("inner", False))
     art = px.to_rgb(small)
+    if spec.get("keep"):          # opt-in: keep mode (specs/keep.json), as on the cards
+        import keep_art
+        art = keep_art.art(spec["fig"], spec.get("crop") or [0, 0] + list(Image.open(
+            os.path.join(REPO, "figs", spec["fig"] + ".jpg")).size),
+            (round(rgb.shape[1] * k / F), round(rgb.shape[0] * k / F)), px.OUTLINE, px.BG)
     if spec.get("lineart"):       # line drawings: one figure pixel per art pixel, so no line is lost
         # strokes come from the figure itself: the cleaned copy only says where drawing is left
         # (labels gone), and the hand leader lines are filled from their surroundings

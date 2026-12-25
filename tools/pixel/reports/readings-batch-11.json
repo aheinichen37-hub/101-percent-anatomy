@@ -1,0 +1,305 @@
+{
+ "ch14-mot-p1": {
+  "file": "figs/readings/ch14-mot-p1.png",
+  "labels": 11,
+  "missing": [],
+  "ocr": {
+   "anterior corticospinal tract": "spec",
+   "cerebral peduncle": "spec",
+   "crossing at the pyramids": "spec",
+   "lateral corticospinal tract": "spec",
+   "lower motor neuron (ventral horn)": "spec",
+   "medulla": "spec",
+   "midbrain": "spec",
+   "precentral gyrus (primary motor cortex)": "spec",
+   "pyramids": "spec",
+   "spinal cord": "spec",
+   "to skeletal muscles": "spec"
+  },
+  "size": [
+   1407,
+   1584
+  ],
+  "spots": {
+   "anterior corticospinal tract": [
+    244,
+    444
+   ],
+   "cerebral peduncle": [
+    270,
+    197
+   ],
+   "crossing at the pyramids": [
+    230,
+    370
+   ],
+   "lateral corticospinal tract": [
+    208,
+    433
+   ],
+   "lower motor neuron (ventral horn)": [
+    223,
+    485
+   ],
+   "medulla": [
+    270,
+    300
+   ],
+   "midbrain": [
+    263,
+    213
+   ],
+   "precentral gyrus (primary motor cortex)": [
+    286,
+    39
+   ],
+   "pyramids": [
+    223,
+    327
+   ],
+   "spinal cord": [
+    252,
+    500
+   ],
+   "to skeletal muscles": [
+    169,
+    477
+   ]
+  }
+ },
+ "ch14-path-p1": {
+  "file": "figs/readings/ch14-path-p1.png",
+  "labels": 9,
+  "missing": [],
+  "ocr": {
+   "crosses in the spinal cord": "spec",
+   "dorsal column": "spec",
+   "dorsal column crosses in the medulla": "spec",
+   "medulla": "spec",
+   "postcentral gyrus": "spec",
+   "sensory neuron from right side of body": "spec",
+   "spinal cord": "spec",
+   "spinothalamic tract": "spec",
+   "thalamus": "spec"
+  },
+  "size": [
+   2184,
+   1380
+  ],
+  "spots": {
+   "crosses in the spinal cord": [
+    491,
+    389
+   ],
+   "dorsal column": [
+    225,
+    324
+   ],
+   "dorsal column crosses in the medulla": [
+    233,
+    271
+   ],
+   "medulla": [
+    276,
+    256
+   ],
+   "postcentral gyrus": [
+    550,
+    22
+   ],
+   "sensory neuron from right side of body": [
+    412,
+    401
+   ],
+   "spinal cord": [
+    474,
+    367
+   ],
+   "spinothalamic tract": [
+    521,
+    324
+   ],
+   "thalamus": [
+    246,
+    103
+   ]
+  }
+ },
+ "ch14-path-p2": {
+  "file": "figs/readings/ch14-path-p2.png",
+  "labels": 6,
+  "missing": [],
+  "ocr": {
+   "face": "spec",
+   "hand": "spec",
+   "lips": "spec",
+   "postcentral gyrus (sensory cortex)": "spec",
+   "tongue": "spec",
+   "trunk and leg": "spec"
+  },
+  "size": [
+   1818,
+   1110
+  ],
+  "spots": {
+   "face": [
+    420,
+    206
+   ],
+   "hand": [
+    425,
+    116
+   ],
+   "lips": [
+    445,
+    226
+   ],
+   "postcentral gyrus (sensory cortex)": [
+    235,
+    129
+   ],
+   "tongue": [
+    430,
+    279
+   ],
+   "trunk and leg": [
+    190,
+    54
+   ]
+  }
+ },
+ "ch14-spec-p1": {
+  "file": "figs/readings/ch14-spec-p1.png",
+  "labels": 6,
+  "missing": [],
+  "ocr": {
+   "auditory tube": "spec",
+   "cochlea (holds the organ of Corti)": "spec",
+   "ossicles": "spec",
+   "semicircular canals": "spec",
+   "tympanic membrane": "spec",
+   "vestibule": "spec"
+  },
+  "size": [
+   1692,
+   759
+  ],
+  "spots": {
+   "auditory tube": [
+    394,
+    199
+   ],
+   "cochlea (holds the organ of Corti)": [
+    413,
+    170
+   ],
+   "ossicles": [
+    332,
+    132
+   ],
+   "semicircular canals": [
+    392,
+    110
+   ],
+   "tympanic membrane": [
+    320,
+    157
+   ],
+   "vestibule": [
+    378,
+    140
+   ]
+  }
+ },
+ "ch14-spec-p2": {
+  "file": "figs/readings/ch14-spec-p2.png",
+  "labels": 8,
+  "missing": [],
+  "ocr": {
+   "cornea": "spec",
+   "fovea": "spec",
+   "iris": "spec",
+   "lens": "spec",
+   "optic disc": "spec",
+   "pupil": "spec",
+   "retina": "spec",
+   "sclera": "spec"
+  },
+  "size": [
+   1191,
+   813
+  ],
+  "spots": {
+   "cornea": [
+    323,
+    121
+   ],
+   "fovea": [
+    127,
+    134
+   ],
+   "iris": [
+    304,
+    101
+   ],
+   "lens": [
+    287,
+    123
+   ],
+   "optic disc": [
+    135,
+    158
+   ],
+   "pupil": [
+    304,
+    129
+   ],
+   "retina": [
+    175,
+    76
+   ],
+   "sclera": [
+    191,
+    26
+   ]
+  }
+ },
+ "ch16-ex-p1": {
+  "file": "figs/readings/ch16-ex-p1.png",
+  "labels": 5,
+  "missing": [],
+  "ocr": {
+   "coordination: cerebellum": "spec",
+   "cranial nerves: brainstem": "spec",
+   "mental status: cerebrum": "spec",
+   "motor: spinal cord pathways": "spec",
+   "sensory: spinal cord pathways": "spec"
+  },
+  "size": [
+   1626,
+   1263
+  ],
+  "spots": {
+   "coordination: cerebellum": [
+    337,
+    140
+   ],
+   "cranial nerves: brainstem": [
+    284,
+    168
+   ],
+   "mental status: cerebrum": [
+    207,
+    49
+   ],
+   "motor: spinal cord pathways": [
+    309,
+    270
+   ],
+   "sensory: spinal cord pathways": [
+    314,
+    229
+   ]
+  }
+ }
+}

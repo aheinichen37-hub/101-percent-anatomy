@@ -1,0 +1,266 @@
+{
+ "ch14-mot-p1": {
+  "fig": "14.28",
+  "crop": [
+   60,
+   20,
+   480,
+   1150
+  ],
+  "scale": 1.35,
+  "keep": true,
+  "margin": 140,
+  "halo": true,
+  "spots": {
+   "precentral gyrus (primary motor cortex)": [
+    385,
+    100
+   ],
+   "cerebral peduncle": [
+    350,
+    450
+   ],
+   "midbrain": [
+    335,
+    485
+   ],
+   "medulla": [
+    350,
+    680
+   ],
+   "pyramids": [
+    245,
+    740
+   ],
+   "crossing at the pyramids": [
+    262,
+    835
+   ],
+   "lateral corticospinal tract": [
+    212,
+    975
+   ],
+   "anterior corticospinal tract": [
+    293,
+    1000
+   ],
+   "spinal cord": [
+    310,
+    1125
+   ],
+   "lower motor neuron (ventral horn)": [
+    245,
+    1090
+   ],
+   "to skeletal muscles": [
+    125,
+    1074
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 14.28, CC BY 4.0"
+ },
+ "ch14-path-p1": {
+  "fig": "14.19",
+  "crop": [
+   100,
+   124,
+   890,
+   900
+  ],
+  "scale": 1.7,
+  "keep": true,
+  "margin": 140,
+  "halo": true,
+  "spots": {
+   "postcentral gyrus": [
+    824,
+    157
+   ],
+   "thalamus": [
+    288,
+    300
+   ],
+   "dorsal column crosses in the medulla": [
+    265,
+    595
+   ],
+   "medulla": [
+    340,
+    570
+   ],
+   "dorsal column": [
+    250,
+    690
+   ],
+   "spinal cord": [
+    690,
+    765
+   ],
+   "spinothalamic tract": [
+    773,
+    690
+   ],
+   "crosses in the spinal cord": [
+    720,
+    803
+   ],
+   "sensory neuron from right side of body": [
+    580,
+    825
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 14.19, CC BY 4.0"
+ },
+ "ch14-path-p2": {
+  "fig": "14.23",
+  "scale": 1.5,
+  "keep": true,
+  "margin": 125,
+  "halo": true,
+  "spots": {
+   "postcentral gyrus (sensory cortex)": [
+    220,
+    250
+   ],
+   "trunk and leg": [
+    130,
+    100
+   ],
+   "hand": [
+    600,
+    225
+   ],
+   "face": [
+    590,
+    405
+   ],
+   "lips": [
+    640,
+    445
+   ],
+   "tongue": [
+    610,
+    550
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 14.23, CC BY 4.0"
+ },
+ "ch14-spec-p1": {
+  "fig": "14.5",
+  "crop": [
+   105,
+   32,
+   600,
+   400
+  ],
+  "scale": 1.9,
+  "keep": true,
+  "margin": 125,
+  "halo": true,
+  "spots": {
+   "tympanic membrane": [
+    413,
+    275
+   ],
+   "ossicles": [
+    432,
+    235
+   ],
+   "auditory tube": [
+    530,
+    340
+   ],
+   "cochlea (holds the organ of Corti)": [
+    560,
+    295
+   ],
+   "vestibule": [
+    505,
+    247
+   ],
+   "semicircular canals": [
+    526,
+    200
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 14.5, CC BY 4.0"
+ },
+ "ch14-spec-p2": {
+  "fig": "14.15",
+  "crop": [
+   186,
+   72,
+   660,
+   542
+  ],
+  "scale": 1.6,
+  "keep": true,
+  "margin": 72,
+  "halo": true,
+  "spots": {
+   "cornea": [
+    658,
+    292
+   ],
+   "iris": [
+    622,
+    255
+   ],
+   "pupil": [
+    622,
+    307
+   ],
+   "lens": [
+    590,
+    295
+   ],
+   "sclera": [
+    410,
+    114
+   ],
+   "retina": [
+    380,
+    208
+   ],
+   "fovea": [
+    290,
+    317
+   ],
+   "optic disc": [
+    305,
+    362
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 14.15, CC BY 4.0"
+ },
+ "ch16-ex-p1": {
+  "fig": "16.2",
+  "scale": 1.7,
+  "keep": true,
+  "margin": 100,
+  "halo": true,
+  "spots": {
+   "mental status: cerebrum": [
+    190,
+    80
+   ],
+   "cranial nerves: brainstem": [
+    325,
+    290
+   ],
+   "coordination: cerebellum": [
+    420,
+    240
+   ],
+   "sensory: spinal cord pathways": [
+    378,
+    398
+   ],
+   "motor: spinal cord pathways": [
+    370,
+    470
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 16.2, CC BY 4.0"
+ }
+}
