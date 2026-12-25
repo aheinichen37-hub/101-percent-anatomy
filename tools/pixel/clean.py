@@ -141,11 +141,18 @@ def clean_figure(fig, crop=None, use_cache=True):
         for x1, y1, x2, y2 in opts.get("erase_lines", []):
             # thin_erase: only the leader's own ink under the hand line is redrawn, so drawn
             # outlines beside it stay sharp (dense figures where leaders run along the drawing)
-            cv2.line(thin_m if opts.get("thin_erase") else leaders, (x1, y1), (x2, y2), 255, 5 if opts.get("thin_erase") else 3)
+            cv2.line(thin_m if opts.get("thin_erase") or opts.get("narrow_erase") else leaders, (x1, y1), (x2, y2), 255, 5 if opts.get("thin_erase") else 3)
         if opts.get("thin_erase"):
             bg = cv2.morphologyEx(gray, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8)).astype(np.int16)
             ink = (bg - gray.astype(np.int16) > 25) & (thin_m > 0)
             thin_m = cv2.dilate(ink.astype(np.uint8), np.ones((5, 5), np.uint8)) * 255
+        narrow = None
+        if opts.get("narrow_erase"):   # line art: take out only the leader's own ink, repaired crisply
+            narrow = np.zeros(gray.shape, np.uint8)
+            for x1, y1, x2, y2 in opts.get("erase_lines", []):
+                cv2.line(narrow, (x1, y1), (x2, y2), 255, int(opts["narrow_erase"]))
+            narrow[gray > 215] = 0
+            thin_m[:] = 0
         boxm = np.zeros(gray.shape, np.uint8)
         for x0, y0, x1, y1 in boxes:
             cv2.rectangle(boxm, (x0 - 2, y0 - 2), (x1 + 2, y1 + 2), 255, -1)
@@ -158,6 +165,11 @@ def clean_figure(fig, crop=None, use_cache=True):
         inp = cv2.dilate(inp.astype(np.uint8), np.ones((3, 3), np.uint8)) * 255
         inp |= thin_m
         rgb = cv2.inpaint(out, inp, 3, cv2.INPAINT_TELEA)
+        if narrow is not None:
+            rgb = cv2.inpaint(rgb, narrow, 2, cv2.INPAINT_NS)
+            v = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+            rgb[(narrow > 0) & (v > 150)] = 255
+            rgb[(narrow > 0) & (v <= 150)] = (40, 36, 40)
         if opts.get("fill"):               # line art: paper enclosed by the drawing is the bone itself
             fo = opts["fill"]
             paper_m = (rgb.min(-1) > fo.get("paper", 200)).astype(np.uint8)
