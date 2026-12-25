@@ -1,0 +1,544 @@
+{
+ "ch7-thor-p1": {
+  "file": "figs/readings/ch7-thor-p1.png",
+  "labels": 9,
+  "missing": [],
+  "ocr": {
+   "body of sternum": "spec",
+   "costal cartilages": "spec",
+   "false ribs (8-12)": "spec",
+   "floating ribs (11-12)": "spec",
+   "jugular notch": "spec",
+   "manubrium": "spec",
+   "sternal angle": "spec",
+   "true ribs (1-7)": "spec",
+   "xiphoid process": "spec"
+  },
+  "size": [
+   1572,
+   1425
+  ],
+  "spots": {
+   "body of sternum": [
+    245,
+    217
+   ],
+   "costal cartilages": [
+    302,
+    302
+   ],
+   "false ribs (8-12)": [
+    123,
+    319
+   ],
+   "floating ribs (11-12)": [
+    302,
+    388
+   ],
+   "jugular notch": [
+    245,
+    88
+   ],
+   "manubrium": [
+    245,
+    115
+   ],
+   "sternal angle": [
+    242,
+    144
+   ],
+   "true ribs (1-7)": [
+    114,
+    188
+   ],
+   "xiphoid process": [
+    242,
+    286
+   ]
+  }
+ },
+ "ch7-vert-p1": {
+  "file": "figs/readings/ch7-vert-p1.png",
+  "labels": 11,
+  "missing": [],
+  "ocr": {
+   "body": "spec",
+   "inferior articular process": "spec",
+   "intervertebral foramen": "spec",
+   "lamina": "spec",
+   "pedicle": "spec",
+   "spinous process": "spec",
+   "superior articular process": "spec",
+   "superior articular process (facet)": "spec",
+   "transverse process": "spec",
+   "vertebral arch": "spec",
+   "vertebral foramen": "spec"
+  },
+  "size": [
+   2919,
+   1161
+  ],
+  "spots": {
+   "body": [
+    245,
+    241
+   ],
+   "inferior articular process": [
+    740,
+    228
+   ],
+   "intervertebral foramen": [
+    710,
+    220
+   ],
+   "lamina": [
+    251,
+    134
+   ],
+   "pedicle": [
+    273,
+    179
+   ],
+   "spinous process": [
+    233,
+    51
+   ],
+   "superior articular process": [
+    727,
+    74
+   ],
+   "superior articular process (facet)": [
+    190,
+    161
+   ],
+   "transverse process": [
+    334,
+    118
+   ],
+   "vertebral arch": [
+    265,
+    154
+   ],
+   "vertebral foramen": [
+    211,
+    168
+   ]
+  }
+ },
+ "ch8-arm-p1": {
+  "file": "figs/readings/ch8-arm-p1.png",
+  "labels": 12,
+  "missing": [],
+  "ocr": {
+   "anatomical neck": "spec",
+   "capitulum": "spec",
+   "coronoid fossa": "spec",
+   "deltoid tuberosity": "spec",
+   "greater tubercle": "spec",
+   "head": "spec",
+   "lateral epicondyle": "spec",
+   "lesser tubercle": "spec",
+   "medial epicondyle": "spec",
+   "olecranon fossa": "spec",
+   "surgical neck": "spec",
+   "trochlea": "spec"
+  },
+  "size": [
+   1773,
+   1770
+  ],
+  "spots": {
+   "anatomical neck": [
+    187,
+    39
+   ],
+   "capitulum": [
+    114,
+    477
+   ],
+   "coronoid fossa": [
+    139,
+    469
+   ],
+   "deltoid tuberosity": [
+    139,
+    235
+   ],
+   "greater tubercle": [
+    132,
+    30
+   ],
+   "head": [
+    256,
+    57
+   ],
+   "lateral epicondyle": [
+    480,
+    451
+   ],
+   "lesser tubercle": [
+    162,
+    44
+   ],
+   "medial epicondyle": [
+    173,
+    482
+   ],
+   "olecranon fossa": [
+    432,
+    456
+   ],
+   "surgical neck": [
+    369,
+    114
+   ],
+   "trochlea": [
+    151,
+    488
+   ]
+  }
+ },
+ "ch8-arm-p2": {
+  "file": "figs/readings/ch8-arm-p2.png",
+  "labels": 8,
+  "missing": [],
+  "ocr": {
+   "coronoid process": "spec",
+   "head of radius": "spec",
+   "interosseous membrane": "spec",
+   "olecranon": "spec",
+   "radial styloid process": "spec",
+   "radial tuberosity": "spec",
+   "trochlear notch": "spec",
+   "ulnar styloid process": "spec"
+  },
+  "size": [
+   1071,
+   2046
+  ],
+  "spots": {
+   "coronoid process": [
+    237,
+    78
+   ],
+   "head of radius": [
+    157,
+    74
+   ],
+   "interosseous membrane": [
+    183,
+    309
+   ],
+   "olecranon": [
+    215,
+    9
+   ],
+   "radial styloid process": [
+    143,
+    618
+   ],
+   "radial tuberosity": [
+    177,
+    136
+   ],
+   "trochlear notch": [
+    213,
+    32
+   ],
+   "ulnar styloid process": [
+    223,
+    601
+   ]
+  }
+ },
+ "ch8-arm-p3": {
+  "file": "figs/readings/ch8-arm-p3.png",
+  "labels": 10,
+  "missing": [],
+  "ocr": {
+   "capitate": "spec",
+   "hamate": "spec",
+   "lunate": "spec",
+   "metacarpals": "spec",
+   "phalanges": "spec",
+   "pisiform": "spec",
+   "scaphoid": "spec",
+   "trapezium": "spec",
+   "trapezoid": "spec",
+   "triquetrum": "spec"
+  },
+  "size": [
+   1437,
+   1644
+  ],
+  "spots": {
+   "capitate": [
+    256,
+    359
+   ],
+   "hamate": [
+    295,
+    357
+   ],
+   "lunate": [
+    270,
+    405
+   ],
+   "metacarpals": [
+    305,
+    330
+   ],
+   "phalanges": [
+    260,
+    96
+   ],
+   "pisiform": [
+    309,
+    380
+   ],
+   "scaphoid": [
+    222,
+    386
+   ],
+   "trapezium": [
+    196,
+    351
+   ],
+   "trapezoid": [
+    215,
+    344
+   ],
+   "triquetrum": [
+    293,
+    396
+   ]
+  }
+ },
+ "ch8-leg-p1": {
+  "file": "figs/readings/ch8-leg-p1.png",
+  "labels": 7,
+  "missing": [],
+  "ocr": {
+   "femoral condyles": "spec",
+   "greater trochanter": "spec",
+   "head": "spec",
+   "lesser trochanter": "spec",
+   "linea aspera": "spec",
+   "neck": "spec",
+   "patella": "spec"
+  },
+  "size": [
+   1665,
+   1794
+  ],
+  "spots": {
+   "femoral condyles": [
+    344,
+    514
+   ],
+   "greater trochanter": [
+    108,
+    126
+   ],
+   "head": [
+    155,
+    104
+   ],
+   "lesser trochanter": [
+    418,
+    167
+   ],
+   "linea aspera": [
+    393,
+    382
+   ],
+   "neck": [
+    148,
+    132
+   ],
+   "patella": [
+    190,
+    492
+   ]
+  }
+ },
+ "ch8-leg-p2": {
+  "file": "figs/readings/ch8-leg-p2.png",
+  "labels": 8,
+  "missing": [],
+  "ocr": {
+   "fibula": "spec",
+   "head of fibula": "spec",
+   "lateral condyle": "spec",
+   "lateral malleolus": "spec",
+   "medial malleolus": "spec",
+   "tibia": "spec",
+   "tibial condyles": "spec",
+   "tibial tuberosity": "spec"
+  },
+  "size": [
+   1092,
+   2052
+  ],
+  "spots": {
+   "fibula": [
+    133,
+    421
+   ],
+   "head of fibula": [
+    127,
+    89
+   ],
+   "lateral condyle": [
+    140,
+    57
+   ],
+   "lateral malleolus": [
+    136,
+    617
+   ],
+   "medial malleolus": [
+    210,
+    602
+   ],
+   "tibia": [
+    188,
+    421
+   ],
+   "tibial condyles": [
+    248,
+    52
+   ],
+   "tibial tuberosity": [
+    192,
+    111
+   ]
+  }
+ },
+ "ch8-pect-p1": {
+  "file": "figs/readings/ch8-pect-p1.png",
+  "labels": 9,
+  "missing": [],
+  "ocr": {
+   "acromion": "spec",
+   "acromion (front view)": "spec",
+   "coracoid (front view)": "spec",
+   "coracoid process": "spec",
+   "glenoid cavity": "spec",
+   "infraspinous fossa": "spec",
+   "spine": "spec",
+   "subscapular fossa": "spec",
+   "supraspinous fossa": "spec"
+  },
+  "size": [
+   2562,
+   1140
+  ],
+  "spots": {
+   "acromion": [
+    720,
+    85
+   ],
+   "acromion (front view)": [
+    118,
+    59
+   ],
+   "coracoid (front view)": [
+    131,
+    77
+   ],
+   "coracoid process": [
+    641,
+    85
+   ],
+   "glenoid cavity": [
+    678,
+    148
+   ],
+   "infraspinous fossa": [
+    571,
+    200
+   ],
+   "spine": [
+    568,
+    158
+   ],
+   "subscapular fossa": [
+    265,
+    230
+   ],
+   "supraspinous fossa": [
+    538,
+    118
+   ]
+  }
+ },
+ "ch8-pelv-p1": {
+  "file": "figs/readings/ch8-pelv-p1.png",
+  "labels": 11,
+  "missing": [],
+  "ocr": {
+   "ASIS": "spec",
+   "PSIS": "spec",
+   "acetabulum": "spec",
+   "greater sciatic notch": "spec",
+   "iliac crest": "spec",
+   "ilium": "spec",
+   "ischial spine": "spec",
+   "ischial tuberosity": "spec",
+   "ischium": "spec",
+   "obturator foramen": "spec",
+   "pubis": "spec"
+  },
+  "size": [
+   1479,
+   1305
+  ],
+  "spots": {
+   "ASIS": [
+    379,
+    113
+   ],
+   "PSIS": [
+    110,
+    142
+   ],
+   "acetabulum": [
+    257,
+    248
+   ],
+   "greater sciatic notch": [
+    199,
+    200
+   ],
+   "iliac crest": [
+    294,
+    20
+   ],
+   "ilium": [
+    285,
+    57
+   ],
+   "ischial spine": [
+    168,
+    283
+   ],
+   "ischial tuberosity": [
+    184,
+    370
+   ],
+   "ischium": [
+    202,
+    323
+   ],
+   "obturator foramen": [
+    240,
+    331
+   ],
+   "pubis": [
+    301,
+    339
+   ]
+  }
+ }
+}

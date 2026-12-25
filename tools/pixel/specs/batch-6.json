@@ -1,0 +1,631 @@
+{
+ "ch7-thor-p1": {
+  "fig": "7.32",
+  "crop": [
+   492,
+   70,
+   832,
+   525
+  ],
+  "scale": 3,
+  "margin": 92,
+  "halo": true,
+  "spots": {
+   "manubrium": [
+    645,
+    181
+   ],
+   "jugular notch": [
+    645,
+    154
+   ],
+   "sternal angle": [
+    642,
+    210
+   ],
+   "body of sternum": [
+    645,
+    283
+   ],
+   "xiphoid process": [
+    642,
+    352
+   ],
+   "costal cartilages": [
+    702,
+    368
+   ],
+   "true ribs (1-7)": [
+    514,
+    254
+   ],
+   "false ribs (8-12)": [
+    523,
+    385
+   ],
+   "floating ribs (11-12)": [
+    702,
+    454
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 7.32, CC BY 4.0"
+ },
+ "ch7-vert-p1": {
+  "fig": "7.23",
+  "crop": [
+   95,
+   38,
+   868,
+   405
+  ],
+  "scale": 3,
+  "margin": 100,
+  "halo": true,
+  "spots": {
+   "body": [
+    240,
+    275
+   ],
+   "vertebral foramen": [
+    206,
+    202
+   ],
+   "pedicle": [
+    268,
+    213
+   ],
+   "lamina": [
+    246,
+    168
+   ],
+   "spinous process": [
+    228,
+    85
+   ],
+   "transverse process": [
+    329,
+    152
+   ],
+   "superior articular process (facet)": [
+    185,
+    195
+   ],
+   "superior articular process": [
+    722,
+    108
+   ],
+   "inferior articular process": [
+    735,
+    262
+   ],
+   "intervertebral foramen": [
+    705,
+    254
+   ],
+   "vertebral arch": [
+    260,
+    188
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 7.23, CC BY 4.0"
+ },
+ "ch8-pect-p1": {
+  "fig": "8.4",
+  "crop": [
+   95,
+   165,
+   765,
+   525
+  ],
+  "scale": 1,
+  "margin": 92,
+  "halo": true,
+  "spots": {
+   "acromion": [
+    723,
+    246
+   ],
+   "coracoid process": [
+    644,
+    246
+   ],
+   "glenoid cavity": [
+    681,
+    309
+   ],
+   "spine": [
+    571,
+    319
+   ],
+   "supraspinous fossa": [
+    541,
+    279
+   ],
+   "infraspinous fossa": [
+    574,
+    361
+   ],
+   "subscapular fossa": [
+    268,
+    391
+   ],
+   "acromion (front view)": [
+    121,
+    220
+   ],
+   "coracoid (front view)": [
+    134,
+    238
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 8.4, CC BY 4.0",
+  "lineart": true
+ },
+ "ch8-arm-p1": {
+  "fig": "8.5",
+  "crop": [
+   138,
+   185,
+   545,
+   755
+  ],
+  "scale": 1,
+  "margin": 92,
+  "halo": true,
+  "spots": {
+   "head": [
+    302,
+    238
+   ],
+   "anatomical neck": [
+    233,
+    220
+   ],
+   "greater tubercle": [
+    178,
+    211
+   ],
+   "lesser tubercle": [
+    208,
+    225
+   ],
+   "surgical neck": [
+    415,
+    295
+   ],
+   "deltoid tuberosity": [
+    185,
+    416
+   ],
+   "medial epicondyle": [
+    219,
+    663
+   ],
+   "lateral epicondyle": [
+    526,
+    632
+   ],
+   "trochlea": [
+    197,
+    669
+   ],
+   "capitulum": [
+    160,
+    658
+   ],
+   "coronoid fossa": [
+    185,
+    650
+   ],
+   "olecranon fossa": [
+    478,
+    637
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 8.5, CC BY 4.0",
+  "lineart": true,
+  "wipe": [
+   [
+    148,
+    236,
+    172,
+    264
+   ]
+  ]
+ },
+ "ch8-arm-p3": {
+  "fig": "8.7",
+  "crop": [
+   105,
+   162,
+   400,
+   690
+  ],
+  "scale": 1,
+  "margin": 92,
+  "halo": true,
+  "spots": {
+   "trapezium": [
+    209,
+    509
+   ],
+   "trapezoid": [
+    228,
+    502
+   ],
+   "scaphoid": [
+    235,
+    544
+   ],
+   "hamate": [
+    308,
+    515
+   ],
+   "capitate": [
+    269,
+    517
+   ],
+   "pisiform": [
+    322,
+    538
+   ],
+   "triquetrum": [
+    306,
+    554
+   ],
+   "lunate": [
+    283,
+    563
+   ],
+   "metacarpals": [
+    318,
+    488
+   ],
+   "phalanges": [
+    273,
+    254
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 8.7, CC BY 4.0",
+  "lineart": true,
+  "wipe": [
+   [
+    187,
+    473,
+    195,
+    488
+   ],
+   [
+    228,
+    457,
+    240,
+    473
+   ],
+   [
+    263,
+    453,
+    275,
+    469
+   ],
+   [
+    287,
+    464,
+    298,
+    479
+   ],
+   [
+    310,
+    475,
+    321,
+    491
+   ],
+   [
+    220,
+    189,
+    234,
+    199
+   ],
+   [
+    337,
+    190,
+    351,
+    200
+   ],
+   [
+    367,
+    190,
+    381,
+    200
+   ],
+   [
+    100,
+    312,
+    114,
+    322
+   ],
+   [
+    147,
+    312,
+    161,
+    322
+   ],
+   [
+    102,
+    349,
+    116,
+    359
+   ],
+   [
+    369,
+    529,
+    383,
+    539
+   ],
+   [
+    356,
+    444,
+    388,
+    470
+   ]
+  ],
+  "raw": true
+ },
+ "ch8-leg-p1": {
+  "fig": "8.16",
+  "crop": [
+   85,
+   215,
+   615,
+   1040
+  ],
+  "scale": 1,
+  "margin": 92,
+  "halo": true,
+  "spots": {
+   "head": [
+    175,
+    358
+   ],
+   "neck": [
+    166,
+    399
+   ],
+   "greater trochanter": [
+    108,
+    390
+   ],
+   "lesser trochanter": [
+    551,
+    449
+   ],
+   "linea aspera": [
+    516,
+    755
+   ],
+   "femoral condyles": [
+    446,
+    944
+   ],
+   "patella": [
+    225,
+    912
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 8.16, CC BY 4.0",
+  "lineart": true,
+  "shrink": 0.7
+ },
+ "ch8-leg-p2": {
+  "fig": "8.18",
+  "crop": [
+   150,
+   195,
+   330,
+   852
+  ],
+  "scale": 1,
+  "margin": 92,
+  "halo": true,
+  "spots": {
+   "tibial condyles": [
+    306,
+    243
+   ],
+   "lateral condyle": [
+    198,
+    248
+   ],
+   "tibial tuberosity": [
+    250,
+    302
+   ],
+   "head of fibula": [
+    185,
+    280
+   ],
+   "tibia": [
+    246,
+    612
+   ],
+   "fibula": [
+    191,
+    612
+   ],
+   "medial malleolus": [
+    268,
+    793
+   ],
+   "lateral malleolus": [
+    194,
+    808
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 8.18, CC BY 4.0",
+  "lineart": true,
+  "wipe": [
+   [
+    190,
+    185,
+    212,
+    212
+   ]
+  ]
+ },
+ "ch8-pelv-p1": {
+  "fig": "8.13",
+  "crop": [
+   92,
+   130,
+   385,
+   545
+  ],
+  "scale": 3,
+  "margin": 100,
+  "halo": true,
+  "spots": {
+   "ilium": [
+    277,
+    183
+   ],
+   "iliac crest": [
+    286,
+    146
+   ],
+   "ASIS": [
+    371,
+    239
+   ],
+   "PSIS": [
+    102,
+    268
+   ],
+   "greater sciatic notch": [
+    191,
+    326
+   ],
+   "ischial spine": [
+    160,
+    409
+   ],
+   "ischium": [
+    194,
+    449
+   ],
+   "ischial tuberosity": [
+    176,
+    496
+   ],
+   "obturator foramen": [
+    232,
+    457
+   ],
+   "pubis": [
+    293,
+    465
+   ],
+   "acetabulum": [
+    249,
+    374
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 8.13, CC BY 4.0",
+  "recolor": [
+   [
+    [
+     187,
+     163,
+     217
+    ],
+    [
+     223,
+     122,
+     111
+    ]
+   ],
+   [
+    [
+     138,
+     99,
+     176
+    ],
+    [
+     223,
+     122,
+     111
+    ]
+   ],
+   [
+    [
+     201,
+     154,
+     30
+    ],
+    [
+     104,
+     166,
+     90
+    ]
+   ],
+   [
+    [
+     236,
+     195,
+     63
+    ],
+    [
+     168,
+     212,
+     138
+    ]
+   ]
+  ]
+ },
+ "ch8-arm-p2": {
+  "fig": "8.6",
+  "crop": [
+   92,
+   155,
+   265,
+   810
+  ],
+  "scale": 1,
+  "margin": 92,
+  "halo": true,
+  "lineart": true,
+  "spots": {
+   "olecranon": [
+    215,
+    160
+   ],
+   "trochlear notch": [
+    213,
+    183
+   ],
+   "coronoid process": [
+    237,
+    229
+   ],
+   "head of radius": [
+    157,
+    225
+   ],
+   "radial tuberosity": [
+    177,
+    287
+   ],
+   "interosseous membrane": [
+    183,
+    460
+   ],
+   "radial styloid process": [
+    143,
+    769
+   ],
+   "ulnar styloid process": [
+    223,
+    752
+   ]
+  },
+  "credit": "Adapted from OpenStax Anatomy and Physiology 2e, fig 8.6, CC BY 4.0"
+ }
+}

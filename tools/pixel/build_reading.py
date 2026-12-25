@@ -181,6 +181,36 @@ def build(pid, out_dir, report):
                            force=[tuple(f) for f in load_specs("figures").get(spec["fig"], {}).get("force", [])],
                            inner=load_specs("figures").get(spec["fig"], {}).get("inner", False))
     art = px.to_rgb(small)
+    if spec.get("lineart"):       # line drawings: one figure pixel per art pixel, so no line is lost
+        # strokes come from the figure itself: the cleaned copy only says where drawing is left
+        # (labels gone), and the hand leader lines are filled from their surroundings
+        opts = load_specs("figures").get(spec["fig"], {})
+        lead = np.zeros(clean.shape[:2], np.uint8)
+        for x1, y1, x2, y2 in opts.get("erase_lines", []):
+            cv2.line(lead, (x1 - ox, y1 - oy), (x2 - ox, y2 - oy), 255, 5)
+        band = cv2.dilate(lead, np.ones((5, 5), np.uint8))
+        near = cv2.dilate(((cv2.cvtColor(clean, cv2.COLOR_RGB2GRAY) < 200) & (band == 0)).astype(np.uint8), np.ones((9, 9), np.uint8))
+        src = rgb.copy()
+        if not spec.get("raw"):       # raw: the wipe boxes alone take the labels off
+            src[near == 0] = 255
+        for x0, y0, x1, y1 in opts.get("wipe", []) + spec.get("wipe", []):
+            src[max(y0 - oy, 0):max(y1 - oy, 0), max(x0 - ox, 0):max(x1 - ox, 0)] = 255
+        src = cv2.inpaint(src, lead, 2, cv2.INPAINT_TELEA)
+        if spec.get("shrink"):    # tall drawings: fewer art pixels, so the labels stay readable
+            src = cv2.resize(src, None, fx=spec["shrink"], fy=spec["shrink"], interpolation=cv2.INTER_AREA)
+        g = cv2.cvtColor(src, cv2.COLOR_RGB2GRAY)
+        hsv = cv2.cvtColor(src, cv2.COLOR_RGB2HSV)
+        # five flat ink steps, so the figure's thin anti-aliased strokes stay unbroken
+        k = np.round(np.clip((238 - g.astype(np.float32)) / 130, 0, 1) * 4).astype(np.uint8)
+        ink, white = np.array(px.OUTLINE, np.float32), np.full(3, 255, np.float32)
+        art = np.stack([white + (ink - white) * t / 4 for t in range(5)]).astype(np.uint8)[k]
+        art[(hsv[..., 1] > 35) & (g >= 170)] = (0xc9, 0xdc, 0xe0)     # the figure's own tinted parts
+        n, cc = cv2.connectedComponents((art == 255).all(-1).astype(np.uint8), connectivity=4)
+        edge = np.unique(np.concatenate([cc[0], cc[-1], cc[:, 0], cc[:, -1]]))
+        art[np.isin(cc, edge[edge > 0])] = px.BG
+    for src_c, dst_c in spec.get("recolor", []):     # stray highlight tones back into their part's colour
+        art = art.copy()
+        art[(art == np.array(src_c, np.uint8)).all(-1)] = dst_c
     s = (art.shape[1] / rgb.shape[1], art.shape[0] / rgb.shape[0])     # fig px -> art px
 
     # margins for the labels, credit strip at the bottom

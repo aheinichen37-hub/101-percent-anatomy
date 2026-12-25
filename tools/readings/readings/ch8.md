@@ -17,7 +17,7 @@ The scapula is a flat triangle on the upper back. Key parts:
 - **Supraspinous fossa** above the spine and **infraspinous fossa** below it.
 - **Subscapular fossa**: the broad, hollow front surface, facing the ribs.
 
-[picture: right scapula from the back and the front, with acromion, coracoid process, glenoid cavity, spine, supraspinous fossa, infraspinous fossa and subscapular fossa labeled; clavicle shown joining at the acromion]
+![The right scapula: front view (left) and back view (right). The clavicle is not drawn; it joins at the acromion. Adapted from OpenStax Anatomy and Physiology 2e, fig 8.4, CC BY 4.0.](img/ch8-pect-p1.png)
 
 ? The shallow socket that holds the head of the humerus? | Glenoid cavity
 ? The depression on the back of the scapula above its spine? | Supraspinous fossa
@@ -27,7 +27,7 @@ icon: an arm bone, two forearm bones and a small hand
 sources: OpenStax A&P 2e 8.2; card clues
 The arm has one bone, the **humerus**. Its rounded **head of the humerus** fits into the glenoid cavity. Just below the head is a groove, the **anatomical neck**. On the outer side is the big **greater tubercle**, and on the front is the smaller **lesser tubercle**. Below them, the humerus narrows at the **surgical neck**, a common fracture site. Halfway down the shaft is the **deltoid tuberosity**, where the deltoid attaches.
 
-[picture: right humerus from the front and back with head, anatomical neck, greater and lesser tubercles, surgical neck, deltoid tuberosity, medial and lateral epicondyles, trochlea, capitulum, coronoid fossa and olecranon fossa labeled]
+![The right humerus: front view (left) and back view (right). Adapted from OpenStax Anatomy and Physiology 2e, fig 8.5, CC BY 4.0.](img/ch8-arm-p1.png)
 
 ? The narrow part of the humerus where it often fractures? | Surgical neck
 
@@ -39,7 +39,7 @@ On the ulna, the **olecranon** is the point of the elbow. The C-shaped **trochle
 
 On the radius, the disc-shaped **head of the radius** spins against the capitulum when you turn your palm. The **radial tuberosity** is where the biceps brachii attaches. At the wrist end is the **radial styloid process**.
 
-[picture: right radius and ulna from the front, with olecranon, trochlear notch, coronoid process, head of the radius, radial tuberosity, interosseous membrane, radial styloid process and ulnar styloid process labeled]
+![The right radius and ulna from the front, joined by the interosseous membrane. Adapted from OpenStax Anatomy and Physiology 2e, fig 8.6, CC BY 4.0.](img/ch8-arm-p2.png)
 
 ? The forearm bone on the thumb side? | Radius
 
@@ -49,7 +49,7 @@ Highlights: the scaphoid is the most often fractured carpal (from falling on an 
 
 The palm has five **metacarpals**, and the fingers have 14 **phalanges** in each hand: three per finger and two in the thumb.
 
-[picture: right hand from the palm side with all eight carpal bones labeled in two rows, plus metacarpals and phalanges]
+![The hand from the palm side (a left hand): the eight carpals, the metacarpals and the phalanges. Adapted from OpenStax Anatomy and Physiology 2e, fig 8.7, CC BY 4.0.](img/ch8-arm-p3.png)
 
 ? The most commonly fractured carpal bone? | Scaphoid
 
@@ -65,7 +65,7 @@ Each hip bone forms from three bones that fuse in the teen years:
 
 All three meet at the **acetabulum**, the deep cup that holds the head of the femur.
 
-[picture: right hip bone from the side with ilium, ischium and pubis in three colors meeting at the acetabulum; iliac crest, ASIS, PSIS, greater sciatic notch, ischial spine, ischial tuberosity and obturator foramen labeled]
+![The right hip bone from the side: ilium (green), ischium (tan) and pubis (red) meet at the acetabulum. Adapted from OpenStax Anatomy and Physiology 2e, fig 8.13, CC BY 4.0.](img/ch8-pelv-p1.png)
 
 ? The socket that holds the head of the femur? | Acetabulum
 
@@ -92,7 +92,7 @@ icon: a thigh bone, a shin bone and a small foot
 sources: OpenStax A&P 2e 8.4; card clues
 The thigh bone, the **femur**, is the longest and strongest bone in the body. Its ball-shaped **head of the femur** sits in the acetabulum. Just below is the **neck of the femur**, the classic site of hip fractures in older adults. Two big bumps anchor hip muscles: the **greater trochanter** on the outer side (you can feel it) and the **lesser trochanter** on the inner side. A long ridge, the **linea aspera**, runs down the back. At the knee, the rounded **femoral condyles** rest on the tibia.
 
-[picture: right femur from the front and back with head, neck, greater and lesser trochanters, linea aspera and femoral condyles labeled; patella shown in front of the knee]
+![The right femur: front view with the patella (left) and back view (right), with the hip bone above. Adapted from OpenStax Anatomy and Physiology 2e, fig 8.16, CC BY 4.0.](img/ch8-leg-p1.png)
 
 ? The narrow part of the femur where hip fractures happen? | Neck of the femur
 
@@ -102,7 +102,7 @@ The leg has two bones. The **tibia** (shinbone) is on the inner side and carries
 
 At the ankle, the bump on the inside is the **medial malleolus** (tibia), and the bump on the outside is the **lateral malleolus** (fibula).
 
-[picture: right tibia and fibula from the front with tibial condyles, tibial tuberosity, head of the fibula, medial malleolus and lateral malleolus labeled]
+![The right tibia and fibula from the front. Adapted from OpenStax Anatomy and Physiology 2e, fig 8.18, CC BY 4.0.](img/ch8-leg-p2.png)
 
 ? The inner ankle bump, formed by the tibia? | Medial malleolus
 
@@ -112,7 +112,7 @@ Then come five **metatarsals** and 14 **phalanges** in the toes (two in the big 
 
 The foot is arched to spread weight and spring as you walk. The **medial longitudinal arch** runs along the inner side; the **transverse arch** runs across the foot.
 
-[picture: right foot from above with talus, calcaneus, navicular, cuboid, three cuneiforms, metatarsals and phalanges labeled; small side view showing the medial longitudinal arch]
+![The right foot from above, and from the medial side showing the arch. Adapted from OpenStax Anatomy and Physiology 2e, fig 8.19, CC BY 4.0.](img/ch8-leg-p3.png)
 
 ? The tarsal bone that forms the heel? | Calcaneus
 ? The tarsal bone that forms the ankle joint with the tibia? | Talus

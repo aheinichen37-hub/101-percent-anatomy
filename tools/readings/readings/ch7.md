@@ -106,7 +106,7 @@ A memory trick: breakfast at 7, lunch at 12, dinner at 5.
 A typical vertebra has a thick **body** in front that bears weight. Behind it, the **vertebral arch** surrounds the **vertebral foramen**, where the spinal cord runs.
 The arch is made of two short **pedicles** joined to the body and two flat **laminae**. Sticking off it are the **spinous process** pointing back and a pair of **transverse processes** pointing sideways. The **superior articular processes** and **inferior articular processes** link each vertebra to the ones above and below. Between neighbors, an **intervertebral foramen** lets a spinal nerve exit.
 
-[picture: a typical vertebra from above and from the side, with body, vertebral arch, vertebral foramen, pedicle, lamina, spinous process, transverse processes, superior and inferior articular processes labeled, and the intervertebral foramen shown between two vertebrae]
+![A typical (thoracic) vertebra from above, and a column of vertebrae from the back and side showing the intervertebral foramen. Adapted from OpenStax Anatomy and Physiology 2e, fig 7.23, CC BY 4.0.](img/ch7-vert-p1.png)
 
 ? The opening where the spinal cord passes through a vertebra? | Vertebral foramen
 
@@ -124,7 +124,7 @@ Between vertebral bodies sit **intervertebral discs**: shock absorbers with a ge
 
 The spine has curves. **Primary curves** (thoracic and sacrococcygeal) are present at birth. **Secondary curves** (cervical and lumbar) develop as a baby lifts its head and walks. Abnormal curves: **kyphosis** is an exaggerated upper-back hunch, **lordosis** an exaggerated lower-back sway, and **scoliosis** a sideways curve.
 
-[picture: side view of the vertebral column showing cervical, thoracic, lumbar and sacral regions with primary and secondary curves marked; beside it, three small spines showing kyphosis, lordosis and scoliosis]
+![The four curves of the vertebral column from the side, with kyphosis, lordosis and scoliosis. Adapted from OpenStax Anatomy and Physiology 2e, figs 7.20 and 7.21, CC BY 4.0.](img/ch7-vert-p2.png)
 
 ? A sideways curve of the spine? | Scoliosis
 
@@ -135,7 +135,7 @@ The **thoracic cage** (rib cage) protects the heart and lungs and helps you brea
 
 The **sternum** has three parts: the **manubrium** on top, the long **body of the sternum** in the middle, and the small **xiphoid process** at the bottom. The **jugular notch** is the dip at the top of the manubrium you can feel at the base of your throat. The **sternal angle** is the ridge where manubrium meets body. It marks the second rib, which makes it a key landmark for counting ribs.
 
-[picture: rib cage from the front with manubrium, body of the sternum, xiphoid process, jugular notch, sternal angle, costal cartilages, and true, false and floating ribs in three colors]
+![The rib cage from the front. True ribs are pairs 1 to 7, false ribs 8 to 12, and the floating ribs are 11 and 12. Adapted from OpenStax Anatomy and Physiology 2e, fig 7.32, CC BY 4.0.](img/ch7-thor-p1.png)
 
 ? The ridge on the sternum that marks the second rib? | Sternal angle
 

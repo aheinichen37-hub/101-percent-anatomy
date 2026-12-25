@@ -168,8 +168,27 @@ def clean_figure(fig, crop=None, use_cache=True):
         if narrow is not None:
             rgb = cv2.inpaint(rgb, narrow, 2, cv2.INPAINT_NS)
             v = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-            rgb[(narrow > 0) & (v > 150)] = 255
-            rgb[(narrow > 0) & (v <= 150)] = (40, 36, 40)
+            rgb[narrow > 0] = 255
+            # redraw outline strokes that crossed a leader: dark on both sides, off the leader's line
+            src = gray.copy()
+            H, W = gray.shape
+            half = int(opts["narrow_erase"]) // 2 + 2
+            for x1, y1, x2, y2 in opts.get("erase_lines", []):
+                base = np.arctan2(y2 - y1, x2 - x1)
+                on = np.zeros(gray.shape, np.uint8)
+                cv2.line(on, (x1, y1), (x2, y2), 255, int(opts["narrow_erase"]))
+                on[narrow == 0] = 0
+                for y, x in zip(*np.nonzero(on)):
+                    for turn in range(30, 151, 10):
+                        a = base + np.radians(turn)
+                        ux, uy = np.cos(a), np.sin(a)
+                        ok = all(any(0 <= int(round(y + s * uy * r)) < H and 0 <= int(round(x + s * ux * r)) < W
+                                     and src[int(round(y + s * uy * r)), int(round(x + s * ux * r))] < 120
+                                     and narrow[int(round(y + s * uy * r)), int(round(x + s * ux * r))] == 0
+                                     for r in range(2, half + 3)) for s in (1, -1))
+                        if ok:
+                            rgb[y, x] = (40, 36, 40)
+                            break
         if opts.get("fill"):               # line art: paper enclosed by the drawing is the bone itself
             fo = opts["fill"]
             paper_m = (rgb.min(-1) > fo.get("paper", 200)).astype(np.uint8)
