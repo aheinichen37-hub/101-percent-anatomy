@@ -386,7 +386,9 @@ def from_figure(spec):
         m = Image.fromarray(ma)
     if spec.get("match"):         # [[r,g,b],tol,grow]: inside the outline, tint only that colour
         rgb, tol, grow = spec["match"]
-        hit = (np.abs(np.asarray(q).astype(np.int16) - np.int16(rgb)).max(-1) <= tol).astype(np.uint8)
+        # keep mode matches on the label-free art, so leader lines leave no stripes in the tint
+        art = keep_art.clean(spec["fig"])[y0:y1, x0:x1] if spec.get("keep") else np.asarray(q)
+        hit = (np.abs(art.astype(np.int16) - np.int16(rgb)).max(-1) <= tol).astype(np.uint8)
         if grow:
             hit = cv2.dilate(hit, np.ones((2 * grow + 1,) * 2, np.uint8))
         ma = np.array(m)
